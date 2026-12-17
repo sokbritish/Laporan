@@ -16,8 +16,10 @@
 
   var SHEET = { cols: 4, rows: 4, cellW: 291, cellH: 260 }; // sama dengan assets/maskot-pose.json
   var POSES = ['idle', 'hormat', 'sedekap', 'jempol', 'tunjuk', 'laptop', 'pikir', 'silakan', 'sorak', 'lari', 'jalan', 'lambai', 'hati', 'bungkuk', 'stop', 'flex'];
-  var RANDOM_POSES = ['hormat', 'sedekap', 'jempol', 'laptop', 'pikir', 'flex', 'hati'];
-  var HOLD_IDLE = 4000, HOLD_RANDOM = 1800, HOLD_HORMAT = 1200, HOLD_THUMB = 1200, HOLD_GREET = 2000, GREET_DELAY = 700, TIP_MS = 4000;
+  var RANDOM_POSES = ['hormat', 'sedekap', 'jempol', 'laptop', 'pikir', 'flex', 'hati', 'sorak', 'lambai', 'bungkuk'];
+  var SEQUENCES = [['pikir', 'jempol'], ['laptop', 'jempol'], ['bungkuk', 'hormat']];
+  var IDLE_MIN = 1400, IDLE_MAX = 2400, POSE_MIN = 1800, POSE_MAX = 2400, SEQ_CHANCE = 0.25;
+  var HOLD_HORMAT = 1200, HOLD_THUMB = 1200, HOLD_GREET = 2000, GREET_DELAY = 700, TIP_MS = 4000;
   var TIP_KEY = 'mk-greeted';
 
   try {
@@ -25,7 +27,7 @@
     if (!script || !script.src) return;
     var base = new URL('./', script.src);
     var root = new URL('../', base);
-    var SPRITE = new URL('maskot-pose.png?v=3', base).href;
+    var SPRITE = new URL('maskot-pose.png?v=6', base).href;
 
     var css = [
       '.mk{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:45;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mk-h:140px;--mk-w:calc(var(--mk-h)*' + SHEET.cellW + '/' + SHEET.cellH + ')}',
@@ -33,6 +35,9 @@
       '.mk-btn{position:relative;display:block;width:var(--mk-w);height:var(--mk-h);margin:0;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:12px}',
       '.mk-btn::before{content:"";position:absolute;left:50%;bottom:2px;width:62%;height:10%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse at center,rgba(11,31,58,.26) 0,rgba(11,31,58,.12) 55%,rgba(11,31,58,0) 72%)}',
       '.mk-btn:focus-visible{outline:3px solid var(--navy-500,#2D5C8F);outline-offset:2px}',
+      '.mk-body{position:absolute;inset:0;transform-origin:50% 100%;animation:mk-breathe 2.6s ease-in-out infinite alternate}',
+      '@keyframes mk-breathe{from{transform:translateY(0) scaleY(1)}to{transform:translateY(-2px) scaleY(1.012)}}',
+      '@media(prefers-reduced-motion:reduce){.mk-body{animation:none}}',
       '.mk-sprite{position:absolute;inset:0;background-image:url("' + SPRITE + '");background-repeat:no-repeat;background-size:' + (SHEET.cols * 100) + '% ' + (SHEET.rows * 100) + '%;background-position:0 0}',
       '.mk-tip{position:absolute;top:4px;right:calc(100% - 12px);width:max-content;max-width:min(200px,calc(100vw - var(--mk-w) - 44px));box-sizing:border-box;padding:7px 10px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:10px;box-shadow:0 8px 20px -8px rgba(11,31,58,.28),0 1px 4px rgba(11,31,58,.08);color:var(--navy-900,#0B1F3A);font-size:12.5px;font-weight:600;line-height:1.35;text-align:left;pointer-events:none}',
       '.mk-tip::after{content:"";position:absolute;right:14px;bottom:-6px;width:10px;height:10px;background:#fff;border-right:1px solid var(--line,#E2E8F0);border-bottom:1px solid var(--line,#E2E8F0);transform:rotate(45deg)}',
@@ -82,7 +87,7 @@
     });
     html += link('mk-all', './', 'Semua laporan') +
       '<button type="button" class="mk-close" aria-label="Tutup">&times;</button></div>' +
-      '<button type="button" class="mk-btn" aria-label="Buka daftar laporan" aria-haspopup="true" aria-expanded="false" aria-controls="mk-menu"><span class="mk-sprite"></span></button>';
+      '<button type="button" class="mk-btn" aria-label="Buka daftar laporan" aria-haspopup="true" aria-expanded="false" aria-controls="mk-menu"><span class="mk-body"><span class="mk-sprite"></span></span></button>';
     wrap.innerHTML = html;
     document.body.appendChild(wrap);
 
@@ -101,7 +106,8 @@
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
     function reduced() { return !!(reduce && reduce.matches); }
 
-    var current = '', open = false, hovered = false, timer = 0, tipTimer = 0, greetTimer = 0, lastRandom = '';
+    var current = '', open = false, hovered = false, timer = 0, tipTimer = 0, greetTimer = 0, recent = [];
+    function rand(a, b) { return a + Math.random() * (b - a); }
 
     function setPose(key) {
       var i = POSES.indexOf(key);
@@ -118,17 +124,35 @@
     function clearTimer() { clearTimeout(timer); timer = 0; }
     function after(ms, fn) { clearTimer(); timer = setTimeout(function () { timer = 0; fn(); }, ms); }
 
-    // Loop santai: idle, satu pose acak (tidak berulang berturut-turut), kembali ke idle.
+    // Pilih pose acak: bukan pose sekarang dan bukan pose dari dua putaran terakhir; kadang dua pose berurutan.
+    function pickRound() {
+      var used = [current];
+      recent.forEach(function (r) { used = used.concat(r); });
+      var round = null;
+      if (Math.random() < SEQ_CHANCE) {
+        var seqs = SEQUENCES.filter(function (q) { return q.every(function (k) { return used.indexOf(k) < 0; }); });
+        if (seqs.length) round = seqs[Math.floor(Math.random() * seqs.length)];
+      }
+      if (!round) {
+        var pool = RANDOM_POSES.filter(function (k) { return used.indexOf(k) < 0; });
+        round = [pool[Math.floor(Math.random() * pool.length)]];
+      }
+      recent.push(round);
+      if (recent.length > 2) recent.shift();
+      return round;
+    }
+    function playRound(round, i) {
+      setPose(round[i]);
+      after(rand(POSE_MIN, POSE_MAX), function () {
+        if (i + 1 < round.length) playRound(round, i + 1); else loop();
+      });
+    }
+    // Loop: idle singkat (napas lewat CSS), lalu satu pose acak atau dua berurutan, kembali ke idle.
     function loop() {
       clearTimer();
       setPose('idle');
       if (open || document.hidden || reduced()) return;
-      after(HOLD_IDLE, function () {
-        var pool = RANDOM_POSES.filter(function (k) { return k !== lastRandom; });
-        lastRandom = pool[Math.floor(Math.random() * pool.length)];
-        setPose(lastRandom);
-        after(HOLD_RANDOM, loop);
-      });
+      after(rand(IDLE_MIN, IDLE_MAX), function () { playRound(pickRound(), 0); });
     }
     // Pose sesaat lalu lanjut ke fungsi berikutnya.
     function flash(key, ms, next) { clearTimer(); setPose(key); after(ms, next); }
