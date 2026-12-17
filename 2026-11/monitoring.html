@@ -55,9 +55,6 @@ nav.jump a[aria-current="true"]::after{content:"";position:absolute;left:11px;ri
 .menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gutter) 16px;box-shadow:0 12px 24px -12px rgba(11,31,58,.18)}
 .menu-panel[hidden]{display:none}
 .menu-panel a{display:block;padding:12px 4px;border-bottom:1px solid var(--slate-100);text-decoration:none;color:var(--ink);font-weight:600}
-@media(min-width:1000px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}}
-@media(max-width:560px){.brand .t{display:none}}
-@media(min-width:561px) and (max-width:1100px){.brand .t span{display:none}}
 
 /* hero */
 .hero{background:var(--surface);border-bottom:1px solid var(--line)}
@@ -305,10 +302,7 @@ footer b{color:var(--ink)}
 }
 
 /* tambahan untuk laporan monitoring */
-nav.jump a{padding:8px 7px}
-nav.jump a[aria-current="true"]::after{left:7px;right:7px}
 nav.jump li.sep{border-left:1px solid var(--line);margin-left:6px;padding-left:6px}
-@media(min-width:561px) and (max-width:1399px){.brand .t{display:none}}
 .menu-panel a.pg{color:var(--muted);font-weight:500}
 .panel-card{margin:20px 0 28px}
 .panel-card .chart-wrap + .table-wrap{margin-top:18px}
@@ -323,10 +317,20 @@ nav.jump li.sep{border-left:1px solid var(--line);margin-left:6px;padding-left:6
 tbody tr.neg td{background:#FEF3F2}
 .flag{display:inline-flex;align-items:center;gap:4px;margin-left:8px;font-size:.76rem;font-weight:700;color:var(--red-700)}
 .filter-row .btn{align-self:flex-end}
+.field{max-width:100%;min-width:0}
+.field input,.field select{max-width:100%;min-width:min(210px,100%)}
 .rec-lead{margin:28px 0 12px;color:#fff;font-weight:700;font-size:1.05rem;max-width:none}
 footer .pages{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px}
 @media print{footer .pages{display:none!important}.rec-lead,.recs .sec-head p{color:#000!important}#t7w[hidden]{display:block!important}}
 
+/* header-v2 */
+.brand{flex:0 0 auto;min-width:auto}
+.brand .t{flex:0 0 auto;min-width:auto}
+.brand .t b,.brand .t span{white-space:nowrap}
+nav.jump{flex:0 0 auto}
+@media(max-width:560px){.brand .t{display:none}}
+@media(min-width:1100px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}.brand .t{display:none}}
+/* /header-v2 */
 </style>
 </head>
 <body>

@@ -55,10 +55,6 @@ nav.jump a[aria-current="true"]::after{content:"";position:absolute;left:11px;ri
 .menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gutter) 16px;box-shadow:0 12px 24px -12px rgba(11,31,58,.18)}
 .menu-panel[hidden]{display:none}
 .menu-panel a{display:block;padding:12px 4px;border-bottom:1px solid var(--slate-100);text-decoration:none;color:var(--ink);font-weight:600}
-@media(min-width:1200px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}}
-@media(max-width:1499px){.brand .t{display:none}}
-@media(max-width:560px){.brand .t{display:none}}
-@media(min-width:561px) and (max-width:1100px){.brand .t span{display:none}}
 
 /* hero */
 .hero{background:var(--surface);border-bottom:1px solid var(--line)}
@@ -304,6 +300,14 @@ footer b{color:var(--ink)}
   .reveal{opacity:1;transform:none;animation:none}
   .acc-btn svg{display:none}
 }
+/* header-v2 */
+.brand{flex:0 0 auto;min-width:auto}
+.brand .t{flex:0 0 auto;min-width:auto}
+.brand .t b,.brand .t span{white-space:nowrap}
+nav.jump{flex:0 0 auto}
+@media(max-width:560px){.brand .t{display:none}}
+@media(min-width:1100px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}.brand .t{display:none}}
+/* /header-v2 */
 </style>
 </head>
 <body>
@@ -1001,10 +1005,15 @@ window.addEventListener('hashchange',openFromHash);
 /* ---------- TABS ---------- */
 var chartInits={},charts={};
 function ensureChart(id){
-  if(charts[id]){charts[id].resize();return}
+  var cv=document.querySelector('[data-chart='+id+']');
+  if(charts[id]){
+    if(cv&&(!cv.clientWidth||!cv.clientHeight)){try{charts[id].destroy()}catch(e){}charts[id]=null}
+    else{charts[id].resize();charts[id].update('none');return}
+  }
   if(chartInits[id]&&typeof Chart!=='undefined'){try{charts[id]=chartInits[id]()}catch(e){console.error(e)}}
 }
 function ensurePanelCharts(p){$$('canvas[data-chart]',p).forEach(function(c){ensureChart(c.dataset.chart)})}
+var rzT;window.addEventListener('resize',function(){clearTimeout(rzT);rzT=setTimeout(function(){$$('[role=tabpanel]:not([hidden])').forEach(ensurePanelCharts)},150)});
 $$('[data-tabs]').forEach(function(list){
   var tabs=$$('[role=tab]',list);
   function select(t,focus){
@@ -1013,7 +1022,7 @@ $$('[data-tabs]').forEach(function(list){
       var p=document.getElementById(x.getAttribute('aria-controls'));p.hidden=!on;
     });
     var p=document.getElementById(t.getAttribute('aria-controls'));
-    requestAnimationFrame(function(){ensurePanelCharts(p)});
+    requestAnimationFrame(function(){requestAnimationFrame(function(){ensurePanelCharts(p)})});setTimeout(function(){ensurePanelCharts(p)},150);
     if(focus)t.focus();
   }
   tabs.forEach(function(t,i){

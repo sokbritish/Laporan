@@ -12,6 +12,7 @@ Kumpulan laporan dan kajian KPPBC TMP B Tarakan, diterbitkan lewat GitHub Pages.
 ### Oktober 2026
 
 - Laporan Analisis Entitas dan Komoditas: `2026-10/index.html`
+- Laporan Monitoring Realisasi Kegiatan Ekspor: `2026-10/monitoring.html`
 
 ## Menambah laporan bulan baru
 
