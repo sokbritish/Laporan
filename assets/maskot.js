@@ -14,17 +14,17 @@
     ] }
   ];
 
-  var SHEET = { cols: 9, rows: 5, cellW: 112, cellH: 164 }; // sama dengan assets/maskot-sprite.json
+  var SHEET = { cols: 8, rows: 5, cellW: 110, cellH: 164 }; // sama dengan assets/maskot-sprite.json
   var FPS = 9;
   var HOLD_IDLE = 3000, HOLD_SALUTE = 1200, HOLD_THUMB = 1200, HOLD_INSPECT = 2500;
-  var SALUTE = { row: 0, col: 8 };
+  var SALUTE = { row: 0, col: 7 };
 
   try {
     var script = document.currentScript;
     if (!script || !script.src) return;
     var base = new URL('./', script.src);
     var root = new URL('../', base);
-    var SPRITE = new URL('maskot-sprite.png', base).href;
+    var SPRITE = new URL('maskot-sprite.png?v=2', base).href;
 
     var css = [
       '.mk{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:45;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mk-h:120px;--mk-w:calc(var(--mk-h)*' + SHEET.cellW + '/' + SHEET.cellH + ')}',
@@ -98,9 +98,9 @@
     function hold(ms, row, col) { timeline.push({ start: cursor, end: cursor + ms, row: row, col: col }); cursor += ms; }
     function play(row) { for (var c = 0; c < SHEET.cols; c++) hold(FD, row, c); }
     hold(HOLD_IDLE, 0, 0);
-    play(0); hold(HOLD_SALUTE, 0, 8);
-    play(1); play(2); play(3); hold(HOLD_THUMB, 3, 8);
-    play(4); hold(HOLD_INSPECT, 4, 8);
+    play(0); hold(HOLD_SALUTE, 0, 7);
+    play(1); play(2); play(3); hold(HOLD_THUMB, 3, 7);
+    play(4); hold(HOLD_INSPECT, 4, 7);
     var CYCLE = cursor;
 
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
