@@ -1,0 +1,1169 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan Analisis Entitas dan Komoditas — KPPBC TMP B Tarakan, November 2026</title>
+<meta name="description" content="Laporan analisis entitas dan komoditas dalam pelayanan ekspor pada KPPBC TMP B Tarakan, periode November 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-900:#0B1F3A; --navy-700:#163A63; --navy-500:#2D5C8F;
+  --slate-600:#475569; --slate-400:#94A3B8; --slate-300:#CBD5E1; --slate-200:#E2E8F0; --slate-100:#EEF1F5;
+  --gold-500:#E0A800; --gold-700:#7A5B00; --red-700:#B42318;
+  --bg:#F6F7F9; --surface:#FFFFFF; --ink:var(--navy-900); --muted:var(--slate-600);
+  --line:var(--slate-200);
+  --radius:12px;
+  --gutter:16px;
+  --bar-h:64px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar-h) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums;caret-color:var(--navy-500);overflow-x:hidden}
+::selection{background:var(--navy-700);color:#fff}
+*{scrollbar-color:var(--slate-400) transparent;scrollbar-width:thin}
+img{max-width:100%;display:block}
+a{color:var(--navy-500);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--navy-900)}
+:focus-visible{outline:2px solid var(--navy-500);outline-offset:2px;border-radius:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0 0 1em;max-width:72ch}
+.num,td.n,th.n{font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--gutter)}
+@media(min-width:900px){.wrap{padding:0 32px}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);height:var(--bar-h)}
+.topbar .wrap{height:100%;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none;color:var(--ink)}
+.brand img{height:36px;width:auto}
+.brand .t{display:flex;flex-direction:column;line-height:1.25;min-width:0;margin-left:4px}
+.brand .t b{font-size:.78rem;font-weight:700;letter-spacing:.01em}
+.brand .t span{font-size:.72rem;color:var(--muted);font-weight:500}
+nav.jump{display:none}
+nav.jump ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav.jump a{display:block;padding:8px 11px;font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;border-radius:6px;position:relative;white-space:nowrap}
+nav.jump a:hover{color:var(--ink);background:var(--slate-100)}
+nav.jump a[aria-current="true"]{color:var(--ink)}
+nav.jump a[aria-current="true"]::after{content:"";position:absolute;left:11px;right:11px;bottom:0;height:2px;background:var(--gold-500)}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--slate-300);background:#fff;border-radius:8px;padding:8px 12px;font-weight:600;font-size:.86rem}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gutter) 16px;box-shadow:0 12px 24px -12px rgba(11,31,58,.18)}
+.menu-panel[hidden]{display:none}
+.menu-panel a{display:block;padding:12px 4px;border-bottom:1px solid var(--slate-100);text-decoration:none;color:var(--ink);font-weight:600}
+@media(min-width:1200px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}}
+@media(max-width:1499px){.brand .t{display:none}}
+@media(max-width:560px){.brand .t{display:none}}
+@media(min-width:561px) and (max-width:1100px){.brand .t span{display:none}}
+
+/* hero */
+.hero{background:var(--surface);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:64px}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:800;letter-spacing:-.02em;line-height:1.08}
+.hero .sub{font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:500;color:var(--navy-700);margin:14px 0 0}
+.hero .period{display:inline-block;margin:18px 0 0;font-weight:700;font-size:.9rem;padding:5px 0;border-top:3px solid var(--gold-500);color:var(--ink)}
+.hero .purpose{margin:20px 0 0;color:#1E293B}
+.meta{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;font-size:.88rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:700}
+.note{font-size:.82rem;color:var(--muted);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);max-width:60ch}
+.hero figure{margin:0}
+.hero .ph{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;background:var(--navy-900)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.reveal{animation:rise .9s var(--ease) both}
+.reveal.d2{animation-delay:.12s}.reveal.d3{animation-delay:.24s}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+
+/* sections */
+section.sec{padding:56px 0 8px}
+@media(min-width:900px){section.sec{padding:80px 0 12px}}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.55rem,3vw,2.2rem);font-weight:800;letter-spacing:-.015em;padding-top:14px;position:relative}
+.sec-head h2::before{content:"";position:absolute;top:0;left:0;width:44px;height:3px;background:var(--gold-500)}
+.sec-head p{margin:10px 0 0;color:var(--muted)}
+h3.sub-h{font-size:1.15rem;font-weight:700;margin:36px 0 12px}
+h4{font-size:1rem;font-weight:700;margin:20px 0 8px}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(3,1fr)}}
+.kpi{padding:18px 18px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.kpi .v{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
+.kpi .v{overflow-wrap:normal}
+.kpi .v small{font-size:.5em;font-weight:700;letter-spacing:0;color:var(--navy-700);margin-left:5px;white-space:nowrap}
+@media(max-width:420px){.kpi .v small{display:block;margin:3px 0 0;font-size:.62em}}
+.kpi .l{font-weight:600;font-size:.9rem;margin-top:6px}
+.kpi .s{font-size:.78rem;color:var(--muted);margin-top:2px}
+
+.two{display:grid;gap:32px;margin-top:40px}
+@media(min-width:960px){.two{grid-template-columns:1.25fr .75fr;gap:56px}}
+.points{list-style:none;margin:0;padding:0;counter-reset:p}
+.points li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;gap:6px;padding:14px 0;border-top:1px solid var(--line)}
+.points li:last-child{border-bottom:1px solid var(--line)}
+.points li::before{content:counter(p);font-weight:800;color:var(--gold-700);font-size:1.05rem}
+.points p{margin:0}
+.points strong{font-weight:700}
+.issue-strip{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.issue-strip a{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:baseline;padding:10px 12px;border:1px solid var(--line);background:var(--surface);border-radius:10px;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;line-height:1.35}
+.issue-strip a:hover{border-color:var(--navy-500)}
+.issue-strip b{color:var(--gold-700);font-weight:800;font-size:1rem}
+h3.mini{font-size:.95rem;font-weight:700;margin:0 0 12px}
+
+/* panels / cards */
+.panel-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+@media(min-width:700px){.panel-card{padding:28px}}
+.chart-box{position:relative;width:100%}
+.chart-fallback{display:none;padding:14px;background:var(--slate-100);border-radius:8px;font-size:.9rem;color:var(--muted)}
+.no-chart .chart-fallback{display:block}
+.no-chart .chart-box{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:.82rem;color:var(--muted);list-style:none;padding:0}
+.legend li{display:flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.legend .dot{border-radius:50%;background:#fff!important;border:2px solid var(--navy-900)}
+.cap{font-size:.82rem;color:var(--muted);margin:10px 0 0;max-width:none}
+.insight{margin:0 0 18px;font-weight:500;color:var(--ink)}
+
+/* tables */
+.tbl-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--slate-300);background:#fff;border-radius:8px;font-weight:600;font-size:.86rem}
+.tbl-toggle:hover{border-color:var(--navy-500);background:var(--slate-100)}
+.tbl-toggle svg,.acc-btn svg{transition:transform .25s var(--ease);flex:none}
+.tbl-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.table-wrap{margin-top:12px;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff;position:relative}
+.table-wrap[hidden]{display:none}
+.scroll-hint{display:none;font-size:.75rem;color:var(--muted);margin:8px 0 0;max-width:none}
+@media(max-width:900px){.table-wrap:not([hidden]) + .scroll-hint,.scroll-hint.on{display:block}}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--slate-100)}
+thead th{background:var(--slate-100);font-weight:700;font-size:.78rem;color:var(--navy-700);white-space:nowrap;border-bottom:1px solid var(--line)}
+th.n,td.n{text-align:right;white-space:nowrap}
+tbody tr:hover td{background:#FAFBFC}
+tfoot td,tr.total td{font-weight:800;background:var(--slate-100);border-top:1px solid var(--slate-300)}
+td.wrapcell{min-width:220px}
+.sort-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-weight:700;color:inherit}
+.sort-btn:focus-visible{outline:2px solid var(--navy-500);outline-offset:2px}
+.sort-btn::after{content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--slate-400);margin-left:2px}
+th[aria-sort="ascending"] .sort-btn::after{border-top:0;border-bottom:5px solid var(--navy-900)}
+th[aria-sort="descending"] .sort-btn::after{border-top-color:var(--navy-900)}
+.empty{padding:22px;text-align:center;color:var(--muted)}
+
+/* tabs */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto;margin-bottom:24px;-webkit-overflow-scrolling:touch}
+.tabs [role=tab]{background:none;border:0;padding:12px 16px;font-weight:600;font-size:.92rem;color:var(--muted);white-space:nowrap;position:relative;border-radius:6px 6px 0 0}
+.tabs [role=tab]:hover{color:var(--ink);background:var(--slate-100)}
+.tabs [role=tab][aria-selected="true"]{color:var(--ink);font-weight:700}
+.tabs [role=tab][aria-selected="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;background:var(--gold-500)}
+[role=tabpanel][hidden]{display:none}
+.tabs.sub [role=tab]{font-size:.86rem;padding:10px 14px}
+
+/* facts */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 22px;background:#fff}
+@media(min-width:760px){.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c6{grid-template-columns:repeat(3,1fr)}.stats.c4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1000px){.stats.c6{grid-template-columns:repeat(6,1fr)}}
+.stat{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.stat b{display:block;font-size:1.2rem;font-weight:800;letter-spacing:-.01em;line-height:1.2;overflow-wrap:anywhere}
+.stat span{font-size:.78rem;color:var(--muted);display:block;margin-top:2px}
+.callouts{display:grid;gap:14px;margin:22px 0}
+@media(min-width:900px){.callouts{grid-template-columns:1fr 1fr}}
+.callout{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.callout h4{margin:0 0 6px;font-size:.95rem}
+.callout p{margin:0 0 .6em;font-size:.92rem}
+.callout p:last-child{margin-bottom:0}
+.callout.warn h4{color:var(--red-700)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0 12px;padding:0}
+.chip{display:inline-block;padding:3px 9px;font-size:.8rem;font-weight:600;background:var(--slate-100);border:1px solid var(--line);border-radius:999px;color:var(--navy-700)}
+.chip.name{border-radius:6px}
+.fig{margin:0}
+.fig .ph{border-radius:10px;overflow:hidden;background:var(--navy-900)}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+.split{display:grid;gap:24px;margin:24px 0}
+@media(min-width:900px){.split{grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}}
+.progress{margin:10px 0 4px}
+.progress .bar{height:12px;background:var(--slate-200);border-radius:6px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:var(--navy-700)}
+.progress .lab{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+.vlegal{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--navy-700);padding:8px 12px;border:1px solid var(--slate-300);border-radius:8px;background:#fff;font-size:.9rem}
+.three{display:grid;gap:18px;margin-top:6px}
+@media(min-width:1000px){.three{grid-template-columns:repeat(3,1fr)}}
+.fact-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.fact-card .body{padding:18px}
+.fact-card h4{margin:0 0 4px;font-size:1.05rem}
+.fact-card .hs{font-size:.78rem;color:var(--muted);margin:0 0 10px;font-weight:600}
+.fact-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.88rem}
+.fact-card dt{color:var(--muted)}
+.fact-card dd{margin:0;font-weight:600;text-align:right}
+.fact-card p{font-size:.88rem;margin:12px 0 0}
+.fact-card .ph{aspect-ratio:16/9}
+.fact-card .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
+.fact-card figcaption{font-size:.74rem;color:var(--muted);padding:6px 18px 0}
+.scale{position:relative;height:84px;margin:18px 0 8px}
+.scale .track{position:absolute;left:0;right:0;top:36px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--slate-200),var(--slate-300))}
+.scale .mk{position:absolute;top:30px;width:3px;height:22px;background:var(--navy-900);border-radius:2px}
+.scale .mk.exp{background:var(--gold-500);box-shadow:0 0 0 1px var(--gold-700)}
+.scale .ml{position:absolute;font-size:.8rem;font-weight:700;white-space:nowrap}
+.scale .ml.up{top:2px}.scale .ml.dn{top:58px}
+.scale .end{position:absolute;top:58px;font-size:.74rem;color:var(--muted)}
+.hhi-box{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff;margin-bottom:22px}
+.hhi-box p{font-size:.92rem}
+
+/* issues */
+.band{margin:0 0 28px}
+.band .ph{aspect-ratio:21/8;border-radius:var(--radius);overflow:hidden;background:var(--navy-900)}
+@media(max-width:700px){.band .ph{aspect-ratio:16/9}}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.band figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+.acc-controls{display:flex;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+.btn{border:1px solid var(--slate-300);background:#fff;border-radius:8px;padding:8px 14px;font-weight:600;font-size:.86rem}
+.btn:hover{border-color:var(--navy-500);background:var(--slate-100)}
+.acc{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.acc h3{margin:0}
+.acc-btn{width:100%;display:grid;grid-template-columns:44px 1fr 24px;gap:6px 12px;align-items:start;text-align:left;border:0;background:none;padding:18px 18px 16px;border-radius:0}
+@media(min-width:700px){.acc-btn{padding:22px 24px 20px;grid-template-columns:56px 1fr 24px}}
+.acc-btn:hover{background:#FAFBFC}
+.acc-btn .no{font-size:1.9rem;font-weight:800;color:var(--gold-700);line-height:1}
+.acc-btn .tt{font-size:1.02rem;font-weight:700;line-height:1.35}
+.acc-btn svg{margin-top:5px}
+.acc-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:6px;background:var(--slate-100);color:var(--navy-700);border:1px solid var(--line)}
+.badge.sev{background:#FEF3F2;color:var(--red-700);border-color:#FECDCA}
+.acc-body{padding:4px 18px 24px;border-top:1px solid var(--line)}
+@media(min-width:700px){.acc-body{padding:8px 24px 28px 92px}}
+.acc-body[hidden]{display:none}
+.acc-body p{font-size:.95rem}
+.acc-body h4{margin-top:24px}
+.acc-body .cap{font-size:.8rem}
+.related{margin-top:20px;font-weight:700;font-size:.9rem}
+blockquote{margin:16px 0;padding:14px 18px;background:var(--slate-100);border-radius:10px;font-size:.93rem;max-width:72ch}
+blockquote cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-bottom:6px;font-weight:600}
+.dup{border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;background:#fff}
+.dup h4{margin:0 0 8px}
+.dup .urai{font-size:.85rem;color:#1E293B;margin:0 0 8px;max-width:none}
+.dup table{margin-top:8px}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.field{display:flex;flex-direction:column;gap:4px;font-size:.78rem;font-weight:600;color:var(--muted)}
+.field input,.field select{font:inherit;font-size:.9rem;color:var(--ink);padding:8px 10px;border:1px solid var(--slate-300);border-radius:8px;background:#fff;min-width:210px}
+.field input:focus,.field select:focus{outline:2px solid var(--navy-500);outline-offset:1px}
+.hbars{display:grid;gap:10px;margin:14px 0 18px;max-width:640px}
+.hbar{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:10px;align-items:center;font-size:.84rem}
+@media(max-width:600px){.hbar{grid-template-columns:1fr}}
+.hbar .nm{font-weight:600}
+.hbar .nm small{display:block;font-weight:500;color:var(--muted)}
+.hbar .tr{background:var(--slate-100);border-radius:5px;height:18px;position:relative}
+.hbar .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--navy-700);border-radius:5px}
+.hbar .tr em{position:absolute;left:calc(var(--w) + 6px);top:50%;transform:translateY(-50%);font-style:normal;font-size:.78rem;font-weight:700}
+
+/* recs */
+.recs{background:var(--navy-900);color:#E8EEF6;margin-top:72px;padding:64px 0 72px}
+.recs .sec-head h2{color:#fff}
+.recs .sec-head h2::before{background:var(--gold-500)}
+.recs .sec-head p{color:#B8C6D9}
+.recs a{color:#F5D56A}
+.recs :focus-visible{outline-color:var(--gold-500)}
+.rec-grid{display:grid;gap:16px}
+@media(min-width:860px){.rec-grid{grid-template-columns:1fr 1fr}}
+.rec{border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:22px;background:rgba(255,255,255,.04)}
+.rec .no{font-size:2rem;font-weight:800;color:var(--gold-500);line-height:1}
+.rec h3{font-size:.98rem;font-weight:600;margin:10px 0 8px;color:#fff;line-height:1.4}
+.rec p{font-size:.92rem;color:#D3DDEA}
+.rec ul{margin:10px 0 0;padding-left:20px;font-size:.9rem;color:#D3DDEA}
+.rec li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:6px;border:1px solid rgba(255,255,255,.28);color:#F1F5F9;text-decoration:none}
+.tag:hover{background:rgba(255,255,255,.1);color:#fff}
+.research{margin-top:16px;border:1px dashed rgba(255,255,255,.35);border-radius:var(--radius);padding:20px 22px}
+.research h3{font-size:1rem;margin:0 0 6px;color:#fff}
+.research p{margin:0;color:#D3DDEA;font-size:.92rem}
+
+/* footer */
+footer{background:var(--surface);border-top:1px solid var(--line);padding:36px 0 44px;font-size:.86rem;color:var(--muted)}
+footer .wrap{display:grid;gap:18px}
+@media(min-width:800px){footer .wrap{grid-template-columns:1fr auto;align-items:start}}
+footer .logos{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+footer .logos img{height:30px;width:auto}
+footer p{margin:0 0 6px;max-width:70ch}
+footer b{color:var(--ink)}
+.totop{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;color:var(--ink);padding:10px 14px;border:1px solid var(--slate-300);border-radius:8px;justify-self:start}
+.totop:hover{background:var(--slate-100)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{animation:none;opacity:1;transform:none}
+  *{transition:none!important}
+}
+@media print{
+  .topbar,.menu-btn,.menu-panel,.tbl-toggle,.acc-controls,.totop,.tabs,.sort-btn::after,.filter-row,.scroll-hint{display:none!important}
+  body{background:#fff;font-size:11pt}
+  [role=tabpanel][hidden],.acc-body[hidden],.table-wrap[hidden]{display:block!important}
+  .acc,.callout,.fact-card,.panel-card,.rec,.kpi,.dup,figure{break-inside:avoid}
+  .recs{background:#fff;color:#000}.recs h2,.rec h3,.rec p,.rec ul,.rec .no{color:#000!important}
+  .reveal{opacity:1;transform:none;animation:none}
+  .acc-btn svg{display:none}
+}
+</style>
+</head>
+<body>
+
+<a class="sr-only" href="#ringkasan">Lewati ke konten utama</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kementerian Keuangan dan Direktorat Jenderal Bea dan Cukai — kembali ke atas">
+      <img src="../assets/logo-kemenkeu.png" alt="Logo Kementerian Keuangan" width="356" height="332">
+      <img src="../assets/logo-bea-cukai.png" alt="Logo Bea Cukai" width="809" height="686">
+      <span class="t"><b>Kementerian Keuangan Republik Indonesia</b><span>Direktorat Jenderal Bea dan Cukai — KPPBC TMP B Tarakan</span></span>
+    </a>
+    <nav class="jump" aria-label="Navigasi bagian laporan">
+      <ul>
+        <li><a href="#ringkasan">Ringkasan</a></li>
+        <li><a href="#gambaran">Gambaran Umum</a></li>
+        <li><a href="#entitas">Entitas</a></li>
+        <li><a href="#komoditas">Komoditas</a></li>
+        <li><a href="#temuan">Isu &amp; Temuan</a></li>
+        <li><a href="#rekomendasi">Rekomendasi</a></li>
+        <li><a href="monitoring.html">Laporan Monitoring</a></li>
+        <li><a href="../">Semua laporan</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
+    </button>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <a href="#ringkasan">Ringkasan</a><a href="#gambaran">Gambaran Umum</a><a href="#entitas">Entitas</a><a href="#komoditas">Komoditas</a><a href="#temuan">Isu &amp; Temuan</a><a href="#rekomendasi">Rekomendasi</a><a href="monitoring.html">Laporan Monitoring</a><a href="../">Semua laporan</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="judul">
+  <div class="wrap">
+    <div>
+      <h1 id="judul" class="reveal">Laporan Analisis Entitas dan Komoditas</h1>
+      <p class="sub reveal d2">Dalam Pelayanan Ekspor pada KPPBC TMP B Tarakan</p>
+      <span class="period reveal d2">Laporan Analisis · Periode November 2026</span>
+      <p class="purpose reveal d3">Laporan ini disusun untuk meneliti secara substansial kegiatan ekspor di bawah pengawasan KPPBC TMP B Tarakan. Tujuannya adalah menemukan isu atau anomali administratif dan operasional pada entitas pelaku ekspor dan komoditas yang diekspor, baik dari sisi jumlah, jenis, maupun aspek lainnya.</p>
+      <p class="purpose reveal d3" style="margin-top:12px">Analisis ini mencakup dokumen BC 3.0 yang nomor pendaftarannya terbit pada bulan November 2026, dengan sumber data CEISA 4.0. Data diunduh pada tanggal 10 Desember 2026, sehingga dapat berbeda dengan kondisi terkini apabila ada dokumen BC 3.0 yang diajukan pembetulan setelah data diunduh. Pada periode ini nilai kalori batu bara dibaca langsung dari kolom kalori ARB (as received basis) dan ADB (air dried basis) pada data yang tercantum dalam Laporan Surveyor.</p>
+      <ul class="meta reveal d3">
+        <li><b>Penyusun:</b> Rizky Fajar Adi Putra (ditandatangani secara elektronik)</li>
+        <li><b>Sumber data:</b> CEISA 4.0, dokumen BC 3.0</li>
+        <li><b>Data diunduh</b> 10 Desember 2026</li>
+      </ul>
+    </div>
+    <figure class="reveal d2">
+      <div class="ph"><img src="../assets/foto-ruang-pemantauan.jpg" alt="Petugas dengan radio genggam memantau deretan layar di ruang pemantauan" width="1280" height="854"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- RINGKASAN -->
+<section class="sec" id="ringkasan" aria-labelledby="h-ringkasan">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-ringkasan">Ringkasan Eksekutif</h2><p>Pada bulan November 2026 terbit 308 dokumen BC 3.0 dari 32 eksportir kepada pembeli di 15 negara, dengan total nilai ekspor setara Rp8,48 triliun.</p></div>
+
+    <div class="kpis" role="list">
+      <div class="kpi" role="listitem"><div class="v">308</div><div class="l">dokumen BC 3.0</div><div class="s">Jumlah dokumen BC 3.0</div></div>
+      <div class="kpi" role="listitem"><div class="v">32</div><div class="l">eksportir (NPWP)</div><div class="s">Jumlah eksportir (NPWP)</div></div>
+      <div class="kpi" role="listitem"><div class="v">15</div><div class="l">negara pembeli</div><div class="s">Jumlah negara pembeli</div></div>
+      <div class="kpi" role="listitem"><div class="v">84</div><div class="l">pembeli</div><div class="s">Jumlah pembeli (setelah penyeragaman nama)</div></div>
+      <div class="kpi" role="listitem"><div class="v">7<small>bab HS</small></div><div class="l">komoditas</div><div class="s">Jumlah komoditas (bab HS)</div></div>
+      <div class="kpi" role="listitem"><div class="v">Rp8.476,3<small>miliar</small></div><div class="l">total nilai ekspor</div><div class="s">setara Rp8,48 triliun</div></div>
+      <div class="kpi" role="listitem"><div class="v">3,25<small>juta ton</small></div><div class="l">volume batu bara</div><div class="s">Volume batu bara</div></div>
+    </div>
+    <p class="cap">Tabel 1: Ringkasan realisasi ekspor bulan November 2026</p>
+
+    <div class="two">
+      <div>
+        <h3 class="mini">Poin kunci</h3>
+        <ol class="points">
+          <li><p><strong>308 dokumen BC 3.0 dari 32 eksportir kepada pembeli di 15 negara</strong>, dengan total nilai ekspor setara Rp8,48 triliun.</p></li>
+          <li><p><strong>BERAU COAL menyumbang 40,15% nilai ekspor (26 dokumen) dan KALIMANTAN ALUMINIUM INDUSTRY 27,52% (8 dokumen)</strong>, sehingga dua eksportir ini mencakup 67,68% dari total.</p></li>
+          <li><p><strong>HHI pembeli 1.103, konsentrasi rendah, sedangkan HHI eksportir 2.511, konsentrasi tinggi</strong>, dan lima pembeli terbesar mencakup 58,79% nilai ekspor.</p></li>
+          <li><p><strong>Singapura menerima 65,31% nilai ekspor</strong>, terutama batu bara (Rp3.658,5 miliar) dan aluminium (Rp1.857,0 miliar).</p></li>
+          <li><p><strong>Batu bara diekspor oleh 10 eksportir melalui 55 dokumen</strong>, dengan volume 3,25 juta ton dan nilai Rp5.512,2 miliar (65,03% dari total nilai ekspor).</p></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="mini">Isu utama</h3>
+        <ul class="issue-strip">
+          <li><a href="#isu1" data-open="isu1"><b>1</b><span>Data dokumen BC 3.0 yang identik dengan beberapa dokumen BC 3.0 lainnya pada RUMBIA JAYA KALTARA dan BORNEO SEAFOOD KALTARA (31 dokumen), yang berulang sejak periode September 2026</span></a></li>
+          <li><a href="#isu2" data-open="isu2"><b>2</b><span>Pencantuman uraian barang yang belum memenuhi ketentuan PER-22/BC/2024, terutama pada batu bara, hasil perikanan, dan hasil tembakau</span></a></li>
+          <li><a href="#isu3" data-open="isu3"><b>3</b><span>Harga batu bara pada 3 dokumen BC 3.0 (003543, 003450 dan 003625) berada di bawah HBA November 2026 terkoreksi kalori dengan potensi selisih USD 340.506, disertai data kalori dan klasifikasi yang perlu diklarifikasi, yaitu ADB berisi kode HS pada dokumen 003515, rasio ADB/ARB 1,76 pada LAMINDO INTER MULTIKON, serta HS Code yang tidak konsisten dengan kalori</span></a></li>
+          <li><a href="#isu4" data-open="isu4"><b>4</b><span>Ekspor rokok kepada pembeli perorangan dan pembeli yang bukan badan usaha di Filipina (24 dokumen)</span></a></li>
+          <li><a href="#isu5" data-open="isu5"><b>5</b><span>Negara pembeli tercatat Indonesia pada 16 dokumen BC 3.0 BORNEO SEAFOOD KALTARA dan ketidaksesuaian valuta pada dokumen 003579</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GAMBARAN UMUM -->
+<section class="sec" id="gambaran" aria-labelledby="h-gambaran">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-gambaran">Gambaran Umum Ekspor</h2><p>Hasil pemantauan dokumen BC 3.0 pada CEISA 4.0 bulan November 2026 secara umum adalah sebagai berikut:</p></div>
+    <h3 class="sub-h" style="margin-top:0">Ringkasan Realisasi</h3>
+    <p>Pada bulan November 2026 terbit 308 dokumen BC 3.0 dari 32 eksportir kepada pembeli di 15 negara, dengan total nilai ekspor setara Rp8,48 triliun. Ringkasan realisasinya sebagai berikut:</p>
+    <p class="cap" style="margin-bottom:40px"><a href="#ringkasan">Tabel 1</a> ditampilkan pada bagian Ringkasan Eksekutif.</p>
+
+    <h3 class="sub-h">Jalur Ekspor Berdasarkan Kantor Pabean Ekspor</h3>
+    <p>Sebaran jumlah dokumen per komoditas dan Kantor Pabean Ekspor sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c2"><canvas data-chart="c2" role="img" aria-label="Diagram batang bertumpuk jumlah dokumen BC 3.0 per komoditas dan Kantor Pabean Ekspor"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <button class="tbl-toggle" data-toggle="t2" data-show="Tampilkan tabel" data-hide="Sembunyikan tabel" aria-expanded="false" aria-controls="t2"><span>Tampilkan tabel</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="table-wrap" id="t2" hidden></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap">Tabel 2: Jumlah dokumen BC 3.0 berdasarkan komoditas dan Kantor Pabean Ekspor</p>
+    </div>
+  </div>
+</section>
+
+<!-- ENTITAS -->
+<section class="sec" id="entitas" aria-labelledby="h-entitas">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-entitas">Analisis Entitas</h2></div>
+    <div class="tabs" role="tablist" aria-label="Analisis entitas" data-tabs>
+      <button role="tab" id="tab-eks" aria-controls="p-eks" aria-selected="true">Eksportir</button>
+      <button role="tab" id="tab-pem" aria-controls="p-pem" aria-selected="false" tabindex="-1">Pembeli</button>
+      <button role="tab" id="tab-neg" aria-controls="p-neg" aria-selected="false" tabindex="-1">Negara Tujuan</button>
+    </div>
+
+    <div role="tabpanel" id="p-eks" aria-labelledby="tab-eks">
+      <div class="panel-card">
+        <p>Pada periode November 2026 terdapat 32 eksportir. Sepuluh eksportir dengan nilai ekspor terbesar adalah sebagai berikut:</p>
+        <ul class="legend" aria-label="Legenda komoditas">
+          <li><i style="background:#0B1F3A"></i>Batu bara</li>
+          <li><i style="background:#E0A800;box-shadow:inset 0 0 0 1px #7A5B00"></i>Aluminium</li>
+          <li><i style="background:#94A3B8"></i>Pulp</li>
+        </ul>
+        <div class="chart-wrap" data-chartwrap>
+          <div class="chart-box" id="box-c3"><canvas data-chart="c3" role="img" aria-label="Diagram batang nilai ekspor sepuluh eksportir terbesar dalam Rp miliar"></canvas></div>
+          <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+        </div>
+        <button class="tbl-toggle" data-toggle="t3" data-show="Tampilkan tabel" data-hide="Sembunyikan tabel" aria-expanded="false" aria-controls="t3"><span>Tampilkan tabel</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="table-wrap" id="t3" hidden></div>
+        <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 3: Sepuluh eksportir dengan nilai ekspor terbesar</p>
+        <p style="margin-top:24px">Dari Tabel 3, BERAU COAL menyumbang 40,15% nilai ekspor (26 dokumen) dan KALIMANTAN ALUMINIUM INDUSTRY 27,52% (8 dokumen), sehingga dua eksportir ini mencakup 67,68% dari total. Sepuluh eksportir terbesar mencakup 94,77% nilai ekspor. Dokumen terbanyak dimiliki ROYAL PHINISI JULIAN (39 dokumen) dengan nilai Rp1,6 miliar.</p>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="p-pem" aria-labelledby="tab-pem" hidden>
+      <div class="panel-card">
+        <div class="hhi-box">
+          <h3 class="mini">Apa itu HHI?</h3>
+          <p>HHI (Herfindahl-Hirschman Index) adalah ukuran statistik untuk mengetahui tingkat konsentrasi, dalam hal ini ketergantungan nilai ekspor pada sedikit pihak. Nilainya dihitung dari jumlah kuadrat pangsa nilai ekspor setiap pihak (dalam persen), berkisar dari mendekati 0 (sangat tersebar) hingga 10.000 (seluruh nilai pada satu pihak). Sebagai acuan umum, HHI di bawah 1.500 tergolong rendah, 1.500 sampai 2.500 moderat, dan di atas 2.500 tinggi. Pangsa dihitung dari nilai ekspor setara Rupiah.</p>
+          <div class="scale" role="img" aria-label="Skala HHI dari 0 sampai 10.000: HHI eksportir 2.511 dan HHI pembeli 1.103">
+            <div class="track"></div>
+            <div class="mk" style="left:11.03%"></div><div class="ml dn" style="left:11.03%">HHI pembeli 1.103</div>
+            <div class="mk exp" style="left:25.11%"></div><div class="ml up" style="left:25.11%">HHI eksportir 2.511</div>
+            <span class="end" style="left:0">0</span><span class="end" style="right:0">10.000</span>
+          </div>
+        </div>
+        <p>Jumlah pembeli tercatat 84 entitas. Sebarannya lebih merata dibandingkan eksportir (HHI pembeli 1.103, konsentrasi rendah, sedangkan HHI eksportir 2.511, konsentrasi tinggi), dan lima pembeli terbesar mencakup 58,79% nilai ekspor. Sebagai pembanding indikatif, pada Oktober 2026 HHI pembeli 967, HHI eksportir 2.491, dan lima pembeli terbesar mencakup 57,38%. Sepuluh pembeli dengan nilai ekspor terbesar adalah sebagai berikut:</p>
+        <div class="chart-wrap" data-chartwrap>
+          <div class="chart-box" id="box-c4"><canvas data-chart="c4" role="img" aria-label="Diagram batang nilai ekspor sepuluh pembeli terbesar dalam Rp miliar"></canvas></div>
+          <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+        </div>
+        <button class="tbl-toggle" data-toggle="t4" data-show="Tampilkan tabel" data-hide="Sembunyikan tabel" aria-expanded="false" aria-controls="t4"><span>Tampilkan tabel</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="table-wrap" id="t4" hidden></div>
+        <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 4: Sepuluh pembeli dengan nilai ekspor terbesar</p>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="p-neg" aria-labelledby="tab-neg" hidden>
+      <div class="panel-card">
+        <p>Sebaran negara pembeli berdasarkan nilai ekspor sebagai berikut:</p>
+        <div class="chart-wrap" data-chartwrap>
+          <div class="chart-box" id="box-c5"><canvas data-chart="c5" role="img" aria-label="Diagram batang persentase nilai ekspor per negara pembeli"></canvas></div>
+          <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+        </div>
+        <div class="table-wrap" id="t5" style="margin-top:24px"></div>
+        <p class="scroll-hint on">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 5: Negara pembeli berdasarkan nilai ekspor</p>
+        <p style="margin-top:24px">Dari Tabel 5, Singapura menerima 65,31% nilai ekspor, terutama batu bara (Rp3.658,5 miliar) dan aluminium (Rp1.857,0 miliar). Dari sisi jumlah dokumen, Filipina berada di urutan kedua (54 dokumen), seluruhnya hasil tembakau. Kelompok Lainnya terdiri atas Taiwan, Indonesia, Korea Selatan, Inggris dan Thailand. Negara pembeli Indonesia tercatat pada 16 dokumen BORNEO SEAFOOD KALTARA dan dibahas pada bagian <a href="#isu5" data-open="isu5">Isu dan Temuan</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KOMODITAS -->
+<section class="sec" id="komoditas" aria-labelledby="h-komoditas">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-komoditas">Analisis Komoditas</h2></div>
+
+    <h3 class="sub-h" style="margin-top:0">Komposisi Komoditas</h3>
+    <p>Komposisi ekspor berdasarkan pos HS empat digit sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="acc-controls" style="margin-bottom:12px">
+        <button class="btn" id="logBtn" aria-pressed="false">Skala logaritmik</button>
+        <span class="cap" style="margin:0;align-self:center">Skala logaritmik membuat nilai kecil tetap terlihat; label menunjukkan nilai sebenarnya.</span>
+      </div>
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c6"><canvas data-chart="c6" role="img" aria-label="Diagram batang nilai ekspor per kelompok pos HS empat digit dalam Rp miliar"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <button class="tbl-toggle" data-toggle="t6" data-show="Tampilkan tabel" data-hide="Sembunyikan tabel" aria-expanded="false" aria-controls="t6"><span>Tampilkan tabel</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="table-wrap" id="t6" hidden></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap">Tabel 6: Komposisi ekspor berdasarkan pos HS empat digit</p>
+    </div>
+
+    <div class="tabs sub" role="tablist" aria-label="Komoditas" data-tabs style="margin-top:40px">
+      <button role="tab" id="tab-bb" aria-controls="p-bb" aria-selected="true">Batu Bara</button>
+      <button role="tab" id="tab-ikan" aria-controls="p-ikan" aria-selected="false" tabindex="-1">Hasil Perikanan</button>
+      <button role="tab" id="tab-kayu" aria-controls="p-kayu" aria-selected="false" tabindex="-1">Kayu &amp; Olahan</button>
+      <button role="tab" id="tab-lain" aria-controls="p-lain" aria-selected="false" tabindex="-1">Pulp, Aluminium &amp; Tembakau</button>
+    </div>
+
+    <!-- Batu bara -->
+    <div role="tabpanel" id="p-bb" aria-labelledby="tab-bb">
+      <div class="panel-card">
+        <h3 style="font-size:1.15rem;margin-bottom:12px">Analisis Komoditas Batu Bara</h3>
+        <p>Batu bara diekspor oleh 10 eksportir melalui 55 dokumen (pos 2701: 47 dokumen, pos 2702 lignit: 8 dokumen), dengan volume 3,25 juta ton dan nilai Rp5.512,2 miliar (65,03% dari total nilai ekspor). Rata-rata tertimbang harga satuan USD 93,50 per ton, dengan rentang dari USD 39,13 sampai USD 129,74 per ton. Kolom kalori memuat kalori ARB dari data kalori pada setiap dokumen berdasarkan Laporan Surveyor yang dilampirkan dalam dokumen PEB BC 3.0.</p>
+        <div class="table-wrap" id="t7"></div>
+        <p class="scroll-hint on">Geser tabel ke samping; klik judul kolom untuk mengurutkan.</p>
+        <p class="cap">Tabel 7: Volume, harga satuan, dan kalori batu bara per eksportir</p>
+
+        <h4>Rentang harga satuan per eksportir</h4>
+        <ul class="legend" aria-label="Legenda kelompok harga">
+          <li><i style="background:#163A63"></i>Kelompok harga tinggi (rata-rata di atas USD 85/ton)</li>
+          <li><i style="background:#94A3B8"></i>Kelompok harga menengah (rata-rata USD 50/ton s.d. USD 85/ton)</li>
+          <li><i style="background:#E0A800;box-shadow:inset 0 0 0 1px #7A5B00"></i>Kelompok harga rendah (rata-rata di bawah USD 50/ton)</li>
+          <li><i class="dot"></i>Harga rata-rata</li>
+        </ul>
+        <div class="chart-wrap" data-chartwrap>
+          <div class="chart-box" id="box-c7"><canvas data-chart="c7" role="img" aria-label="Diagram rentang harga minimum sampai maksimum batu bara per eksportir dalam USD per ton, dengan penanda harga rata-rata"></canvas></div>
+          <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada Tabel 7 di atas.</p>
+        </div>
+
+        <p style="margin-top:24px">Dari Tabel 7, harga satuan batu bara dapat dikelompokkan sebagai berikut (ARTHA TUNGGAL MANDIRI, BERAU BARA ABADI dan HAMPARAN ANUGRAH ABADI berada di antara kedua kelompok):</p>
+        <p><strong>Kelompok harga tinggi (rata-rata di atas USD 85/ton) terdiri atas:</strong></p>
+        <ul>
+          <li>BERAU COAL (USD 103,09/ton)</li>
+          <li>MANDIRI INTIPERKASA (USD 99,40/ton)</li>
+          <li>SUPRA BARA ENERGI (USD 115,71/ton)</li>
+          <li>MITRABARA ADIPERDANA (USD 117,01/ton)</li>
+          <li>KALTIM JAYA BARA (USD 116,45/ton)</li>
+        </ul>
+        <p><strong>Kelompok harga menengah (rata-rata USD 50/ton s.d. USD 85/ton) terdiri atas:</strong></p>
+        <ul>
+          <li>ARTHA TUNGGAL MANDIRI (USD 70,21/ton)</li>
+          <li>BERAU BARA ABADI (USD 51,02/ton)</li>
+          <li>HAMPARAN ANUGRAH ABADI (USD 79,00/ton)</li>
+        </ul>
+        <p><strong>Kelompok harga rendah (rata-rata di bawah USD 50/ton) terdiri atas:</strong></p>
+        <ul>
+          <li>LAMINDO INTER MULTIKON (USD 42,52/ton)</li>
+          <li>PESONA KHATULISTIWA NUSANTARA (USD 47,17/ton)</li>
+        </ul>
+
+        <div class="split">
+          <div>
+            <div class="callouts" style="grid-template-columns:1fr;margin-top:0">
+              <div class="callout">
+                <h4>Harga berbeda dalam satu eksportir</h4>
+                <p>Harga juga dapat berbeda-beda dalam satu eksportir. Contoh paling ekstrem adalah BERAU COAL: dari 26 dokumen BC 3.0 yang diterbitkan, harganya berkisar dari USD 77,67 sampai USD 129,74 per ton, dengan kalori ARB 3.921 sampai dengan 5.810 kcal/kg.</p>
+              </div>
+              <div class="callout">
+                <h4>Uraian barang tanpa spesifikasi kualitas</h4>
+                <p>Perbedaan harga ini seharusnya dapat dijelaskan oleh perbedaan kualitas (nilai kalori). Adapun uraian barang pada seluruh dokumen hanya mencantumkan nama generik seperti "Indonesian Steam Coal In Bulk" (14 variasi penulisan) atau nama produk seperti "Mahoni B Coal" (3 dokumen) tanpa spesifikasi kualitas. Kewajaran harga tidak dapat diuji dari uraian barang, tetapi melalui nilai kalori yang tersedia pada Laporan Surveyor.</p>
+              </div>
+            </div>
+          </div>
+          <figure class="fig">
+            <div class="ph" style="aspect-ratio:4/5"><img src="../assets/foto-laboratorium.jpg" alt="Analis laboratorium berjas putih bekerja di meja laboratorium" width="1600" height="1066" style="object-position:55% 40%" loading="lazy"></div>
+            <figcaption>Ilustrasi: pengujian laboratorium</figcaption>
+          </figure>
+        </div>
+
+        <h4>Harga Batubara Acuan (HBA)</h4>
+        <p>Pada analisis periode ini harga batu bara pada dokumen BC 3.0 diuji terhadap Harga Batubara Acuan (HBA) November 2026. HBA adalah harga patokan resmi batubara yang ditetapkan oleh Kementerian ESDM Indonesia sebagai dasar transaksi jual-beli, ekspor, serta perhitungan royalti dan PNBP.</p>
+        <p>HBA ditetapkan dalam dua periode, yaitu periode 1 (P1) untuk 1 sampai 14 November 2026 dan periode 2 (P2) untuk 15 sampai 30 November 2026. Masing-masing periode dikelompokkan dalam empat kelompok kalori acuan, yaitu 6.322, 5.300, 4.100, dan 3.400 kcal/kg GAR (Tabel 8).</p>
+        <p>Dasar penetapan P1 November 2026 adalah Kepmen ESDM Nomor 409.K/MB.01/ MEM.B/2026, sedangkan dasar penetapan P2 November 2026 adalah Kepmen ESDM Nomor 436.K/MB.01/ MEM.B/2026.</p>
+        <div class="table-wrap" id="t8t"></div>
+        <p class="scroll-hint on">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 8: HBA November 2026 per kelompok kalori</p>
+
+        <p style="margin-top:24px">Harga setiap dokumen dihitung dengan langkah-langkah sebagai berikut:</p>
+        <ol>
+          <li><strong>Penentuan Periode HBA.</strong> Periode HBA ditentukan dari tanggal pendaftaran dokumen: 26 dokumen berkalori masuk P1 dan 26 dokumen masuk P2.</li>
+          <li><strong>Penentuan Kelompok HBA.</strong> Kelompok HBA adalah kalori acuan tertinggi yang tidak melebihi kalori ARB dokumen, dan ARB di bawah 3.400 kcal/kg tetap memakai HBA III.</li>
+          <li><strong>Penentuan Acuan Terkoreksi.</strong> Acuan terkoreksi dihitung sebagai HBA kelompok pada periode tersebut dikalikan ARB dan dibagi kalori acuan kelompok, sehingga acuan naik atau turun sebanding dengan kalori di dalam satu kelompok.</li>
+          <li><strong>Penentuan Harga PEB dan Rasio Acuan Terkoreksi.</strong> Harga PEB adalah Nilai Ekspor (Barang) dibagi jumlah barang dalam ton, yang diasumsikan berbasis FOB. Rasio adalah harga PEB dibagi acuan terkoreksi.</li>
+        </ol>
+        <p>Dari 55 dokumen BC 3.0 batu bara (HS 2701 dan 2702), 52 dokumen memiliki kalori ARB sehingga dapat diuji terhadap HBA. Hasil pengujian per kelompok HBA dan periode ditunjukkan pada Tabel 9.</p>
+        <div class="table-wrap" id="t9t"></div>
+        <p class="scroll-hint on">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 9: Harga PEB terhadap acuan HBA terkoreksi per kelompok dan periode (rata-rata tertimbang volume)</p>
+
+        <p style="margin-top:24px">Dari Tabel 9, harga rata-rata tertimbang batu bara USD 93,59 per ton, sedangkan acuan terkoreksi rata-rata tertimbang USD 76,75 per ton, sehingga rasio keseluruhan 121,9%. Dokumen yang harganya di bawah acuan terkoreksi adalah sebagai berikut:</p>
+        <div class="table-wrap" id="t10t"></div>
+        <p class="scroll-hint on">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap">Tabel 10: Dokumen BC 3.0 batu bara dengan harga di bawah acuan HBA terkoreksi</p>
+
+        <p style="margin-top:24px">Dari Tabel 10, hanya 3 dari 52 dokumen berada di bawah acuan dengan total potensi selisih USD 340.506, antara lain:</p>
+        <ul>
+          <li>Dokumen 003543 LAMINDO INTER MULTIKON paling jauh di bawah acuan, rasio 89,75% dengan selisih USD 209.866</li>
+          <li>Dokumen 003450 KALTIM JAYA BARA berada pada rasio 93,09% dengan selisih USD 122.940</li>
+          <li>Dokumen 003625 LAMINDO INTER MULTIKON berada tepat di bawah acuan dengan selisih USD 7.700.</li>
+        </ul>
+        <p>Adapun hal yang perlu menjadi perhatian adalah seluruh dokumen LAMINDO INTER MULTIKON (003543, 003591 dan 003625) memakai ARB sekitar 2.960 sampai 2.962 kcal/kg dengan ADB sekitar 5.201 sampai 5.203 kcal/kg. Rasio ADB terhadap ARB pada dokumen tersebut 1,76, jauh di atas median seluruh dokumen batu bara (1,16). Bila ARB yang sebenarnya lebih tinggi daripada yang tercantum, acuan terkoreksi ikut naik dan selisihnya membesar.</p>
+
+        <h4>Konteks regulasi dan media</h4>
+        <p>Kewajiban menjadikan Harga Batubara Acuan (HBA) atau Harga Patokan Batubara (HPB) sebagai acuan harga jual ekspor dicabut melalui Kepmen ESDM Nomor 268.K/MB.01/MEM.B/2025 pada Agustus 2025, dan HPB tetap dipakai sebagai dasar perhitungan pajak serta iuran produksi.</p>
+        <p>Dengan demikian HBA di sini digunakan sebagai pembanding indikatif untuk penghitungan royalti dan PNBP, bukan batas bawah harga jual.</p>
+        <p>Mulai 1 Januari 2027, ekspor batu bara akan melalui PT Danantara Sumberdaya Indonesia (DSI) berdasarkan PP 24/2026 dan Permendag 15/2026. Di sini PT DSI meninjau kontrak dan rancangan PEB dengan memeriksa harga, kuantitas, kualitas, dan kode HS. Terkait Bea keluar batu bara, saat ini belum berlaku. Salah satu kebijakan yang dipersyaratkan oleh Menteri Koordinator Bidang Hilirisasi dan Transisi Energi sekaligus Menteri ESDM di media (CNBC Indonesia, 3 November 2026) adalah memerintahkan agar kegiatan ekspor sumber daya alam (SDA), termasuk batu bara, langsung dikirim ke negara tujuan. Bukan lagi transit atau ke negara tetangga.</p>
+        <p>Selain itu, pada 11 Desember 2026 media (suara.com, 11 Desember 2026) memberitakan dugaan under-invoicing batu bara yang disebut mengalihkan keuntungan ekspor ke perusahaan di luar negeri, terutama di Singapura, melalui perantara.</p>
+
+        <h4>Indikasi</h4>
+        <p>Bila dibandingkan dengan konteks tersebut di atas, data ekspor Batubara di Tarakan memberi beberapa indikasi, antara lain:</p>
+        <ul>
+          <li>Harga PEB umumnya berada di atas HBA terkoreksi (rasio tertimbang 121,9%; 49 dari 52 dokumen)</li>
+          <li>Risiko terkonsentrasi pada kalori rendah: 2 dari 3 dokumen di bawah acuan berasal dari satu eksportir dengan ARB sekitar 2.960 kcal/kg sehingga kalorinya perlu diverifikasi</li>
+          <li>Pembeli berdomisili Singapura tercatat pada 38 dokumen dan Hong Kong pada 5 dokumen, atau 43 dari 55 dokumen dengan 77,2% dari nilai ekspor batu bara (Singapura 66,4%, Hong Kong 10,8%). Keduanya merupakan pusat perdagangan komoditas sehingga porsi ini tidak dengan sendirinya mengindikasikan penyimpangan, dan data PEB hanya memuat negara pembeli, bukan tujuan akhir barang (indikasi bahwa entitas Pembeli di dokumen hanya sebagai perantara). Porsi ini tetap relevan karena pemberitaan media di atas menyebut perantara di Singapura, dan Menteri Koordinator Bidang Hilirisasi dan Transisi Energi sekaligus Menteri ESDM mensyaratkan pengiriman langsung ke negara tujuan.</li>
+        </ul>
+
+        <h4>Keterbatasan</h4>
+        <p>Walau begitu, analisis ini memiliki beberapa keterbatasan, antara lain:</p>
+        <ul>
+          <li>Nilai PEB dapat berbasis kontrak atau provisional sehingga harga akhir dapat berubah setelah analisis kualitas di pelabuhan bongkar</li>
+          <li>Kalori ARB bersumber dari isian PEB yang merujuk ke Laporan Surveyor dan bukan hasil uji independen</li>
+          <li>HBA adalah harga acuan yang dikoreksi linear terhadap kalori, bukan harga transaksi. Asumsi FOB dapat tidak berlaku bila sebagian kontrak berbasis CFR atau CIF.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Perikanan -->
+    <div role="tabpanel" id="p-ikan" aria-labelledby="tab-ikan" hidden>
+      <div class="panel-card">
+        <h3 style="font-size:1.15rem;margin-bottom:12px">Analisis Komoditas Hasil Perikanan</h3>
+        <p>Hasil perikanan (bab 03 dan 16) terdiri atas 137 dokumen (513 pos barang), terutama ikan segar atau dingin (pos 0302, 342 pos barang), udang dan kepiting (pos 0306, 106 pos barang), ikan beku (pos 0303, 36 pos barang) dan kerang (pos 0307, 26 pos barang). Pos 0302.89.19, yaitu pos residual "ikan lainnya", menampung 219 pos barang dari 34 dokumen dengan spesies yang beragam (antara lain senangin, ose, bawal putih, kurau, alu alu, bambangan, bandeng dan bulan-bulan), sehingga ketepatan klasifikasinya perlu diteliti.</p>
+        <p>Sebanyak 121 dokumen mencantumkan Health Certificate (HC) dari Balai Karantina, sedangkan 16 dokumen tidak mencantumkan HC, yaitu 15 dokumen milik ATLAS AGUNG ABADI (003444, 003472, 003486, 003512, 003513, 003529, 003539, 003550, 003557, 003568, 003582, 003583, 003639, 003665 dan 003666) dan 1 dokumen milik TARAKAN FISERINDO SIPATUO (003579).</p>
+        <p>Masalah yang sering muncul pada komoditas hasil perikanan adalah uraian barang tanpa spesifikasi. Kolom Tipe dan Ukuran tidak terisi pada 494 dari 513 pos barang (96,30%). Selain itu, 26 dokumen kerang (pos 0307) hanya mencantumkan uraian umum seperti "LIVE CLAMS", "LIVE BLOOD CLAMS" dan "ASIATIC HARD CLAM" tanpa nama ilmiah.</p>
+      </div>
+    </div>
+
+    <!-- Kayu -->
+    <div role="tabpanel" id="p-kayu" aria-labelledby="tab-kayu" hidden>
+      <div class="panel-card">
+        <h3 style="font-size:1.15rem;margin-bottom:12px">Analisis Komoditas Kayu dan Olahan Kayu</h3>
+        <p>Kayu dan olahan kayu diekspor melalui 32 dokumen (185 pos barang) oleh 3 eksportir, terutama IDEC ABADI WOOD INDUSTRIES (16 dokumen) dan INTRACAWOOD MANUFACTURING (15 dokumen), dengan 13 pembeli di Jepang (28 dokumen) dan Korea Selatan (4 dokumen). Jenis barangnya didominasi kayu lapis dan panel sejenis (pos 4412), yaitu 166 pos barang dan 95,23% nilai kayu. Seluruh pos barang sudah mencantumkan dokumen V-Legal.</p>
+      </div>
+    </div>
+
+    <!-- Pulp, Aluminium, Tembakau -->
+    <div role="tabpanel" id="p-lain" aria-labelledby="tab-lain" hidden>
+      <h3 style="font-size:1.15rem;margin:0 0 16px">Analisis Komoditas Pulp, Aluminium, dan Hasil Tembakau</h3>
+      <div class="three">
+        <article class="fact-card">
+          <div class="body">
+            <h4>Pulp (HS 4705)</h4>
+            <p>Seluruh 18 dokumen BC 3.0 atas komoditas pulp berasal dari satu eksportir (PHOENIX RESOURCES INTERNATIONAL) dengan satu pembeli (RECURSOS TRADING FZCO, Uni Emirat Arab), dengan volume 48,4 ribu ton dan nilai Rp365,2 miliar. Harga satuan berkisar USD 396 sampai USD 471 per ton untuk 10 grade BCTMP yang berbeda.</p>
+          </div>
+        </article>
+        <article class="fact-card">
+          <div class="body">
+            <h4>Aluminium primer (HS 7601)</h4>
+            <p>Aluminium primer diekspor melalui 8 dokumen (8 pos barang) milik KALIMANTAN ALUMINIUM INDUSTRY. Pembelinya adalah ZHEJIANG LYGEND INVESTMENT CO., LTD. (5 dokumen) dan TRAFIGURA ASIA TRADING PTE LTD (3 dokumen). Volumenya 39,2 ribu ton dengan nilai Rp2.333,0 miliar atau 27,52% dari total nilai ekspor.</p>
+          </div>
+        </article>
+        <article class="fact-card">
+          <figure class="fig" style="margin:0">
+            <div class="ph"><img src="../assets/foto-pengemasan-rokok.jpg" alt="Petugas cukai bersama staf di dekat mesin pengemas rokok" width="1600" height="1066" loading="lazy"></div>
+            <figcaption>Ilustrasi: pengawasan cukai hasil tembakau</figcaption>
+          </figure>
+          <div class="body">
+            <h4>Hasil tembakau (HS 2402)</h4>
+            <p>Hasil tembakau diekspor melalui 58 dokumen (61 pos barang) oleh 8 eksportir dengan volume 649,22 juta batang dan nilai Rp139,8 miliar. Eksportir dengan dokumen terbanyak adalah TIGA LANGKAH VISI NUSANTARA (20 dokumen), KOLANG CITRAABADI (9 dokumen) dan KARYA TIMUR PRIMA (7 dokumen). Sebanyak 54 dokumen ditujukan ke Filipina dan 4 dokumen ditujukan ke Singapura. Harga per batang berkisar Rp145 sampai Rp394. Perbedaan harga dapat dijelaskan oleh merek dan jenis rokok, tetapi tidak ada satu pun pos barang yang mencantumkan Tipe maupun Ukuran (61 dari 61 pos barang kosong).</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ISU DAN TEMUAN -->
+<section class="sec" id="temuan" aria-labelledby="h-temuan">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-temuan">Isu dan Temuan</h2><p>Berdasarkan analisis di atas, terdapat tujuh isu terkait entitas dan komoditas dalam pelayanan ekspor di bawah pengawasan KPPBC TMP B Tarakan yang perlu menjadi perhatian, yaitu:</p></div>
+    <figure class="band">
+      <div class="ph"><img src="../assets/foto-peti-kemas.jpg" alt="Petugas berkemeja CUSTOMS berdiri di antara peti kemas" width="1600" height="1060" loading="lazy"></div>
+      <figcaption>Ilustrasi: pengawasan fisik barang ekspor</figcaption>
+    </figure>
+
+    <div class="acc-controls">
+      <button class="btn" id="openAll">Buka semua</button>
+      <button class="btn" id="closeAll">Tutup semua</button>
+    </div>
+
+    <!-- Isu 1 -->
+    <article class="acc" id="isu1">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="isu1-b" id="isu1-h">
+        <span class="no">1</span>
+        <span><span class="tt">Data dokumen BC 3.0 identik pada beberapa dokumen BC 3.0 lainnya</span>
+          <span class="badges"><span class="badge sev">31 dokumen</span><span class="badge">RUMBIA JAYA KALTARA 15 dokumen</span><span class="badge">BORNEO SEAFOOD KALTARA 16 dokumen</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="isu1-b" role="region" aria-labelledby="isu1-h" hidden>
+        <p style="margin-top:16px">Seperti analisis pada periode sebelumnya, beberapa dokumen BC 3.0 memuat uraian barang, nilai ekspor, dan tonase yang sama persis dengan dokumen BC 3.0 lain dari perusahaan yang sama. Pola yang ditemukan sejak periode September 2026 kembali muncul pada dua eksportir ikan segar, yaitu:</p>
+        <div id="t11"></div>
+        <p class="cap">Tabel 11: Dokumen BC 3.0 yang terindikasi duplikasi data</p>
+        <p style="margin-top:16px">Komoditas kedua perusahaan adalah ikan segar, sehingga kecil kemungkinan jumlah dan jenis barangnya sama persis di banyak dokumen BC 3.0. Jumlah dan nilai ekspor ikan segar biasanya baru diketahui saat ikan akan dimuat ke sarana pengangkut. Pola seperti ini dapat mengindikasikan bahwa jumlah barang yang diberitahukan dalam BC 3.0 tidak sesuai dengan jumlah barang yang benar-benar diekspor.</p>
+        <p>Di sisi lain, nomor Health Certificate (HC) yang dilampirkan pada masing-masing BC 3.0 tersebut berbeda-beda (31 nomor HC untuk 31 dokumen). Hal ini mengindikasikan jumlah barang dalam BC 3.0 kemungkinan tidak sama dengan jumlah yang tercantum dalam HC. Daftar nomor HC pada masing-masing BC 3.0 sebagai berikut:</p>
+        <button class="tbl-toggle" data-toggle="t12" data-show="Tampilkan daftar nomor HC" data-hide="Sembunyikan daftar nomor HC" aria-expanded="false" aria-controls="t12w"><span>Tampilkan daftar nomor HC</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div id="t12w" hidden>
+          <div class="filter-row">
+            <label class="field">Filter perusahaan
+              <select id="f12"><option value="">Semua perusahaan</option><option>RUMBIA JAYA KALTARA</option><option>BORNEO SEAFOOD KALTARA</option></select>
+            </label>
+          </div>
+          <div class="table-wrap" id="t12"></div>
+          <p class="scroll-hint on">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+          <p class="cap">Tabel 12: Dokumen BC 3.0 dengan nomor Health Certificate (HC) yang dilampirkan</p>
+        </div>
+        <p style="margin-top:16px">Dikarenakan akses terhadap dokumen HC terbatas, data dalam HC pada masing-masing BC 3.0 belum dapat dianalisis untuk menguji kesesuaiannya. Untuk itu, KPPBC TMP B Tarakan dapat menerbitkan surat panggilan atau melakukan Customs Visit Customer (CVC) kepada RUMBIA JAYA KALTARA dan BORNEO SEAFOOD KALTARA untuk meminta keterangan atas dokumen BC 3.0 tersebut. Karena pola ini berulang sejak periode September 2026, pemeriksaan fisik dan penimbangan secara acak saat pemuatan juga dapat dipertimbangkan.</p>
+        <p class="related">Usulan terkait: <a href="#rek1">Rekomendasi 1</a></p>
+      </div>
+    </article>
+
+    <!-- Isu 2 -->
+    <article class="acc" id="isu2">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="isu2-b" id="isu2-h">
+        <span class="no">2</span>
+        <span><span class="tt">Pencantuman uraian barang yang belum memenuhi ketentuan</span>
+          <span class="badges"><span class="badge">PER-22/BC/2024</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="isu2-b" role="region" aria-labelledby="isu2-h" hidden>
+        <p style="margin-top:16px">Seperti diuraikan pada Analisis Komoditas Batu Bara, uraian barang pada dokumen BC 3.0 batu bara tidak mencantumkan spesifikasi kualitas. Selain itu, uraian yang sama dipakai untuk HS code yang berbeda: "Indonesian Steam (Non-Coking) Coal In Bulk" untuk 27011290 (1 dokumen) dan 27011900 (8 dokumen) dan "Indonesian Steam Coal In Bulk" untuk 27011900 (24 dokumen) dan 27021000 (4 dokumen).</p>
+        <p>HS code juga tidak sepenuhnya mengikuti kalori: BERAU COAL memakai HS 27021000 untuk batu bara berkalori ARB 3.958 sampai 3.998 kcal/kg, tetapi memakai HS 27011900 untuk 2 dokumen dengan kalori ARB sama atau lebih rendah (mulai 3.921 kcal/kg).</p>
+        <p>Secara keseluruhan kalori ARB pada pos 2701 berkisar 2.960 sampai 5.810 kcal/kg dan pada pos 2702 3.440 sampai 4.197 kcal/kg, sehingga rentang keduanya saling tumpang tindih. Uraian seperti ini dapat menimbulkan salah tafsir dan belum memenuhi ketentuan yang berlaku.</p>
+        <p>PER-22/BC/2024 mengatur bahwa uraian jenis barang harus diisi secara jelas dan lengkap, termasuk rincian spesifikasinya, terutama untuk barang ekspor yang batasan atau kadar kandungannya diatur dalam ketentuan larangan atau pembatasan dan/atau ketentuan bea keluar. Contoh penulisan uraian barang menurut PER-22/BC/2024:</p>
+        <blockquote><cite>Contoh menurut PER-22/BC/2024</cite>PT A mengekspor Low Iron Silica Sand ke Tiongkok, dengan kadar SiO2 97% dan 120 ppm Fe2O3. Uraian Jenis Barang: Low Iron Silica Sand dengan kadar SiO2 97% dan 120 ppm Fe2O3.</blockquote>
+        <p>Uraian barang yang tidak memenuhi ketentuan membuka kemungkinan misdeklarasi, terutama untuk batu bara yang rawan praktik downgrading atau penurunan kualitas dalam dokumen BC 3.0. Batu bara biasanya diekspor dengan HS code 27011200, 27011900, atau 27021000, tergantung spesifikasi teknisnya seperti nilai kalori kotor dan tampilan fisik. Kepastiannya hanya dapat dibuktikan melalui uji laboratorium, misalnya uji Calorific Value, Moisture, dan Volatile Matter.</p>
+        <p>Oleh karena itu, perlu dilakukan asistensi kepada eksportir batu bara mengenai penulisan uraian barang sesuai PER-22/BC/2024. KPPBC TMP B Tarakan juga perlu sewaktu-waktu mengambil barang contoh untuk diuji di laboratorium BLBC sebagai langkah pencegahan praktik downgrading.</p>
+        <p>Uraian tanpa spesifikasi juga ditemukan pada hasil perikanan dan hasil tembakau. Kolom Tipe dan Ukuran tidak terisi pada 494 dari 513 pos barang hasil perikanan. Sebanyak 26 dokumen kerang hanya mencantumkan "LIVE CLAMS", "LIVE BLOOD CLAMS" dan "ASIATIC HARD CLAM" tanpa nama spesies, sehingga dari PEB tidak dapat dipastikan bahwa jenisnya bukan biota yang dilindungi seperti kima (Tridacna). Pada hasil tembakau, tidak ada pos barang yang mencantumkan Tipe maupun Ukuran (61 dari 61 pos barang kosong).</p>
+        <p class="related">Usulan terkait: <a href="#rek2">Rekomendasi 2</a></p>
+      </div>
+    </article>
+
+    <!-- Isu 3 -->
+    <article class="acc" id="isu3">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="isu3-b" id="isu3-h">
+        <span class="no">3</span>
+        <span><span class="tt">Harga batu bara di bawah HBA terkoreksi kalori dan data kalori yang perlu diklarifikasi</span>
+          <span class="badges"><span class="badge sev">3 dari 52 dokumen</span><span class="badge">USD 340.506</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="isu3-b" role="region" aria-labelledby="isu3-h" hidden>
+        <p style="margin-top:16px">Pengujian harga terhadap HBA November 2026 yang dikoreksi kalori ARB pada 52 dokumen BC 3.0 batu bara menunjukkan harga rata-rata tertimbang berada di atas acuan (rasio 121,9%), tetapi 3 dokumen (003543, 003450 dan 003625) berada di bawah acuan dengan total potensi selisih USD 340.506.</p>
+        <p>Dokumen 003543 LAMINDO INTER MULTIKON paling jauh di bawah acuan (rasio 89,75%, dengan potensi selisih USD 209.866). Dokumen tersebut dan dua dokumen lain dari eksportir yang sama (LAMINDO INTER MULTIKON) memakai ARB sekitar 2.960 kcal/kg dengan ADB sekitar 5.200 kcal/kg (rasio ADB/ARB 1,76), sehingga kebenaran ARB perlu dikonfirmasi karena ARB yang lebih tinggi akan menaikkan acuan dan memperbesar selisih.</p>
+        <p>Selain itu, pemilihan HS tidak konsisten dengan kalori Dimana 11 dokumen dengan HS Code 2701 memiliki ARB di bawah 4.100 kcal/kg. Contohnya:</p>
+        <ul>
+          <li>Nopen 003565 dengan ARB 3.992 kcal/kg, HS Code 27011900, sedangkan 003581 dengan ARB 3.998 kcal/kg dengan HS Code 27021000)</li>
+          <li>Nopen 003661 dengan HS Code 2702 (lignit) memiliki ARB 4.197 kcal/kg. Pos 2701.19 bersifat "lain-lain" sehingga kondisi ini belum tentu salah, tetapi klasifikasinya perlu diperiksa.</li>
+        </ul>
+        <p>Nilai PEB dapat bersifat provisional dan HBA bukan harga transaksi, sehingga dokumen di bawah acuan belum dapat disimpulkan sebagai pelanggaran. Tindak lanjut yang dapat dipertimbangkan adalah meminta klarifikasi dan kontrak penjualan serta invoice kepada eksportir atas dokumen di bawah acuan.</p>
+        <p class="related">Usulan terkait: <a href="#rek3">Rekomendasi 3</a></p>
+      </div>
+    </article>
+
+    <!-- Isu 4 -->
+    <article class="acc" id="isu4">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="isu4-b" id="isu4-h">
+        <span class="no">4</span>
+        <span><span class="tt">Ekspor rokok kepada pembeli perorangan dan pembeli yang bukan badan usaha</span>
+          <span class="badges"><span class="badge sev">17 dokumen</span><span class="badge">211,20 juta batang</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="isu4-b" role="region" aria-labelledby="isu4-h" hidden>
+        <p style="margin-top:16px">Sebanyak 54 dokumen hasil tembakau (539,22 juta batang) ditujukan kepada 18 pembeli di Filipina. Empat pembeli di antaranya tercatat dengan nama orang tanpa penanda badan usaha, dengan 17 dokumen dan 211,20 juta batang senilai Rp47,8 miliar, yaitu:</p>
+        <ul>
+          <li>NADEEM PUNTUKAN JAKARIA (5 dokumen, 80,00 juta batang)</li>
+          <li>SITTI MAZNAH A SAMPANG (2 dokumen, 20,40 juta batang)</li>
+          <li>DEFENSOR JR MATI (2 dokumen, 20,00 juta batang)</li>
+          <li>MR. JEFFREY GADJALY (penulisan lain: MR. JEFFREY GADLY dan JEFFREY GADJALI STORE) (8 dokumen, 90,80 juta batang)</li>
+        </ul>
+        <p>Rokok yang diekspor tidak dipungut cukai, sehingga identitas pembeli dan bukti bahwa barang benar-benar keluar dari daerah pabean menjadi penting.</p>
+        <p class="related">Usulan terkait: <a href="#rek4">Rekomendasi 4</a></p>
+      </div>
+    </article>
+
+    <!-- Isu 5 -->
+    <article class="acc" id="isu5">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="isu5-b" id="isu5-h">
+        <span class="no">5</span>
+        <span><span class="tt">Negara pembeli tercatat Indonesia dan ketidaksesuaian valuta</span>
+          <span class="badges"><span class="badge">16 dokumen</span><span class="badge">003579</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="isu5-b" role="region" aria-labelledby="isu5-h" hidden>
+        <p style="margin-top:16px">Sebanyak 16 dokumen BC 3.0 BORNEO SEAFOOD KALTARA (192 pos barang) mencantumkan negara pembeli INDONESIA untuk pembeli HOI SENG SEA PRODUCTS (TAWAU) SDN BHD, padahal valutanya MYR dan nama pembelinya memuat Tawau serta Sdn Bhd. Kesalahan ini membuat statistik negara tujuan tidak akurat. Dokumen yang sama juga tercantum dalam Tabel 11, sehingga pembetulan negara pembeli dapat diminta bersamaan dengan permintaan keterangan atas data yang identik.</p>
+        <p>Ketidaksesuaian valuta ditemukan pada dokumen 003579 milik TARAKAN FISERINDO SIPATUO (KPPBC TMP Tanjung Perak). Pembelinya MC FOOD SDN BHD. berada di Malaysia, tetapi valuta yang dicantumkan IDR dengan nilai tukar 1, satu-satunya dokumen berkurs 1 pada periode ini. Dokumen ini mencatat nilai ekspor IDR 587.700.000 untuk 25,2 ton ikan beku (frozen milkfish), atau Rp23.321 per kg, dan tidak mencantumkan HC. Perlu dikonfirmasi kepada eksportir apakah nilai tersebut memang dalam Rupiah atau valuta asing yang keliru dipilih, karena kesalahan valuta akan mengubah nilai ekspor setara Rupiah pada seluruh statistik.</p>
+        <p class="related">Usulan terkait: <a href="#rek1">Rekomendasi 1</a>, <a href="#rek5">Rekomendasi 5</a>, <a href="#isu1" data-open="isu1">Lihat isu 1</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- REKOMENDASI -->
+<section class="recs" id="rekomendasi" aria-labelledby="h-rek">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-rek">Rekomendasi dan Langkah Lanjut</h2><p>Usulan yang dapat dipertimbangkan adalah sebagai berikut:</p></div>
+    <div class="rec-grid">
+      <article class="rec" id="rek1">
+        <div class="no">1</div>
+        <h3>Menerbitkan surat panggilan atau melakukan Customs Visit Customer (CVC) kepada RUMBIA JAYA KALTARA dan BORNEO SEAFOOD KALTARA untuk meminta keterangan atas dokumen BC 3.0 dengan data yang identik, sekaligus meminta pembetulan negara pembeli pada dokumen BORNEO SEAFOOD KALTARA</h3>
+        <p class="related">Usulan terkait: <a href="#isu1" data-open="isu1">Isu 1</a>, <a href="#isu5" data-open="isu5">Isu 5</a></p>
+      </article>
+      <article class="rec" id="rek2">
+        <div class="no">2</div>
+        <h3>Asistensi kepada eksportir mengenai penulisan uraian barang sesuai PER-22/BC/2024, serta pengambilan barang contoh sewaktu-waktu untuk diuji di laboratorium BLBC sebagai langkah pencegahan praktik downgrading pada batu bara</h3>
+        <p class="related">Usulan terkait: <a href="#isu2" data-open="isu2">Isu 2</a></p>
+      </article>
+      <article class="rec" id="rek3">
+        <div class="no">3</div>
+        <h3>Meminta klarifikasi kepada eksportir atas dokumen di bawah acuan (003543, 003450 dan 003625)</h3>
+        <p class="related">Usulan terkait: <a href="#isu3" data-open="isu3">Isu 3</a></p>
+      </article>
+      <article class="rec" id="rek4">
+        <div class="no">4</div>
+        <h3>Meneliti profil pembeli rokok di Filipina, mencocokkan dokumen BC 3.0 rokok dengan CK-5 dan BC 1.1, meminta eksportir menyerahkan identitas dan izin impor pembeli, serta mengonfirmasi data NPWP eksportir yang tampak berupa NIK</h3>
+        <p class="related">Usulan terkait: <a href="#isu4" data-open="isu4">Isu 4</a></p>
+      </article>
+      <article class="rec" id="rek5">
+        <div class="no">5</div>
+        <h3>Meminta klarifikasi valuta dan nilai ekspor pada dokumen 003579 kepada TARAKAN FISERINDO SIPATUO</h3>
+        <p class="related">Usulan terkait: <a href="#isu5" data-open="isu5">Isu 5</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logos"><img src="../assets/logo-kemenkeu.png" alt="Logo Kementerian Keuangan" width="356" height="332" loading="lazy"><img src="../assets/logo-bea-cukai.png" alt="Logo Bea Cukai" width="809" height="686" loading="lazy"></div>
+      <p><b>Ditandatangani secara elektronik — Rizky Fajar Adi Putra</b></p>
+      <p>Laporan Analisis Entitas dan Komoditas dalam Pelayanan Ekspor pada KPPBC TMP B Tarakan, Periode November Tahun 2026.</p>
+      <p>Sumber data: CEISA 4.0, dokumen BC 3.0. Data diunduh pada tanggal 10 Desember 2026, sehingga dapat berbeda dengan kondisi terkini apabila ada dokumen BC 3.0 yang diajukan pembetulan setelah data diunduh.</p>
+      <p><a href="monitoring.html">Laporan Monitoring</a> | <a href="../">Semua laporan</a></p>
+    </div>
+    <a class="totop" href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Kembali ke atas</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" onerror="window.__chartFail=true"></script>
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function num(s){if(s==null||s==='-')return NaN;var m=String(s).match(/[\d.]+(?:,\d+)?/);if(!m)return NaN;return parseFloat(m[0].replace(/\./g,'').replace(',','.'))}
+
+/* ---------- DATA (dari laporan) ---------- */
+var T2=[["Batu bara", "55", "0", "0", "0", "55"], ["Aluminium", "8", "0", "0", "0", "8"], ["Pulp", "18", "0", "0", "0", "18"], ["Hasil tembakau", "58", "0", "0", "0", "58"], ["Hasil perikanan", "31", "29", "74", "1", "135"], ["Kayu & olahan kayu", "0", "32", "0", "0", "32"], ["Olahan perikanan", "0", "1", "1", "0", "2"]];
+var T2tot=["Total", "170", "62", "75", "1", "308"];
+var T3=[["1", "BERAU COAL", "26", "3.403,4", "Batu bara"], ["2", "KALIMANTAN ALUMINIUM INDUSTRY", "8", "2.333,0", "Aluminium"], ["3", "MANDIRI INTIPERKASA", "6", "798,2", "Batu bara"], ["4", "PHOENIX RESOURCES INTERNATIONAL", "18", "365,2", "Pulp"], ["5", "SUPRA BARA ENERGI", "4", "226,8", "Batu bara"], ["6", "ARTHA TUNGGAL MANDIRI", "5", "212,3", "Batu bara"], ["7", "MITRABARA ADIPERDANA", "2", "197,7", "Batu bara"], ["8", "BERAU BARA ABADI", "4", "187,3", "Batu bara"], ["9", "KALTIM JAYA BARA", "2", "180,1", "Batu bara"], ["10", "LAMINDO INTER MULTIKON", "3", "128,9", "Batu bara"]];
+var T4=[["1", "TRAFIGURA ASIA TRADING PTE LTD", "Singapura", "3", "1.857,0", "21,91%"], ["2", "PINE ENERGY PTE LTD", "Singapura", "13", "1.781,8", "21,02%"], ["3", "TNB FUEL SERVICES SDN. BHD.", "Malaysia", "3", "495,9", "5,85%"], ["4", "ZHEJIANG LYGEND INVESTMENT CO., LTD.", "Tiongkok", "5", "476,0", "5,62%"], ["5", "VITOL ASIA PTE LTD", "Singapura", "3", "372,8", "4,40%"], ["6", "RECURSOS TRADING FZCO", "Uni Emirat Arab", "18", "365,2", "4,31%"], ["7", "ADITYA BIRLA GLOBAL TRADING (SINGAPORE) PTE LTD", "Singapura", "2", "275,2", "3,25%"], ["8", "HK GOLDEN SAND INTERNATIONAL TRADING LIMITED", "Hong Kong SAR", "2", "267,4", "3,15%"], ["9", "BULK TRADING FAR EAST PTE. LTD", "Singapura", "2", "264,2", "3,12%"], ["10", "ADANI GLOBAL PTE LTD", "Singapura", "4", "262,0", "3,09%"]];
+var T5=[["Singapura", "115", "5.536,2", "65,31%", "Batu bara"], ["Tiongkok", "10", "705,6", "8,32%", "Aluminium"], ["Hong Kong SAR", "6", "594,8", "7,02%", "Batu bara"], ["Uni Emirat Arab", "22", "575,0", "6,78%", "Pulp"], ["Malaysia", "20", "498,6", "5,88%", "Batu bara"], ["Amerika Serikat", "5", "154,9", "1,83%", "Batu bara"], ["Swiss", "1", "125,7", "1,48%", "Batu bara"], ["Filipina", "54", "121,2", "1,43%", "Hasil tembakau"], ["Jepang", "45", "77,4", "0,91%", "Hasil perikanan"], ["Selandia Baru", "1", "65,8", "0,78%", "Batu bara"], ["Lainnya (5 negara)", "29", "21,2", "0,25%", "-"]];
+var T5tot=["Total", "308", "8.476,3", "", ""];
+var T6=[["2701, 2702", "Batu bara dan lignit", "5.512,2", "65,03%"], ["7601", "Aluminium primer", "2.333,0", "27,52%"], ["4705, 4412, 4409, 4408", "Kayu dan pulp", "401,6", "4,74%"], ["2402", "Tembakau (rokok)", "139,8", "1,65%"], ["0301, 0302, 0303, 0306, 0307, 1605", "Perikanan", "89,5", "1,06%"]];
+var T6tot=["", "Total", "8.476,3", ""];
+var T7=[["BERAU COAL", "26", "1.817,1", "77,67", "103,09", "129,74", "3.921 - 5.810", "3.403,4"], ["MANDIRI INTIPERKASA", "6", "442,5", "98,00", "99,40", "100,57", "4.725 - 4.748", "798,2"], ["SUPRA BARA ENERGI", "4", "108,0", "107,00", "115,71", "123,69", "4.641 - 5.448", "226,8"], ["ARTHA TUNGGAL MANDIRI", "5", "166,3", "65,81", "70,21", "79,26", "3.623 - 4.166", "212,3"], ["MITRABARA ADIPERDANA", "2", "93,5", "110,00", "117,01", "120,84", "5.700", "197,7"], ["BERAU BARA ABADI", "4", "202,4", "49,77", "51,02", "51,86", "3.440 - 3.446", "187,3"], ["KALTIM JAYA BARA", "2", "85,3", "92,00", "116,45", "123,00", "5.353 - 5.787", "180,1"], ["LAMINDO INTER MULTIKON", "3", "167,1", "39,13", "42,52", "44,39", "2.960 - 2.962", "128,9"], ["HAMPARAN ANUGRAH ABADI", "1", "63,0", "79,00", "79,00", "79,00", "4.197", "90,9"], ["PESONA KHATULISTIWA NUSANTARA", "2", "101,2", "46,89", "47,17", "47,43", "3.216", "86,6"]];
+var T7tot=["Total", "55", "3.246,3", "39,13", "93,50", "129,74", "2.960-5.810", "5.512,2"];
+var T8=[["HBA", "6.322", "125,60", "130,81", "5,21", "4,15%"], ["HBA I", "5.300", "97,85", "100,11", "2,26", "2,31%"], ["HBA II", "4.100", "69,28", "72,65", "3,37", "4,86%"], ["HBA III", "3.400", "46,64", "50,05", "3,41", "7,31%"]];
+var T9=[["HBA I", "P1", "9", "399,1", "122,29", "103,48", "118,18%"], ["HBA I", "P2", "2", "94,1", "114,74", "102,32", "112,13%"], ["HBA II", "P1", "9", "767,3", "104,12", "83,31", "124,97%"], ["HBA II", "P2", "14", "790,7", "104,89", "86,34", "121,49%"], ["HBA III", "P1", "8", "371,3", "64,63", "50,57", "127,81%"], ["HBA III", "P2", "10", "682,5", "64,72", "53,34", "121,34%"]];
+var T9tot=["Total", "", "52", "3.105,0", "93,59", "76,75", "121,94%"];
+var T10=[["003543", "LAMINDO INTER MULTIKON", "ADANI GLOBAL PTE LTD", "2.962", "39,13", "43,60", "89,75%", "209.866"], ["003450", "KALTIM JAYA BARA", "FLAME ASIA RESOURCES PTE LTD", "5.353", "92,00", "98,83", "93,09%", "122.940"], ["003625", "LAMINDO INTER MULTIKON", "ADANI GLOBAL PTE LTD", "2.960", "43,46", "43,57", "99,75%", "7.700"]];
+var T10tot=["Total", "", "", "", "", "", "", "340.506"];
+var DUP=[{"no": "1", "name": "RUMBIA JAYA KALTARA", "uraian": "IKAN TENGGIRI SEGAR, IKAN KERAPU SEGAR, IKAN ALU-ALU SEGAR, IKAN BAWAL HITAM SEGAR, IKAN MERAH SEGAR, IKAN BULAN-BULAN SEGAR, IKAN PUTIH SEGAR, IKAN PUPUT SEGAR, IKAN KURAU SEGAR, IKAN OSE SEGAR, IKAN BAWAL PUTIH SEGAR, IKAN KAKAP SEGAR, IKAN SENANGIN SEGAR dan UDANG PUTIH SEGAR (14 pos barang)", "rows": ["Nilai ekspor MYR 30.600", "Tonase 4.000 KGM", "Pembeli EH MARINE SDN BHD"], "note": "Seluruh 15 dokumen memuat data yang sama.", "nopen": ["003382", "003401", "003445", "003458", "003474", "003509", "003526", "003538", "003549", "003566", "003592", "003612", "003636", "003656", "003673"]}, {"no": "2", "name": "BORNEO SEAFOOD KALTARA", "uraian": "IKAN KAKAP MERAH SEGAR, IKAN TENGGIRI SEGAR, IKAN SENANGIN SEGAR, IKAN KERAPU SEGAR, IKAN OSE SEGAR, UDANG PUTIH SEGAR, IKAN ALU ALU SEGAR, IKAN BAMBANGAN SEGAR, IKAN BANDENG SEGAR, IKAN KURAU SEGAR, IKAN BANDENG TANPA DURI dan IKAN BAWAL PUTIH SEGAR (12 pos barang)", "rows": ["Nilai ekspor MYR 42.200", "Tonase 6.700 KGM", "Pembeli HOI SENG SEA PRODUCTS (TAWAU) SDN BHD"], "note": "Seluruh 16 dokumen memuat data yang sama.", "nopen": ["003380", "003398", "003424", "003448", "003459", "003473", "003500", "003524", "003535", "003547", "003560", "003590", "003614", "003640", "003651", "003675"]}];
+var T12=[["1", "RUMBIA JAYA KALTARA", "003382", "2026-I1.0-6500.0-K.I.1-002386", "01-11-2026"], ["2", "RUMBIA JAYA KALTARA", "003401", "2026-I1.0-6500.0-K.I.1-002398", "03-11-2026"], ["3", "RUMBIA JAYA KALTARA", "003445", "2026-I1.0-6500.0-K.I.1-002411", "05-11-2026"], ["4", "RUMBIA JAYA KALTARA", "003458", "2026-I1.0-6500.0-K.I.1-002428", "08-11-2026"], ["5", "RUMBIA JAYA KALTARA", "003474", "2026-I1.0-6500.0-K.I.1-002442", "10-11-2026"], ["6", "RUMBIA JAYA KALTARA", "003509", "2026-I1.0-6500.0-K.I.1-002459", "12-11-2026"], ["7", "RUMBIA JAYA KALTARA", "003526", "2026-I1.0-6500.0-K.I.1-002472", "13-11-2026"], ["8", "RUMBIA JAYA KALTARA", "003538", "2026-I1.0-6500.0-K.I.1-002483", "15-11-2026"], ["9", "RUMBIA JAYA KALTARA", "003549", "2026-I1.0-6500.0-K.I.1-002493", "18-11-2026"], ["10", "RUMBIA JAYA KALTARA", "003566", "2026-I1.0-6500.0-K.I.1-002506", "19-11-2026"], ["11", "RUMBIA JAYA KALTARA", "003592", "2026-I1.0-6500.0-K.I.1-002519", "22-11-2026"], ["12", "RUMBIA JAYA KALTARA", "003612", "2026-I1.0-6500.0-K.I.1-002533", "24-11-2026"], ["13", "RUMBIA JAYA KALTARA", "003636", "2026-I1.0-6500.0-K.I.1-002545", "25-11-2026"], ["14", "RUMBIA JAYA KALTARA", "003656", "2026-I1.0-6500.0-K.I.1-002566", "28-11-2026"], ["15", "RUMBIA JAYA KALTARA", "003673", "2026-I1.0-6500.0-K.I.1-002578", "30-11-2026"], ["16", "BORNEO SEAFOOD KALTARA", "003380", "2026-I1.0-6500.0-K.I.1-002381", "31-10-2026"], ["17", "BORNEO SEAFOOD KALTARA", "003398", "2026-I1.0-6500.0-K.I.1-002392", "02-11-2026"], ["18", "BORNEO SEAFOOD KALTARA", "003424", "2026-I1.0-6500.0-K.I.1-002405", "05-11-2026"], ["19", "BORNEO SEAFOOD KALTARA", "003448", "2026-I1.0-6500.0-K.I.1-002418", "06-11-2026"], ["20", "BORNEO SEAFOOD KALTARA", "003459", "2026-I1.0-6500.0-K.I.1-002432", "08-11-2026"], ["21", "BORNEO SEAFOOD KALTARA", "003473", "2026-I1.0-6500.0-K.I.1-002441", "09-11-2026"], ["22", "BORNEO SEAFOOD KALTARA", "003500", "2026-I1.0-6500.0-K.I.1-002452", "11-11-2026"], ["23", "BORNEO SEAFOOD KALTARA", "003524", "2026-I1.0-6500.0-K.I.1-002469", "13-11-2026"], ["24", "BORNEO SEAFOOD KALTARA", "003535", "2026-I1.0-6500.0-K.I.1-002478", "14-11-2026"], ["25", "BORNEO SEAFOOD KALTARA", "003547", "2026-I1.0-6500.0-K.I.1-002489", "17-11-2026"], ["26", "BORNEO SEAFOOD KALTARA", "003560", "2026-I1.0-6500.0-K.I.1-002500", "19-11-2026"], ["27", "BORNEO SEAFOOD KALTARA", "003590", "2026-I1.0-6500.0-K.I.1-002518", "21-11-2026"], ["28", "BORNEO SEAFOOD KALTARA", "003614", "2026-I1.0-6500.0-K.I.1-002530", "23-11-2026"], ["29", "BORNEO SEAFOOD KALTARA", "003640", "2026-I1.0-6500.0-K.I.1-002548", "25-11-2026"], ["30", "BORNEO SEAFOOD KALTARA", "003651", "2026-I1.0-6500.0-K.I.1-002562", "27-11-2026"], ["31", "BORNEO SEAFOOD KALTARA", "003675", "2026-I1.0-6500.0-K.I.1-002575", "29-11-2026"]];
+var GRP={'BERAU COAL':'t','MANDIRI INTIPERKASA':'t','SUPRA BARA ENERGI':'t','MITRABARA ADIPERDANA':'t','KALTIM JAYA BARA':'t','ARTHA TUNGGAL MANDIRI':'m','BERAU BARA ABADI':'m','HAMPARAN ANUGRAH ABADI':'m','LAMINDO INTER MULTIKON':'r','PESONA KHATULISTIWA NUSANTARA':'r'};
+T7.forEach(function(r){r[8]=GRP[r[0]]});
+
+/* ---------- TABLE BUILDER ---------- */
+function table(cols,rows,total,opt){
+  opt=opt||{};
+  var h='<table><thead><tr>';
+  cols.forEach(function(c,i){
+    h+='<th scope="col" class="'+(c.n?'n':'')+'"'+(opt.sortable?' aria-sort="none" data-col="'+i+'"':'')+'>'+(opt.sortable?'<button class="sort-btn" type="button">'+esc(c.l)+'</button>':esc(c.l))+'</th>';
+  });
+  h+='</tr></thead><tbody>';
+  rows.forEach(function(r){
+    h+='<tr>';
+    cols.forEach(function(c,i){h+='<td class="'+(c.n?'n':'')+(c.w?' wrapcell':'')+'">'+esc(r[i])+'</td>'});
+    h+='</tr>';
+  });
+  h+='</tbody>';
+  if(total){h+='<tfoot><tr>';cols.forEach(function(c,i){h+='<td class="'+(c.n?'n':'')+'">'+esc(total[i])+'</td>'});h+='</tr></tfoot>'}
+  return h+'</table>';
+}
+function put(id,html){var el=document.getElementById(id);if(el)el.innerHTML=html}
+
+put('t2',table([{l:'Komoditas'},{l:'Tarakan',n:1},{l:'Tanjung Perak',n:1},{l:'Soekarno-Hatta',n:1},{l:'Juanda',n:1},{l:'Total',n:1}],T2,T2tot));
+put('t3',table([{l:'No.'},{l:'Nama Eksportir'},{l:'Jumlah Dokumen',n:1},{l:'Nilai (Rp miliar)',n:1},{l:'Komoditas'}],T3));
+put('t4',table([{l:'No.'},{l:'Nama Pembeli'},{l:'Negara'},{l:'Jumlah Dok.',n:1},{l:'Nilai (Rp miliar)',n:1},{l:'% Nilai',n:1}],T4));
+put('t5',table([{l:'Negara Pembeli'},{l:'Jumlah Dok.',n:1},{l:'Nilai (Rp miliar)',n:1},{l:'% Nilai',n:1},{l:'Komoditas Dominan (nilai)'}],T5,T5tot));
+put('t6',table([{l:'Pos HS'},{l:'Uraian'},{l:'Nilai (Rp miliar)',n:1},{l:'% Nilai',n:1}],T6,T6tot));
+put('t8t',table([{l:'Kelompok'},{l:'Kalori acuan (kcal/kg GAR)',n:1},{l:'HBA P1 (USD/t)',n:1},{l:'HBA P2 (USD/t)',n:1},{l:'Selisih (USD/t)',n:1},{l:'Perubahan P1 ke P2',n:1}],T8));
+put('t9t',table([{l:'Kelompok HBA'},{l:'Periode'},{l:'Jumlah Dok.',n:1},{l:'Volume (ribu ton)',n:1},{l:'Harga rata-rata (USD/t)',n:1},{l:'Acuan terkoreksi rata-rata (USD/t)',n:1},{l:'Rasio harga/acuan',n:1}],T9,T9tot));
+put('t10t',table([{l:'Nopen'},{l:'Eksportir',w:1},{l:'Pembeli',w:1},{l:'ARB (kcal/kg)',n:1},{l:'Harga (USD/t)',n:1},{l:'Acuan terkoreksi (USD/t)',n:1},{l:'Rasio',n:1},{l:'Potensi selisih (USD)',n:1}],T10,T10tot));
+
+var T7cols=[{l:'Eksportir'},{l:'Dok.',n:1},{l:'Volume (ribu ton)',n:1},{l:'Harga Min (USD/t)',n:1},{l:'Harga Rata-rata',n:1},{l:'Harga Maks',n:1},{l:'Kalori ARB (kcal/kg)',n:1},{l:'Nilai (Rp miliar)',n:1}];
+var t7state={col:-1,dir:1};
+function renderT7(){
+  var rows=T7.slice();
+  if(t7state.col>=0){
+    var c=t7state.col;
+    rows.sort(function(a,b){
+      if(c===0)return a[0].localeCompare(b[0],'id')*t7state.dir;
+      var x=num(a[c]),y=num(b[c]);
+      if(isNaN(x)&&isNaN(y))return 0;if(isNaN(x))return 1;if(isNaN(y))return -1;
+      return (x-y)*t7state.dir;
+    });
+  }
+  put('t7',table(T7cols,rows,T7tot,{sortable:true}));
+  $$('#t7 th[data-col]').forEach(function(th){
+    var c=+th.dataset.col;
+    if(c===t7state.col)th.setAttribute('aria-sort',t7state.dir===1?'ascending':'descending');
+    th.querySelector('button').addEventListener('click',function(){
+      if(t7state.col===c)t7state.dir*=-1;else{t7state.col=c;t7state.dir=1}
+      renderT7();
+      var nb=$('#t7 th[data-col="'+c+'"] button');if(nb)nb.focus();
+    });
+  });
+}
+renderT7();
+
+/* Tabel 11: blok duplikasi */
+(function(){
+  function chips(a){return '<ul class="chips">'+a.map(function(n){return '<li class="chip">'+esc(n)+'</li>'}).join('')+'</ul>'}
+  function block(b){
+    return '<div class="dup"><h4>'+esc(b.no)+'. '+esc(b.name)+'</h4><p class="urai"><b>Uraian barang:</b> '+esc(b.uraian)+'</p>'+
+      table([{l:'Data BC 3.0 yang sama',w:1}],b.rows.map(function(x){return [x]}))+
+      '<p class="cap" style="margin:12px 0 0">'+esc(b.note)+'</p><p class="cap" style="margin:0">Nopen ('+b.nopen.length+' dokumen)</p>'+chips(b.nopen)+'</div>';
+  }
+  put('t11',DUP.map(block).join(''));
+})();
+
+/* Tabel 12 dengan filter */
+var T12cols=[{l:'No.'},{l:'Nama Perusahaan'},{l:'Nopen BC 3.0'},{l:'Nomor Health Certificate'},{l:'Tanggal HC',n:1}];
+function renderT12(){
+  var f=$('#f12').value;
+  var rows=T12.filter(function(r){return !f||r[1]===f});
+  put('t12',table(T12cols,rows));
+}
+$('#f12').addEventListener('change',renderT12);renderT12();
+
+/* ---------- TOGGLES ---------- */
+$$('[data-toggle]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.getAttribute('aria-controls'));
+    var open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open));
+    t.hidden=open;
+    b.querySelector('span').textContent=open?b.dataset.show:b.dataset.hide;
+  });
+});
+
+/* ---------- ACCORDION ---------- */
+function setAcc(art,open){
+  var b=$('.acc-btn',art),body=document.getElementById(b.getAttribute('aria-controls'));
+  b.setAttribute('aria-expanded',String(open));body.hidden=!open;
+}
+$$('.acc-btn').forEach(function(b){b.addEventListener('click',function(){setAcc(b.closest('.acc'),b.getAttribute('aria-expanded')!=='true')})});
+$('#openAll').addEventListener('click',function(){$$('.acc').forEach(function(a){setAcc(a,true)})});
+$('#closeAll').addEventListener('click',function(){$$('.acc').forEach(function(a){setAcc(a,false)})});
+$$('[data-open]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var art=document.getElementById(a.dataset.open);if(art)setAcc(art,true);
+  });
+});
+function openFromHash(){
+  var h=location.hash.slice(1);if(!h)return;
+  var el=document.getElementById(h);if(el&&el.classList.contains('acc'))setAcc(el,true);
+}
+window.addEventListener('hashchange',openFromHash);
+
+/* ---------- TABS ---------- */
+var chartInits={},charts={};
+function ensureChart(id){
+  if(charts[id]){charts[id].resize();return}
+  if(chartInits[id]&&typeof Chart!=='undefined'){try{charts[id]=chartInits[id]()}catch(e){console.error(e)}}
+}
+function ensurePanelCharts(p){$$('canvas[data-chart]',p).forEach(function(c){ensureChart(c.dataset.chart)})}
+$$('[data-tabs]').forEach(function(list){
+  var tabs=$$('[role=tab]',list);
+  function select(t,focus){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;
+      var p=document.getElementById(x.getAttribute('aria-controls'));p.hidden=!on;
+    });
+    var p=document.getElementById(t.getAttribute('aria-controls'));
+    requestAnimationFrame(function(){ensurePanelCharts(p)});
+    if(focus)t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t)});
+    t.addEventListener('keydown',function(e){
+      var n=null;
+      if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+      else if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+      else if(e.key==='Home')n=tabs[0];
+      else if(e.key==='End')n=tabs[tabs.length-1];
+      if(n){e.preventDefault();select(n,true)}
+    });
+  });
+});
+
+/* ---------- NAV ---------- */
+var mb=$('#menuBtn'),mp=$('#menuPanel');
+mb.addEventListener('click',function(){var o=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',String(!o));mp.hidden=o});
+$$('a',mp).forEach(function(a){a.addEventListener('click',function(){mb.setAttribute('aria-expanded','false');mp.hidden=true})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mp.hidden){mb.setAttribute('aria-expanded','false');mp.hidden=true;mb.focus()}});
+var links=$$('nav.jump a');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){a.removeAttribute('aria-current');if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','true')});
+      }
+    });
+  },{rootMargin:'-35% 0px -60% 0px'});
+  ['ringkasan','gambaran','entitas','komoditas','temuan','rekomendasi'].forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});
+}
+
+/* ---------- CHARTS ---------- */
+var chartOK=(typeof Chart!=='undefined');
+function failCharts(){
+  $$('[data-chartwrap]').forEach(function(w){w.classList.add('no-chart')});
+  ['t2','t3','t4','t6'].forEach(function(id){
+    var t=document.getElementById(id);if(t){t.hidden=false;var b=$('[data-toggle="'+id+'"]');if(b){b.setAttribute('aria-expanded','true');b.querySelector('span').textContent=b.dataset.hide}}
+  });
+  var lb=$('#logBtn');if(lb)lb.hidden=true;
+}
+if(!chartOK){failCharts()}
+else{
+  var FONT='"Plus Jakarta Sans", system-ui, sans-serif';
+  var P={c1:'#0B1F3A',c2:'#163A63',c3:'#2D5C8F',c4:'#94A3B8',c5:'#CBD5E1',sig:'#E0A800',sigEdge:'#7A5B00',sheet:'#fff'};
+  var INK='#0B1F3A',MUTED='#475569',GRID='#E2E8F0';
+  var NARROW=window.innerWidth<640;
+  function wrap(s,n){var w=s.split(' '),lines=[],cur='';w.forEach(function(x){if((cur+' '+x).trim().length>n&&cur){lines.push(cur);cur=x}else cur=(cur+' '+x).trim()});if(cur)lines.push(cur);return lines}
+  function setH(id,rows,per,extra){var b=document.getElementById('box-'+id);if(b)b.style.height=(rows*per+extra)+'px'}
+  var fmt=function(v){return Number(v).toLocaleString('id-ID')};
+  Chart.defaults.font.family=FONT;Chart.defaults.font.size=12;Chart.defaults.color=MUTED;
+  Chart.defaults.animation=window.matchMedia('(prefers-reduced-motion: reduce)').matches?false:{duration:600,easing:'easeOutQuart'};
+
+  var valueLabels={id:'valueLabels',afterDatasetsDraw:function(chart,args,opt){
+    if(!opt||!opt.texts)return;var ctx=chart.ctx,meta=chart.getDatasetMeta(0),xs=chart.scales.x;
+    ctx.save();ctx.font='700 11px '+FONT;ctx.fillStyle=INK;ctx.textBaseline='middle';
+    meta.data.forEach(function(bar,i){var t=opt.texts[i];if(t==null)return;var x=isFinite(bar.x)?bar.x:xs.left;ctx.fillText(t,Math.max(x,xs.left)+6,bar.y)});
+    ctx.restore();
+  }};
+  var avgDots={id:'avgDots',afterDatasetsDraw:function(chart,args,opt){
+    if(!opt||!opt.avg)return;var ctx=chart.ctx,meta=chart.getDatasetMeta(0),xs=chart.scales.x;
+    ctx.save();
+    meta.data.forEach(function(bar,i){var x=xs.getPixelForValue(opt.avg[i]),y=bar.y;ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle=P.sheet;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=INK;ctx.stroke()});
+    ctx.restore();
+  }};
+  var baseOpt=function(){return{indexAxis:'y',responsive:true,maintainAspectRatio:false,layout:{padding:{right:NARROW?48:64}},
+    plugins:{legend:{display:false},tooltip:{backgroundColor:INK,titleFont:{family:FONT,weight:'700'},bodyFont:{family:FONT},padding:10,cornerRadius:6}},
+    scales:{x:{grid:{color:GRID},border:{display:false},ticks:{maxRotation:0,callback:function(v){return fmt(v)}}},y:{grid:{display:false},border:{display:false},ticks:{color:INK,font:{weight:'600',size:NARROW?11:12}}}}}};
+
+  // c2 stacked
+  setH('c2',7,44,100);
+  chartInits.c2=function(){
+    var offices=['Tarakan','Tanjung Perak','Soekarno-Hatta','Juanda'],cols=[P.c1,P.c3,P.c4,P.c5];
+    var o=baseOpt();o.layout.padding.right=8;o.plugins.legend={display:true,position:'bottom',labels:{boxWidth:12,boxHeight:12,usePointStyle:false,color:MUTED}};
+    o.scales.x.stacked=true;o.scales.y.stacked=true;o.scales.x.title={display:true,text:'Jumlah dokumen BC 3.0',color:MUTED};
+    o.plugins.tooltip.callbacks={label:function(c){return c.dataset.label+': '+c.parsed.x+' dokumen'}};
+    return new Chart(document.querySelector('[data-chart=c2]'),{type:'bar',data:{labels:T2.map(function(r){return wrap(r[0],NARROW?12:30)}),datasets:offices.map(function(n,i){return{label:n,data:T2.map(function(r){return num(r[i+1])}),backgroundColor:cols[i],borderColor:i===3?P.c4:undefined,borderWidth:i===3?1:0,borderRadius:0}})},options:o});
+  };
+  // c3 eksportir
+  setH('c3',10,42,60);
+  chartInits.c3=function(){
+    var cmap={'Batu bara':P.c1,'Aluminium':P.sig,'Pulp':P.c4};
+    var o=baseOpt();o.scales.x.title={display:true,text:'Nilai ekspor (Rp miliar)',color:MUTED};
+    o.plugins.valueLabels={texts:T3.map(function(r){return r[3]})};
+    o.plugins.tooltip.callbacks={label:function(c){var r=T3[c.dataIndex];return 'Rp'+r[3]+' miliar, '+r[2]+' dokumen, '+r[4]},title:function(c){return T3[c[0].dataIndex][1]}};
+    return new Chart(document.querySelector('[data-chart=c3]'),{type:'bar',plugins:[valueLabels],data:{labels:T3.map(function(r){return wrap(r[1],NARROW?16:30)}),datasets:[{data:T3.map(function(r){return num(r[3])}),backgroundColor:T3.map(function(r){return cmap[r[4]]}),borderColor:T3.map(function(r){return r[4]==='Aluminium'?P.sigEdge:'transparent'}),borderWidth:1,borderRadius:3,barThickness:NARROW?20:22}]},options:o});
+  };
+  // c4 pembeli
+  setH('c4',10,NARROW?58:46,60);
+  chartInits.c4=function(){
+    var o=baseOpt();o.scales.x.title={display:true,text:'Nilai ekspor (Rp miliar)',color:MUTED};
+    o.plugins.valueLabels={texts:T4.map(function(r){return r[4]})};
+    o.plugins.tooltip.callbacks={title:function(c){return T4[c[0].dataIndex][1]},label:function(c){var r=T4[c.dataIndex];return ['Negara: '+r[2],'Jumlah dok.: '+r[3],'Nilai: Rp'+r[4]+' miliar','% Nilai: '+r[5]]}};
+    return new Chart(document.querySelector('[data-chart=c4]'),{type:'bar',plugins:[valueLabels],data:{labels:T4.map(function(r){return wrap(r[1],NARROW?18:30)}),datasets:[{data:T4.map(function(r){return num(r[4])}),backgroundColor:P.c2,borderRadius:3,barThickness:NARROW?20:22}]},options:o});
+  };
+  // c5 negara
+  setH('c5',11,40,60);
+  chartInits.c5=function(){
+    var o=baseOpt();o.scales.x.max=75;o.scales.x.title={display:true,text:'% nilai ekspor',color:MUTED};
+    o.scales.x.ticks.callback=function(v){return v+'%'};
+    o.plugins.valueLabels={texts:T5.map(function(r){return r[3]})};
+    o.plugins.tooltip.callbacks={label:function(c){var r=T5[c.dataIndex];return [r[3]+' nilai, Rp'+r[2]+' miliar','Jumlah dok.: '+r[1]+', komoditas dominan: '+r[4]]}};
+    return new Chart(document.querySelector('[data-chart=c5]'),{type:'bar',plugins:[valueLabels],data:{labels:T5.map(function(r){return wrap(r[0],NARROW?16:30)}),datasets:[{data:T5.map(function(r){return num(r[3])}),backgroundColor:T5.map(function(r,i){return i===0?P.c1:P.c3}),borderRadius:3,barThickness:20}]},options:o});
+  };
+  // c6 komposisi (linear / log)
+  setH('c6',5,56,70);
+  var logOn=false;
+  function c6data(){return T6.map(function(r){return num(r[2])})}
+  chartInits.c6=function(){
+    var o=baseOpt();o.scales.x.title={display:true,text:'Nilai ekspor (Rp miliar)',color:MUTED};
+    o.plugins.valueLabels={texts:T6.map(function(r){return r[2]})};
+    o.plugins.tooltip.callbacks={title:function(c){var r=T6[c[0].dataIndex];return r[0]+', '+r[1]},label:function(c){var r=T6[c.dataIndex];return 'Rp'+r[2]+' miliar, '+r[3]+' nilai'}};
+    return new Chart(document.querySelector('[data-chart=c6]'),{type:'bar',plugins:[valueLabels],data:{labels:T6.map(function(r){return wrap(r[0]+' '+r[1],NARROW?20:40)}),datasets:[{data:c6data(),backgroundColor:T6.map(function(r,i){return i===0?P.c1:(i===1?P.sig:P.c3)}),borderColor:T6.map(function(r,i){return i===1?P.sigEdge:'transparent'}),borderWidth:1,borderRadius:3,barThickness:24}]},options:o});
+  };
+  $('#logBtn').addEventListener('click',function(){
+    logOn=!logOn;this.setAttribute('aria-pressed',String(logOn));this.textContent=logOn?'Skala linear':'Skala logaritmik';
+    var c=charts.c6;if(!c)return;
+    c.options.scales.x=Object.assign({},c.options.scales.x,logOn?{type:'logarithmic',min:10,max:10000,ticks:{callback:function(v){return [10,100,1000,10000].indexOf(v)>=0?fmt(v):''}}}:{type:'linear',min:undefined,max:undefined,ticks:{callback:function(v){return fmt(v)}}});
+    c.data.datasets[0].data=c6data();c.update();
+  });
+  // c7 batu bara rentang harga
+  setH('c7',10,NARROW?44:36,70);
+  chartInits.c7=function(){
+    var grp={t:P.c2,r:P.sig,m:P.c4},gname={t:'Kelompok harga tinggi',r:'Kelompok harga rendah',m:'Kelompok harga menengah'};
+    var o=baseOpt();o.layout.padding.right=12;
+    o.scales.x.min=30;o.scales.x.max=135;o.scales.x.title={display:true,text:'Harga satuan (USD per ton)',color:MUTED};
+    o.plugins.avgDots={avg:T7.map(function(r){return num(r[4])})};
+    o.plugins.tooltip.callbacks={title:function(c){return T7[c[0].dataIndex][0]},label:function(c){var r=T7[c.dataIndex];return ['Rentang: USD '+r[3]+' sampai USD '+r[5]+' per ton','Rata-rata: USD '+r[4]+' per ton','Jumlah dok.: '+r[1]+', '+gname[r[8]]]}};
+    return new Chart(document.querySelector('[data-chart=c7]'),{type:'bar',plugins:[avgDots],data:{labels:T7.map(function(r){return wrap(r[0],NARROW?16:30)}),datasets:[{data:T7.map(function(r){return [num(r[3]),num(r[5])]}),backgroundColor:T7.map(function(r){return grp[r[8]]}),borderColor:T7.map(function(r){return r[8]==='r'?P.sigEdge:'transparent'}),borderWidth:1,borderRadius:3,barThickness:NARROW?14:16,borderSkipped:false}]},options:o});
+  };
+}
+
+/* visible charts on load (after fonts) */
+function initVisible(){
+  if(!chartOK)return;
+  $$('canvas[data-chart]').forEach(function(c){if(c.offsetParent!==null)ensureChart(c.dataset.chart)});
+}
+var fontsDone=false;function go(){if(fontsDone)return;fontsDone=true;initVisible();openFromHash()}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);setTimeout(go,1800)}else go();
+
+/* print: show all, build all charts */
+window.addEventListener('beforeprint',function(){
+  if(!chartOK)return;
+  $$('[role=tabpanel][hidden]').forEach(function(p){p.dataset.wasHidden='1';p.hidden=false});
+  $$('canvas[data-chart]').forEach(function(c){ensureChart(c.dataset.chart)});
+});
+window.addEventListener('afterprint',function(){
+  $$('[role=tabpanel][data-was-hidden]').forEach(function(p){p.hidden=true;delete p.dataset.wasHidden});
+});
+})();
+</script>
+</body>
+</html>

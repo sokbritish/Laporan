@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laporan Monitoring Realisasi Kegiatan Ekspor — KPPBC TMP B Tarakan, November 2026</title>
+<meta name="description" content="Laporan monitoring realisasi kegiatan ekspor pada KPPBC TMP B Tarakan, periode November 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-900:#0B1F3A; --navy-700:#163A63; --navy-500:#2D5C8F;
+  --slate-600:#475569; --slate-400:#94A3B8; --slate-300:#CBD5E1; --slate-200:#E2E8F0; --slate-100:#EEF1F5;
+  --gold-500:#E0A800; --gold-700:#7A5B00; --red-700:#B42318;
+  --bg:#F6F7F9; --surface:#FFFFFF; --ink:var(--navy-900); --muted:var(--slate-600);
+  --line:var(--slate-200);
+  --radius:12px;
+  --gutter:16px;
+  --bar-h:64px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar-h) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums;caret-color:var(--navy-500);overflow-x:hidden}
+::selection{background:var(--navy-700);color:#fff}
+*{scrollbar-color:var(--slate-400) transparent;scrollbar-width:thin}
+img{max-width:100%;display:block}
+a{color:var(--navy-500);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--navy-900)}
+:focus-visible{outline:2px solid var(--navy-500);outline-offset:2px;border-radius:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0 0 1em;max-width:72ch}
+.num,td.n,th.n{font-variant-numeric:tabular-nums}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--gutter)}
+@media(min-width:900px){.wrap{padding:0 32px}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);height:var(--bar-h)}
+.topbar .wrap{height:100%;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none;color:var(--ink)}
+.brand img{height:36px;width:auto}
+.brand .t{display:flex;flex-direction:column;line-height:1.25;min-width:0;margin-left:4px}
+.brand .t b{font-size:.78rem;font-weight:700;letter-spacing:.01em}
+.brand .t span{font-size:.72rem;color:var(--muted);font-weight:500}
+nav.jump{display:none}
+nav.jump ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav.jump a{display:block;padding:8px 11px;font-size:.84rem;font-weight:600;color:var(--muted);text-decoration:none;border-radius:6px;position:relative;white-space:nowrap}
+nav.jump a:hover{color:var(--ink);background:var(--slate-100)}
+nav.jump a[aria-current="true"]{color:var(--ink)}
+nav.jump a[aria-current="true"]::after{content:"";position:absolute;left:11px;right:11px;bottom:0;height:2px;background:var(--gold-500)}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--slate-300);background:#fff;border-radius:8px;padding:8px 12px;font-weight:600;font-size:.86rem}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gutter) 16px;box-shadow:0 12px 24px -12px rgba(11,31,58,.18)}
+.menu-panel[hidden]{display:none}
+.menu-panel a{display:block;padding:12px 4px;border-bottom:1px solid var(--slate-100);text-decoration:none;color:var(--ink);font-weight:600}
+@media(min-width:1000px){nav.jump{display:block}.menu-btn,.menu-panel{display:none!important}}
+@media(max-width:560px){.brand .t{display:none}}
+@media(min-width:561px) and (max-width:1100px){.brand .t span{display:none}}
+
+/* hero */
+.hero{background:var(--surface);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding-top:56px;padding-bottom:64px}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:800;letter-spacing:-.02em;line-height:1.08}
+.hero .sub{font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:500;color:var(--navy-700);margin:14px 0 0}
+.hero .period{display:inline-block;margin:18px 0 0;font-weight:700;font-size:.9rem;padding:5px 0;border-top:3px solid var(--gold-500);color:var(--ink)}
+.hero .purpose{margin:20px 0 0;color:#1E293B}
+.meta{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;font-size:.88rem;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:700}
+.note{font-size:.82rem;color:var(--muted);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line);max-width:60ch}
+.hero figure{margin:0}
+.hero .ph{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;background:var(--navy-900)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.reveal{animation:rise .9s var(--ease) both}
+.reveal.d2{animation-delay:.12s}.reveal.d3{animation-delay:.24s}
+@keyframes rise{from{transform:translateY(12px)}to{transform:none}}
+
+/* sections */
+section.sec{padding:56px 0 8px}
+@media(min-width:900px){section.sec{padding:80px 0 12px}}
+.sec-head{margin-bottom:28px}
+.sec-head h2{font-size:clamp(1.55rem,3vw,2.2rem);font-weight:800;letter-spacing:-.015em;padding-top:14px;position:relative}
+.sec-head h2::before{content:"";position:absolute;top:0;left:0;width:44px;height:3px;background:var(--gold-500)}
+.sec-head p{margin:10px 0 0;color:var(--muted)}
+h3.sub-h{font-size:1.15rem;font-weight:700;margin:36px 0 12px}
+h4{font-size:1rem;font-weight:700;margin:20px 0 8px}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(3,1fr)}}
+.kpi{padding:18px 18px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.kpi .v{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
+.kpi .v{overflow-wrap:normal}
+.kpi .v small{font-size:.5em;font-weight:700;letter-spacing:0;color:var(--navy-700);margin-left:5px;white-space:nowrap}
+@media(max-width:420px){.kpi .v small{display:block;margin:3px 0 0;font-size:.62em}}
+.kpi .l{font-weight:600;font-size:.9rem;margin-top:6px}
+.kpi .s{font-size:.78rem;color:var(--muted);margin-top:2px}
+
+.two{display:grid;gap:32px;margin-top:40px}
+@media(min-width:960px){.two{grid-template-columns:1.25fr .75fr;gap:56px}}
+.points{list-style:none;margin:0;padding:0;counter-reset:p}
+.points li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;gap:6px;padding:14px 0;border-top:1px solid var(--line)}
+.points li:last-child{border-bottom:1px solid var(--line)}
+.points li::before{content:counter(p);font-weight:800;color:var(--gold-700);font-size:1.05rem}
+.points p{margin:0}
+.points strong{font-weight:700}
+.issue-strip{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.issue-strip a{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:baseline;padding:10px 12px;border:1px solid var(--line);background:var(--surface);border-radius:10px;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;line-height:1.35}
+.issue-strip a:hover{border-color:var(--navy-500)}
+.issue-strip b{color:var(--gold-700);font-weight:800;font-size:1rem}
+h3.mini{font-size:.95rem;font-weight:700;margin:0 0 12px}
+
+/* panels / cards */
+.panel-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+@media(min-width:700px){.panel-card{padding:28px}}
+.chart-box{position:relative;width:100%}
+.chart-fallback{display:none;padding:14px;background:var(--slate-100);border-radius:8px;font-size:.9rem;color:var(--muted)}
+.no-chart .chart-fallback{display:block}
+.no-chart .chart-box{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;font-size:.82rem;color:var(--muted);list-style:none;padding:0}
+.legend li{display:flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.legend .dot{border-radius:50%;background:#fff!important;border:2px solid var(--navy-900)}
+.cap{font-size:.82rem;color:var(--muted);margin:10px 0 0;max-width:none}
+.insight{margin:0 0 18px;font-weight:500;color:var(--ink)}
+
+/* tables */
+.tbl-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border:1px solid var(--slate-300);background:#fff;border-radius:8px;font-weight:600;font-size:.86rem}
+.tbl-toggle:hover{border-color:var(--navy-500);background:var(--slate-100)}
+.tbl-toggle svg,.acc-btn svg{transition:transform .25s var(--ease);flex:none}
+.tbl-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.table-wrap{margin-top:12px;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff;position:relative}
+.table-wrap[hidden]{display:none}
+.scroll-hint{display:none;font-size:.75rem;color:var(--muted);margin:8px 0 0;max-width:none}
+@media(max-width:900px){.table-wrap:not([hidden]) + .scroll-hint,.scroll-hint.on{display:block}}
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--slate-100)}
+thead th{background:var(--slate-100);font-weight:700;font-size:.78rem;color:var(--navy-700);white-space:nowrap;border-bottom:1px solid var(--line)}
+th.n,td.n{text-align:right;white-space:nowrap}
+tbody tr:hover td{background:#FAFBFC}
+tfoot td,tr.total td{font-weight:800;background:var(--slate-100);border-top:1px solid var(--slate-300)}
+td.wrapcell{min-width:220px}
+.sort-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-weight:700;color:inherit}
+.sort-btn:focus-visible{outline:2px solid var(--navy-500);outline-offset:2px}
+.sort-btn::after{content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid var(--slate-400);margin-left:2px}
+th[aria-sort="ascending"] .sort-btn::after{border-top:0;border-bottom:5px solid var(--navy-900)}
+th[aria-sort="descending"] .sort-btn::after{border-top-color:var(--navy-900)}
+.empty{padding:22px;text-align:center;color:var(--muted)}
+
+/* tabs */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto;margin-bottom:24px;-webkit-overflow-scrolling:touch}
+.tabs [role=tab]{background:none;border:0;padding:12px 16px;font-weight:600;font-size:.92rem;color:var(--muted);white-space:nowrap;position:relative;border-radius:6px 6px 0 0}
+.tabs [role=tab]:hover{color:var(--ink);background:var(--slate-100)}
+.tabs [role=tab][aria-selected="true"]{color:var(--ink);font-weight:700}
+.tabs [role=tab][aria-selected="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;background:var(--gold-500)}
+[role=tabpanel][hidden]{display:none}
+.tabs.sub [role=tab]{font-size:.86rem;padding:10px 14px}
+
+/* facts */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 22px;background:#fff}
+@media(min-width:760px){.stats.c3{grid-template-columns:repeat(3,1fr)}.stats.c6{grid-template-columns:repeat(3,1fr)}.stats.c4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1000px){.stats.c6{grid-template-columns:repeat(6,1fr)}}
+.stat{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.stat b{display:block;font-size:1.2rem;font-weight:800;letter-spacing:-.01em;line-height:1.2;overflow-wrap:anywhere}
+.stat span{font-size:.78rem;color:var(--muted);display:block;margin-top:2px}
+.callouts{display:grid;gap:14px;margin:22px 0}
+@media(min-width:900px){.callouts{grid-template-columns:1fr 1fr}}
+.callout{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.callout h4{margin:0 0 6px;font-size:.95rem}
+.callout p{margin:0 0 .6em;font-size:.92rem}
+.callout p:last-child{margin-bottom:0}
+.callout.warn h4{color:var(--red-700)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0 12px;padding:0}
+.chip{display:inline-block;padding:3px 9px;font-size:.8rem;font-weight:600;background:var(--slate-100);border:1px solid var(--line);border-radius:999px;color:var(--navy-700)}
+.chip.name{border-radius:6px}
+.fig{margin:0}
+.fig .ph{border-radius:10px;overflow:hidden;background:var(--navy-900)}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+.split{display:grid;gap:24px;margin:24px 0}
+@media(min-width:900px){.split{grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}}
+.progress{margin:10px 0 4px}
+.progress .bar{height:12px;background:var(--slate-200);border-radius:6px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:var(--navy-700)}
+.progress .lab{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+.vlegal{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--navy-700);padding:8px 12px;border:1px solid var(--slate-300);border-radius:8px;background:#fff;font-size:.9rem}
+.three{display:grid;gap:18px;margin-top:6px}
+@media(min-width:1000px){.three{grid-template-columns:repeat(3,1fr)}}
+.fact-card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.fact-card .body{padding:18px}
+.fact-card h4{margin:0 0 4px;font-size:1.05rem}
+.fact-card .hs{font-size:.78rem;color:var(--muted);margin:0 0 10px;font-weight:600}
+.fact-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.88rem}
+.fact-card dt{color:var(--muted)}
+.fact-card dd{margin:0;font-weight:600;text-align:right}
+.fact-card p{font-size:.88rem;margin:12px 0 0}
+.fact-card .ph{aspect-ratio:16/9}
+.fact-card .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
+.fact-card figcaption{font-size:.74rem;color:var(--muted);padding:6px 18px 0}
+.scale{position:relative;height:84px;margin:18px 0 8px}
+.scale .track{position:absolute;left:0;right:0;top:36px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--slate-200),var(--slate-300))}
+.scale .mk{position:absolute;top:30px;width:3px;height:22px;background:var(--navy-900);border-radius:2px}
+.scale .mk.exp{background:var(--gold-500);box-shadow:0 0 0 1px var(--gold-700)}
+.scale .ml{position:absolute;font-size:.8rem;font-weight:700;white-space:nowrap}
+.scale .ml.up{top:2px}.scale .ml.dn{top:58px}
+.scale .end{position:absolute;top:58px;font-size:.74rem;color:var(--muted)}
+.hhi-box{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff;margin-bottom:22px}
+.hhi-box p{font-size:.92rem}
+
+/* issues */
+.band{margin:0 0 28px}
+.band .ph{aspect-ratio:21/8;border-radius:var(--radius);overflow:hidden;background:var(--navy-900)}
+@media(max-width:700px){.band .ph{aspect-ratio:16/9}}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.band figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+.acc-controls{display:flex;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+.btn{border:1px solid var(--slate-300);background:#fff;border-radius:8px;padding:8px 14px;font-weight:600;font-size:.86rem}
+.btn:hover{border-color:var(--navy-500);background:var(--slate-100)}
+.acc{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.acc h3{margin:0}
+.acc-btn{width:100%;display:grid;grid-template-columns:44px 1fr 24px;gap:6px 12px;align-items:start;text-align:left;border:0;background:none;padding:18px 18px 16px;border-radius:0}
+@media(min-width:700px){.acc-btn{padding:22px 24px 20px;grid-template-columns:56px 1fr 24px}}
+.acc-btn:hover{background:#FAFBFC}
+.acc-btn .no{font-size:1.9rem;font-weight:800;color:var(--gold-700);line-height:1}
+.acc-btn .tt{font-size:1.02rem;font-weight:700;line-height:1.35}
+.acc-btn svg{margin-top:5px}
+.acc-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:6px;background:var(--slate-100);color:var(--navy-700);border:1px solid var(--line)}
+.badge.sev{background:#FEF3F2;color:var(--red-700);border-color:#FECDCA}
+.acc-body{padding:4px 18px 24px;border-top:1px solid var(--line)}
+@media(min-width:700px){.acc-body{padding:8px 24px 28px 92px}}
+.acc-body[hidden]{display:none}
+.acc-body p{font-size:.95rem}
+.acc-body h4{margin-top:24px}
+.acc-body .cap{font-size:.8rem}
+.related{margin-top:20px;font-weight:700;font-size:.9rem}
+blockquote{margin:16px 0;padding:14px 18px;background:var(--slate-100);border-radius:10px;font-size:.93rem;max-width:72ch}
+blockquote cite{display:block;font-style:normal;font-size:.78rem;color:var(--muted);margin-bottom:6px;font-weight:600}
+.dup{border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;background:#fff}
+.dup h4{margin:0 0 8px}
+.dup .urai{font-size:.85rem;color:#1E293B;margin:0 0 8px;max-width:none}
+.dup table{margin-top:8px}
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.field{display:flex;flex-direction:column;gap:4px;font-size:.78rem;font-weight:600;color:var(--muted)}
+.field input,.field select{font:inherit;font-size:.9rem;color:var(--ink);padding:8px 10px;border:1px solid var(--slate-300);border-radius:8px;background:#fff;min-width:210px}
+.field input:focus,.field select:focus{outline:2px solid var(--navy-500);outline-offset:1px}
+.hbars{display:grid;gap:10px;margin:14px 0 18px;max-width:640px}
+.hbar{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:10px;align-items:center;font-size:.84rem}
+@media(max-width:600px){.hbar{grid-template-columns:1fr}}
+.hbar .nm{font-weight:600}
+.hbar .nm small{display:block;font-weight:500;color:var(--muted)}
+.hbar .tr{background:var(--slate-100);border-radius:5px;height:18px;position:relative}
+.hbar .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--navy-700);border-radius:5px}
+.hbar .tr em{position:absolute;left:calc(var(--w) + 6px);top:50%;transform:translateY(-50%);font-style:normal;font-size:.78rem;font-weight:700}
+
+/* recs */
+.recs{background:var(--navy-900);color:#E8EEF6;margin-top:72px;padding:64px 0 72px}
+.recs .sec-head h2{color:#fff}
+.recs .sec-head h2::before{background:var(--gold-500)}
+.recs .sec-head p{color:#B8C6D9}
+.recs a{color:#F5D56A}
+.recs :focus-visible{outline-color:var(--gold-500)}
+.rec-grid{display:grid;gap:16px}
+@media(min-width:860px){.rec-grid{grid-template-columns:1fr 1fr}}
+.rec{border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:22px;background:rgba(255,255,255,.04)}
+.rec .no{font-size:2rem;font-weight:800;color:var(--gold-500);line-height:1}
+.rec h3{font-size:.98rem;font-weight:600;margin:10px 0 8px;color:#fff;line-height:1.4}
+.rec p{font-size:.92rem;color:#D3DDEA}
+.rec ul{margin:10px 0 0;padding-left:20px;font-size:.9rem;color:#D3DDEA}
+.rec li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:6px;border:1px solid rgba(255,255,255,.28);color:#F1F5F9;text-decoration:none}
+.tag:hover{background:rgba(255,255,255,.1);color:#fff}
+.research{margin-top:16px;border:1px dashed rgba(255,255,255,.35);border-radius:var(--radius);padding:20px 22px}
+.research h3{font-size:1rem;margin:0 0 6px;color:#fff}
+.research p{margin:0;color:#D3DDEA;font-size:.92rem}
+
+/* footer */
+footer{background:var(--surface);border-top:1px solid var(--line);padding:36px 0 44px;font-size:.86rem;color:var(--muted)}
+footer .wrap{display:grid;gap:18px}
+@media(min-width:800px){footer .wrap{grid-template-columns:1fr auto;align-items:start}}
+footer .logos{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+footer .logos img{height:30px;width:auto}
+footer p{margin:0 0 6px;max-width:70ch}
+footer b{color:var(--ink)}
+.totop{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;color:var(--ink);padding:10px 14px;border:1px solid var(--slate-300);border-radius:8px;justify-self:start}
+.totop:hover{background:var(--slate-100)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{animation:none;opacity:1;transform:none}
+  *{transition:none!important}
+}
+@media print{
+  .topbar,.menu-btn,.menu-panel,.tbl-toggle,.acc-controls,.totop,.tabs,.sort-btn::after,.filter-row,.scroll-hint{display:none!important}
+  body{background:#fff;font-size:11pt}
+  [role=tabpanel][hidden],.acc-body[hidden],.table-wrap[hidden]{display:block!important}
+  .acc,.callout,.fact-card,.panel-card,.rec,.kpi,.dup,figure{break-inside:avoid}
+  .recs{background:#fff;color:#000}.recs h2,.rec h3,.rec p,.rec ul,.rec .no{color:#000!important}
+  .reveal{opacity:1;transform:none;animation:none}
+  .acc-btn svg{display:none}
+}
+
+/* tambahan untuk laporan monitoring */
+nav.jump a{padding:8px 7px}
+nav.jump a[aria-current="true"]::after{left:7px;right:7px}
+nav.jump li.sep{border-left:1px solid var(--line);margin-left:6px;padding-left:6px}
+@media(min-width:561px) and (max-width:1399px){.brand .t{display:none}}
+.menu-panel a.pg{color:var(--muted);font-weight:500}
+.panel-card{margin:20px 0 28px}
+.panel-card .chart-wrap + .table-wrap{margin-top:18px}
+.panel-card .note{margin:12px 0 0;max-width:none}
+.sec .wrap > p.insight{font-size:1.05rem}
+.points{margin:12px 0 20px;max-width:72ch}
+.acc-btn{grid-template-columns:68px 1fr 24px}
+@media(min-width:700px){.acc-btn{grid-template-columns:84px 1fr 24px}.acc-body{padding-left:108px}}
+.acc-body ul,.acc-body ol{max-width:72ch;margin:0 0 1em;padding-left:22px;font-size:.95rem}
+.acc-body li{margin-bottom:4px}
+.acc-body > p:first-child{margin-top:16px}
+tbody tr.neg td{background:#FEF3F2}
+.flag{display:inline-flex;align-items:center;gap:4px;margin-left:8px;font-size:.76rem;font-weight:700;color:var(--red-700)}
+.filter-row .btn{align-self:flex-end}
+.rec-lead{margin:28px 0 12px;color:#fff;font-weight:700;font-size:1.05rem;max-width:none}
+footer .pages{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px}
+@media print{footer .pages{display:none!important}.rec-lead,.recs .sec-head p{color:#000!important}#t7w[hidden]{display:block!important}}
+
+</style>
+</head>
+<body>
+
+<a class="sr-only" href="#realisasi">Lewati ke konten utama</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kementerian Keuangan dan Direktorat Jenderal Bea dan Cukai — kembali ke atas">
+      <img src="../assets/logo-kemenkeu.png" alt="Logo Kementerian Keuangan">
+      <img src="../assets/logo-bea-cukai.png" alt="Logo Bea Cukai">
+      <span class="t"><b>Kementerian Keuangan Republik Indonesia</b><span>Direktorat Jenderal Bea dan Cukai — KPPBC TMP B Tarakan</span></span>
+    </a>
+    <nav class="jump" aria-label="Navigasi bagian laporan">
+      <ul>
+        <li><a href="#realisasi">Realisasi</a></li>
+        <li><a href="#status">Status Dokumen</a></li>
+        <li><a href="#gatein">Gate In TPS</a></li>
+        <li><a href="#bc11">BC 1.1</a></li>
+        <li><a href="#analisis">Analisis</a></li>
+        <li><a href="#kesimpulan">Kesimpulan</a></li>
+        <li class="sep"><a href="index.html">Laporan Analisis</a></li>
+        <li><a href="../">Semua laporan</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuPanel">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
+    </button>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <a href="#realisasi">Realisasi</a><a href="#status">Status Dokumen</a><a href="#gatein">Gate In TPS</a><a href="#bc11">BC 1.1</a><a href="#analisis">Analisis</a><a href="#kesimpulan">Kesimpulan</a><a class="pg" href="index.html">Laporan Analisis</a><a class="pg" href="../">Semua laporan</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="judul">
+  <div class="wrap">
+    <div>
+      <h1 id="judul" class="reveal">Laporan Monitoring Realisasi Kegiatan Ekspor</h1>
+      <p class="sub reveal d2">Pada KPPBC TMP B Tarakan</p>
+      <span class="period reveal d2">Laporan Monitoring · Periode November 2026</span>
+      <p class="purpose reveal d3">Laporan ini disusun untuk memantau kegiatan ekspor di bawah pengawasan KPPBC TMP B Tarakan, mulai dari dokumen BC 3.0 mendapat nomor pendaftaran sampai terbit BC 1.1 dan/atau berstatus Rekon Manifes. Pemantauan ini diperlukan untuk menemukan masalah administratif dan operasional sejak awal, karena jumlah dokumen BC 3.0 yang terbit cukup banyak, sementara kondisi pengawasan barang ekspor di wilayah Tarakan masih kurang ideal. Laporan ini mencakup dokumen BC 3.0 yang nomor pendaftarannya terbit pada bulan November 2026, dengan sumber data CEISA 4.0.</p>
+      <ul class="meta reveal d3">
+        <li><b>Penyusun:</b> Rizky Fajar Adi Putra (ditandatangani secara elektronik)</li>
+        <li><b>Sumber data:</b> CEISA 4.0</li>
+        <li><b>Data diunduh</b> 10 Desember 2026</li>
+      </ul>
+    </div>
+    <figure class="reveal d2">
+      <div class="ph"><img src="../assets/foto-peti-kemas.jpg" alt="Petugas berkemeja CUSTOMS berdiri di antara peti kemas" width="1600" height="1060"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- REALISASI -->
+<section class="sec" id="realisasi" aria-labelledby="h-realisasi">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-realisasi">Realisasi Kegiatan Ekspor</h2><p>Hasil pemantauan dokumen BC 3.0 pada CEISA 4.0 bulan November 2026 adalah sebagai berikut:</p></div>
+    <h3 class="sub-h">Gambaran Umum Penerbitan Dokumen BC 3.0</h3>
+    <p>Pada bulan November 2026 terbit 308 dokumen BC 3.0 di bawah pengawasan KPPBC TMP B Tarakan. Dokumen tersebut memuat barang ekspor dari 32 eksportir dengan total nilai ekspor setara Rp8,48 triliun (dikonversi dengan nilai tukar pada masing-masing dokumen). Rata-rata terbit 10,3 dokumen per hari (jumlah dokumen dibagi 30 hari), dengan jumlah terbanyak pada tanggal 11 dan 30 November 2026, yaitu 24 dokumen pada masing-masing tanggal.</p>
+    <p>Ringkasan realisasi kegiatan ekspor bulan November 2026, berdasarkan data yang diunduh pada tanggal 10 Desember 2026, disajikan pada tabel berikut:</p>
+    <div class="kpis" role="list">
+      <div class="kpi" role="listitem"><div class="v">308<small>dokumen</small></div><div class="l">Jumlah dokumen BC 3.0</div></div>
+      <div class="kpi" role="listitem"><div class="v">32<small>eksportir</small></div><div class="l">Jumlah eksportir (berdasarkan NPWP)</div></div>
+      <div class="kpi lead-row" role="listitem"><div class="v">Rp8.476,3<small>miliar</small></div><div class="l">Total nilai ekspor (setara Rupiah)</div></div>
+      <div class="kpi" role="listitem"><div class="v">10,3<small>dokumen</small></div><div class="l">Rata-rata penerbitan per hari</div></div>
+      <div class="kpi" role="listitem"><div class="v">24<small>dokumen</small></div><div class="l">Puncak penerbitan harian</div><div class="s">11 dan 30 November 2026</div></div>
+    </div>
+    <p class="cap">Tabel 1: Ringkasan realisasi kegiatan ekspor bulan November 2026</p>
+    <p>Dokumen BC 3.0 tersebut terbagi dalam beberapa Kantor Pabean Ekspor dengan rincian sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c2"><canvas data-chart="c2" role="img" aria-label="Diagram batang bertumpuk jumlah dokumen BC 3.0 yang sudah dan belum terbit BC 1.1 per Kantor Pabean Ekspor"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <div class="table-wrap" id="t2" role="region" tabindex="0" aria-labelledby="cap2"><table><thead><tr><th scope="col">Kantor Pabean Ekspor</th><th scope="col" class="n">Jumlah Dokumen</th><th scope="col" class="n">Sudah BC 1.1</th><th scope="col" class="n">Belum BC 1.1</th><th scope="col" class="n">% Belum BC 1.1</th></tr></thead><tbody><tr><td>KPPBC TMP B TARAKAN</td><td class="n">170</td><td class="n">133</td><td class="n">37</td><td class="n">21,76%</td></tr><tr><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td class="n">75</td><td class="n">55</td><td class="n">20</td><td class="n">26,67%</td></tr><tr><td>KPPBC TMP TANJUNG PERAK</td><td class="n">62</td><td class="n">32</td><td class="n">30</td><td class="n">48,39%</td></tr><tr><td>KPPBC TMP JUANDA</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">0,00%</td></tr></tbody><tfoot><tr><td>Total</td><td class="n">308</td><td class="n">221</td><td class="n">87</td><td class="n">28,25%</td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap2">Tabel 2: Jumlah dokumen BC 3.0 berdasarkan Kantor Pabean Ekspor dan status penerbitan BC 1.1</p>
+    </div>
+    <p>Dari Tabel 2, sebanyak 170 dari 308 dokumen BC 3.0 (55,19%) menggunakan Kantor Pabean Ekspor KPPBC TMP B Tarakan. Jumlah dokumen yang belum terbit BC 1.1 paling banyak berada di KPPBC TMP B Tarakan (37 dokumen), sedangkan persentase tertinggi ada di KPPBC TMP Tanjung Perak, yaitu 30 dari 62 dokumen (48,39%). Seluruh dokumen, termasuk yang berkantor ekspor di luar Tarakan, tercatat dengan Kantor Pabean Pemuatan KPPBC TMP B Tarakan.</p>
+  </div>
+</section>
+
+<!-- STATUS DOKUMEN -->
+<section class="sec" id="status" aria-labelledby="h-status">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-status">Status Dokumen BC 3.0</h2></div>
+    <p>Status terakhir s.d. tanggal 10 Desember 2026 atas dokumen BC 3.0 yang terbit pada bulan November 2026, dengan pembanding periode Oktober 2026 (data diunduh 10 November 2026), adalah sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c3"><canvas data-chart="c3" role="img" aria-label="Diagram batang berkelompok persentase dokumen BC 3.0 per status dokumen, November 2026 dibandingkan Oktober 2026"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <div class="table-wrap" id="t3" role="region" tabindex="0" aria-labelledby="cap3"><table><thead><tr><th scope="col">Status Dokumen</th><th scope="col" class="n">Jumlah November</th><th scope="col" class="n">% November</th><th scope="col" class="n">Jumlah Oktober</th><th scope="col" class="n">% Oktober</th></tr></thead><tbody><tr><td>Proses Gate In TPS</td><td class="n">214</td><td class="n">69,48%</td><td class="n">212</td><td class="n">50,60%</td></tr><tr><td>Rekon Manifes</td><td class="n">73</td><td class="n">23,70%</td><td class="n">133</td><td class="n">31,74%</td></tr><tr><td>Selesai Proses</td><td class="n">21</td><td class="n">6,82%</td><td class="n">63</td><td class="n">15,04%</td></tr><tr><td>Pembatalan</td><td class="n">0</td><td class="n">0,00%</td><td class="n">11</td><td class="n">2,63%</td></tr></tbody><tfoot><tr><td>Total</td><td class="n">308</td><td class="n"></td><td class="n">419</td><td class="n"></td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap3">Tabel 3: Jumlah dokumen BC 3.0 berdasarkan status dokumen periode November 2026 dan pembanding Oktober 2026</p>
+    </div>
+    <p>Dari Tabel 3, sebanyak 214 dari 308 dokumen BC 3.0 (69,48%) masih berstatus Proses Gate In TPS. Dokumen berstatus Rekon Manifes berjumlah 73 dan Selesai Proses 21 dokumen. Tidak ada dokumen berstatus Pembatalan pada November 2026.</p>
+    <p>Sebaran status per Kantor Pabean Ekspor sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="table-wrap" id="t4" role="region" tabindex="0" aria-labelledby="cap4"><table><thead><tr><th scope="col">Kantor Pabean Ekspor</th><th scope="col" class="n">Proses Gate In TPS</th><th scope="col" class="n">Rekon Manifes</th><th scope="col" class="n">Selesai Proses</th><th scope="col" class="n">Pembatalan</th><th scope="col" class="n">Total</th></tr></thead><tbody><tr><td>KPPBC TMP B TARAKAN</td><td class="n">106</td><td class="n">43</td><td class="n">21</td><td class="n">0</td><td class="n">170</td></tr><tr><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td class="n">60</td><td class="n">15</td><td class="n">0</td><td class="n">0</td><td class="n">75</td></tr><tr><td>KPPBC TMP TANJUNG PERAK</td><td class="n">47</td><td class="n">15</td><td class="n">0</td><td class="n">0</td><td class="n">62</td></tr><tr><td>KPPBC TMP JUANDA</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">1</td></tr></tbody><tfoot><tr><td>Total</td><td class="n">214</td><td class="n">73</td><td class="n">21</td><td class="n">0</td><td class="n">308</td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap4">Tabel 4: Jumlah dokumen BC 3.0 berdasarkan status dokumen dan Kantor Pabean Ekspor</p>
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c4"><canvas data-chart="c4" role="img" aria-label="Diagram batang bertumpuk komposisi status dokumen BC 3.0 berdasarkan Kantor Pabean Ekspor"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada Tabel 4.</p>
+      </div>
+      <p class="cap">Gambar 1: Komposisi status dokumen BC 3.0 berdasarkan Kantor Pabean Ekspor</p>
+    </div>
+    <p>Dari Tabel 4, dokumen berstatus Proses Gate In TPS paling banyak berada di KPPBC TMP B Tarakan (106 dokumen atau 62,4% dari seluruh dokumen kantor tersebut).</p>
+  </div>
+</section>
+
+<!-- GATE IN TPS -->
+<section class="sec" id="gatein" aria-labelledby="h-gatein">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-gatein">Proses Gate In TPS</h2></div>
+    <p>Rincian dokumen yang masih dalam Proses Gate In TPS per Kantor Pabean Ekspor dan tanggal nopen adalah sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="table-wrap" id="t5" role="region" tabindex="0" aria-labelledby="cap5"><table><thead><tr><th scope="col">Kantor Pabean Ekspor</th><th scope="col" class="n">≥ 30 hari<br>(nopen 1 s.d. 10 November)</th><th scope="col" class="n">&lt; 30 hari<br>(nopen 11 s.d. 30 November)</th><th scope="col" class="n">Total</th></tr></thead><tbody><tr><td>KPPBC TMP B TARAKAN</td><td class="n">17</td><td class="n">89</td><td class="n">106</td></tr><tr><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td class="n">8</td><td class="n">52</td><td class="n">60</td></tr><tr><td>KPPBC TMP TANJUNG PERAK</td><td class="n">1</td><td class="n">46</td><td class="n">47</td></tr><tr><td>KPPBC TMP JUANDA</td><td class="n">1</td><td class="n">0</td><td class="n">1</td></tr></tbody><tfoot><tr><td>Total</td><td class="n">27</td><td class="n">187</td><td class="n">214</td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap5">Tabel 5: Jumlah dokumen BC 3.0 dengan status Proses Gate In TPS berdasarkan Kantor Pabean Ekspor dan tanggal nopen</p>
+    </div>
+    <p>Dari Tabel 5, 27 dokumen sudah 30 hari atau lebih berstatus Proses Gate In TPS sejak nomor pendaftaran terbit (tanggal nopen 1 s.d. 10 November 2026), atau 12,6% dari seluruh dokumen Proses Gate In TPS. Berikut rincian perusahaan dengan dokumen BC 3.0 tanggal nopen 1 s.d. 10 November 2026 yang saat ini masih berstatus Proses Gate In TPS (12 perusahaan):</p>
+    <div class="panel-card">
+      <div class="table-wrap" id="t6" role="region" tabindex="0" aria-labelledby="cap6"><table><thead><tr><th scope="col">No.</th><th scope="col">Nama Perusahaan</th><th scope="col" class="n">Jumlah dokumen dengan status Proses Gate In ≥ 30 hari</th></tr></thead><tbody><tr><td>1</td><td>BERAU COAL</td><td class="n">7</td></tr><tr><td>2</td><td>ATLAS AGUNG ABADI</td><td class="n">6</td></tr><tr><td>3</td><td>ROYAL PHINISI JULIAN</td><td class="n">3</td></tr><tr><td>4</td><td>SUPRA BARA ENERGI</td><td class="n">3</td></tr><tr><td>5</td><td>BENUANTA BAHTERA NUSANTARA</td><td class="n">1</td></tr><tr><td>6</td><td>BORNEO SEAFOOD KALTARA</td><td class="n">1</td></tr><tr><td>7</td><td>KALTIM JAYA BARA</td><td class="n">1</td></tr><tr><td>8</td><td>MANDIRI INTIPERKASA</td><td class="n">1</td></tr><tr><td>9</td><td>MITRABARA ADIPERDANA</td><td class="n">1</td></tr><tr><td>10</td><td>PESONA KHATULISTIWA NUSANTARA</td><td class="n">1</td></tr><tr><td>11</td><td>RUMBIA JAYA KALTARA</td><td class="n">1</td></tr><tr><td>12</td><td>SMB GOBEL INDONESIA</td><td class="n">1</td></tr></tbody><tfoot><tr><td></td><td>Total</td><td class="n">27</td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap6">Tabel 6: Rekapitulasi perusahaan dengan dokumen BC 3.0 nopen 1 s.d. 10 November 2026 berstatus Proses Gate In TPS</p>
+    </div>
+    <p>Dari Tabel 6, tiga perusahaan dengan dokumen outstanding terbanyak adalah:</p>
+    <ol class="points">
+      <li><p>BERAU COAL (7 dokumen)</p></li>
+      <li><p>ATLAS AGUNG ABADI (6 dokumen)</p></li>
+      <li><p>ROYAL PHINISI JULIAN dan SUPRA BARA ENERGI (3 dokumen)</p></li>
+    </ol>
+    <p>Rincian per dokumen sebagai berikut:</p>
+    <div class="panel-card">
+      <button class="tbl-toggle" data-toggle="t7w" data-show="Tampilkan Tabel 7" data-hide="Sembunyikan Tabel 7" aria-expanded="false" aria-controls="t7w"><span>Tampilkan Tabel 7</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div id="t7w" hidden>
+        <div class="filter-row">
+          <label class="field">Filter perusahaan
+            <select id="f7"><option value="">Semua perusahaan</option></select>
+          </label>
+        </div>
+        <p class="cap" id="c7" role="status" aria-live="polite">Menampilkan 27 dari 27 dokumen</p>
+        <div class="table-wrap" id="t7" role="region" tabindex="0" aria-labelledby="cap7"><table><thead><tr><th scope="col">No.</th><th scope="col">Nama Perusahaan</th><th scope="col">Nomor Daftar</th><th scope="col">Tanggal Daftar</th><th scope="col">Kantor Pabean Ekspor</th></tr></thead><tbody><tr><td>1</td><td>ATLAS AGUNG ABADI</td><td>003384</td><td>02-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>2</td><td>ATLAS AGUNG ABADI</td><td>003446</td><td>06-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>3</td><td>ATLAS AGUNG ABADI</td><td>003461</td><td>09-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>4</td><td>ATLAS AGUNG ABADI</td><td>003472</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>5</td><td>ATLAS AGUNG ABADI</td><td>003475</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>6</td><td>ATLAS AGUNG ABADI</td><td>003476</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>7</td><td>BENUANTA BAHTERA NUSANTARA</td><td>003464</td><td>09-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>8</td><td>BERAU COAL</td><td>003422</td><td>04-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>9</td><td>BERAU COAL</td><td>003451</td><td>07-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>10</td><td>BERAU COAL</td><td>003456</td><td>07-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>11</td><td>BERAU COAL</td><td>003457</td><td>08-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>12</td><td>BERAU COAL</td><td>003462</td><td>09-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>13</td><td>BERAU COAL</td><td>003470</td><td>09-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>14</td><td>BERAU COAL</td><td>003479</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>15</td><td>BORNEO SEAFOOD KALTARA</td><td>003473</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>16</td><td>KALTIM JAYA BARA</td><td>003439</td><td>05-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>17</td><td>MANDIRI INTIPERKASA</td><td>003480</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>18</td><td>MITRABARA ADIPERDANA</td><td>003397</td><td>03-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>19</td><td>PESONA KHATULISTIWA NUSANTARA</td><td>003484</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>20</td><td>ROYAL PHINISI JULIAN</td><td>003463</td><td>09-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>21</td><td>ROYAL PHINISI JULIAN</td><td>003471</td><td>09-11-2026</td><td>KPPBC TMP JUANDA</td></tr><tr><td>22</td><td>ROYAL PHINISI JULIAN</td><td>003477</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td></tr><tr><td>23</td><td>RUMBIA JAYA KALTARA</td><td>003474</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>24</td><td>SMB GOBEL INDONESIA</td><td>003419</td><td>04-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td></tr><tr><td>25</td><td>SUPRA BARA ENERGI</td><td>003481</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>26</td><td>SUPRA BARA ENERGI</td><td>003482</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr><tr><td>27</td><td>SUPRA BARA ENERGI</td><td>003483</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td></tr></tbody></table></div>
+        <p class="empty" id="e7" hidden>Tidak ada dokumen yang cocok. Pilih Semua perusahaan.</p>
+        <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+        <p class="cap" id="cap7">Tabel 7: Daftar dokumen BC 3.0 nopen 1 s.d. 10 November 2026 dengan status Proses Gate In TPS berdasarkan perusahaannya</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BC 1.1 -->
+<section class="sec" id="bc11" aria-labelledby="h-bc11">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-bc11">Status Penerbitan BC 1.1 atas Dokumen BC 3.0</h2></div>
+    <p>Status terakhir s.d. tanggal 10 Desember 2026 atas dokumen BC 3.0 yang terbit pada bulan November 2026, berdasarkan ada atau tidaknya nomor BC 1.1 pada header BC 3.0, adalah sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="table-wrap" id="t8" role="region" tabindex="0" aria-labelledby="cap8"><table><thead><tr><th scope="col">Status BC 1.1</th><th scope="col" class="n">Jumlah Dokumen</th><th scope="col" class="n">Persentase</th></tr></thead><tbody><tr><td>Sudah terbit nomor BC 1.1</td><td class="n">221</td><td class="n">71,75%</td></tr><tr><td>Belum terbit nomor BC 1.1</td><td class="n">87</td><td class="n">28,25%</td></tr></tbody><tfoot><tr><td>Total</td><td class="n">308</td><td class="n"></td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap8">Tabel 8: Jumlah dokumen BC 3.0 berdasarkan status penerbitan BC 1.1</p>
+    </div>
+    <p>Dari Tabel 8, terdapat 87 dari 308 dokumen BC 3.0 (28,25%) yang belum muncul nomor BC 1.1 pada header BC 3.0nya. Perbandingan dengan dua periode sebelumnya sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c9"><canvas data-chart="c9" role="img" aria-label="Diagram batang persentase dokumen BC 3.0 belum terbit BC 1.1 pada September, Oktober, dan November 2026"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <div class="table-wrap" id="t9" role="region" tabindex="0" aria-labelledby="cap9"><table><thead><tr><th scope="col">Indikator</th><th scope="col">September 2026</th><th scope="col">Oktober 2026</th><th scope="col">November 2026</th></tr></thead><tbody><tr><td>Jumlah dokumen BC 3.0 terbit</td><td>314</td><td>419</td><td>308</td></tr><tr><td>Dokumen belum terbit BC 1.1</td><td>18</td><td>87</td><td>87</td></tr><tr><td>Persentase belum terbit BC 1.1</td><td>5,73%</td><td>20,76%</td><td>28,25%</td></tr><tr><td>Perusahaan dengan dokumen belum ber-BC 1.1 terbanyak</td><td>BERAU COAL<br>(15 dokumen)</td><td>IDEC ABADI WOOD INDUSTRIES<br>(21 dokumen)</td><td>BERAU COAL<br>(19 dokumen)</td></tr><tr><td>Tanggal data (status terakhir)</td><td>14 Oktober 2026</td><td>10 November 2026</td><td>10 Desember 2026</td></tr></tbody></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap9">Tabel 9: Perbandingan dokumen BC 3.0 belum terbit BC 1.1 periode September, Oktober, dan November 2026</p>
+      <p class="note">Catatan: perbandingan bersifat indikatif karena tanggal pengambilan data berbeda (September: 14 hari setelah akhir periode; Oktober: 10 hari; November: 10 hari).</p>
+    </div>
+    <h3 class="sub-h">Daftar Dokumen BC 3.0 yang Belum Terbit BC 1.1</h3>
+    <p>Keberangkatan sarana pengangkut yang memuat barang ekspor ke Luar Daerah Pabean salah satunya dibuktikan melalui rekonsiliasi Outward Manifest (BC 1.1) dengan dokumen BC 3.0. Supaya rekonsiliasi manifes dapat berjalan secara sistem, agen pengangkut wajib menerbitkan BC 1.1 dengan elemen data yang sesuai dengan dokumen BC 3.0, antara lain nomor pendaftaran BC 3.0, entitas, nama kapal, nomor voyage, dan nomor bill of lading.</p>
+    <p>Sampai dengan tanggal 10 Desember 2026, masih ada 87 dokumen BC 3.0 bulan November 2026 dari 18 perusahaan yang belum muncul nomor BC 1.1 pada header BC 3.0nya, dengan rincian sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="chart-wrap" data-chartwrap>
+        <div class="chart-box" id="box-c10"><canvas data-chart="c10" role="img" aria-label="Diagram batang horizontal jumlah dokumen BC 3.0 yang belum terbit BC 1.1 per perusahaan"></canvas></div>
+        <p class="chart-fallback">Grafik tidak dapat dimuat. Lihat data pada tabel di bawah.</p>
+      </div>
+      <div class="table-wrap" id="t10" role="region" tabindex="0" aria-labelledby="cap10"><table><thead><tr><th scope="col">No.</th><th scope="col">Nama Perusahaan</th><th scope="col" class="n">Belum BC 1.1</th><th scope="col" class="n">Total Dokumen</th><th scope="col" class="n">% Belum</th></tr></thead><tbody><tr><td>1</td><td>BERAU COAL</td><td class="n">19</td><td class="n">26</td><td class="n">73,08%</td></tr><tr><td>2</td><td>ATLAS AGUNG ABADI</td><td class="n">16</td><td class="n">36</td><td class="n">44,44%</td></tr><tr><td>3</td><td>MUSTIKA MINANUSA AURORA</td><td class="n">10</td><td class="n">15</td><td class="n">66,67%</td></tr><tr><td>4</td><td>IDEC ABADI WOOD INDUSTRIES</td><td class="n">9</td><td class="n">16</td><td class="n">56,25%</td></tr><tr><td>5</td><td>CAKRA GUNA CIPTA</td><td class="n">7</td><td class="n">7</td><td class="n">100,00%</td></tr><tr><td>6</td><td>INTRACAWOOD MANUFACTURING</td><td class="n">4</td><td class="n">15</td><td class="n">26,67%</td></tr><tr><td>7</td><td>ROYAL PHINISI JULIAN</td><td class="n">4</td><td class="n">39</td><td class="n">10,26%</td></tr><tr><td>8</td><td>SUMBER KALIMANTAN ABADI</td><td class="n">4</td><td class="n">7</td><td class="n">57,14%</td></tr><tr><td>9</td><td>KALIMANTAN ALUMINIUM INDUSTRY</td><td class="n">3</td><td class="n">8</td><td class="n">37,50%</td></tr><tr><td>10</td><td>BONANZA PRATAMA ABADI</td><td class="n">2</td><td class="n">7</td><td class="n">28,57%</td></tr><tr><td>11</td><td>KOLANG CITRAABADI</td><td class="n">2</td><td class="n">9</td><td class="n">22,22%</td></tr><tr><td>12</td><td>ARTHA TUNGGAL MANDIRI</td><td class="n">1</td><td class="n">5</td><td class="n">20,00%</td></tr><tr><td>13</td><td>BORNEO SEAFOOD KALTARA</td><td class="n">1</td><td class="n">16</td><td class="n">6,25%</td></tr><tr><td>14</td><td>KALTIM JAYA BARA</td><td class="n">1</td><td class="n">2</td><td class="n">50,00%</td></tr><tr><td>15</td><td>MITRABARA ADIPERDANA</td><td class="n">1</td><td class="n">2</td><td class="n">50,00%</td></tr><tr><td>16</td><td>RUMBIA JAYA KALTARA</td><td class="n">1</td><td class="n">15</td><td class="n">6,67%</td></tr><tr><td>17</td><td>SMB GOBEL INDONESIA</td><td class="n">1</td><td class="n">1</td><td class="n">100,00%</td></tr><tr><td>18</td><td>TIGA LANGKAH VISI NUSANTARA</td><td class="n">1</td><td class="n">20</td><td class="n">5,00%</td></tr></tbody><tfoot><tr><td></td><td>Total</td><td class="n">87</td><td class="n"></td><td class="n">-</td></tr></tfoot></table></div>
+      <p class="scroll-hint">Geser tabel ke samping untuk melihat kolom lainnya.</p>
+      <p class="cap" id="cap10">Tabel 10: Rekapitulasi perusahaan dengan dokumen BC 3.0 periode November 2026 yang belum terbit BC 1.1</p>
+    </div>
+    <p>Dari Tabel 10, dokumen yang belum terbit BC 1.1 paling banyak milik BERAU COAL (19 dokumen), ATLAS AGUNG ABADI (16 dokumen), dan MUSTIKA MINANUSA AURORA (10 dokumen). Ketiganya mencakup 45 dari 87 dokumen. Rincian per dokumen sebagai berikut:</p>
+    <div class="panel-card">
+      <div class="filter-row">
+        <label class="field">Cari nopen atau perusahaan
+          <input type="search" id="q11" placeholder="Contoh: 003384 atau BERAU" autocomplete="off">
+        </label>
+        <label class="field">Kantor Pabean Ekspor
+          <select id="fk11"><option value="">Semua kantor</option></select>
+        </label>
+        <label class="field">Komoditas
+          <select id="fm11"><option value="">Semua komoditas</option></select>
+        </label>
+        <button class="btn" type="button" id="r11">Atur ulang</button>
+      </div>
+      <p class="cap" id="c11" role="status" aria-live="polite">Menampilkan 87 dari 87 dokumen</p>
+      <div class="table-wrap" id="t11" role="region" tabindex="0" aria-labelledby="cap11"><table><thead><tr><th scope="col">No.</th><th scope="col">Nama Perusahaan</th><th scope="col">Nomor Daftar</th><th scope="col">Tanggal Daftar</th><th scope="col">Kantor Pabean Ekspor</th><th scope="col">Komoditas</th><th scope="col">Tgl Perkiraan Ekspor</th><th scope="col" class="n" aria-sort="none" data-col="7"><button class="sort-btn" type="button">Umur (hari)</button></th><th scope="col" class="n" aria-sort="none" data-col="8"><button class="sort-btn" type="button">Selisih (hari)</button></th></tr></thead><tbody><tr><td>1</td><td>ATLAS AGUNG ABADI</td><td>003384</td><td>02-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>02-11-2026</td><td class="n" data-v="38">38</td><td class="n" data-v="38">38</td></tr><tr><td>2</td><td>MITRABARA ADIPERDANA</td><td>003397</td><td>03-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>04-11-2026</td><td class="n" data-v="37">37</td><td class="n" data-v="36">36</td></tr><tr><td>3</td><td>SMB GOBEL INDONESIA</td><td>003419</td><td>04-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>07-11-2026</td><td class="n" data-v="36">36</td><td class="n" data-v="33">33</td></tr><tr><td>4</td><td>KALTIM JAYA BARA</td><td>003439</td><td>05-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>06-11-2026</td><td class="n" data-v="35">35</td><td class="n" data-v="34">34</td></tr><tr><td>5</td><td>ATLAS AGUNG ABADI</td><td>003446</td><td>06-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>06-11-2026</td><td class="n" data-v="34">34</td><td class="n" data-v="34">34</td></tr><tr><td>6</td><td>BERAU COAL</td><td>003451</td><td>07-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>07-11-2026</td><td class="n" data-v="33">33</td><td class="n" data-v="33">33</td></tr><tr><td>7</td><td>BERAU COAL</td><td>003456</td><td>07-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>07-11-2026</td><td class="n" data-v="33">33</td><td class="n" data-v="33">33</td></tr><tr><td>8</td><td>BERAU COAL</td><td>003457</td><td>08-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>08-11-2026</td><td class="n" data-v="32">32</td><td class="n" data-v="32">32</td></tr><tr><td>9</td><td>ATLAS AGUNG ABADI</td><td>003461</td><td>09-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>09-11-2026</td><td class="n" data-v="31">31</td><td class="n" data-v="31">31</td></tr><tr><td>10</td><td>BERAU COAL</td><td>003462</td><td>09-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>09-11-2026</td><td class="n" data-v="31">31</td><td class="n" data-v="31">31</td></tr><tr><td>11</td><td>ATLAS AGUNG ABADI</td><td>003472</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>10-11-2026</td><td class="n" data-v="30">30</td><td class="n" data-v="30">30</td></tr><tr><td>12</td><td>ATLAS AGUNG ABADI</td><td>003475</td><td>10-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>10-11-2026</td><td class="n" data-v="30">30</td><td class="n" data-v="30">30</td></tr><tr><td>13</td><td>BERAU COAL</td><td>003479</td><td>10-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>10-11-2026</td><td class="n" data-v="30">30</td><td class="n" data-v="30">30</td></tr><tr><td>14</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003485</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>15</td><td>ATLAS AGUNG ABADI</td><td>003486</td><td>11-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>11-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="29">29</td></tr><tr><td>16</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003487</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>17</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003488</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>18</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003489</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>19</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003490</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>20</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003491</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>21</td><td>INTRACAWOOD MANUFACTURING</td><td>003496</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>22</td><td>MUSTIKA MINANUSA AURORA</td><td>003497</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>17-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="23">23</td></tr><tr><td>23</td><td>MUSTIKA MINANUSA AURORA</td><td>003498</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>17-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="23">23</td></tr><tr><td>24</td><td>INTRACAWOOD MANUFACTURING</td><td>003501</td><td>11-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="29">29</td><td class="n" data-v="22">22</td></tr><tr><td>25</td><td>BONANZA PRATAMA ABADI</td><td>003510</td><td>12-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>18-11-2026</td><td class="n" data-v="28">28</td><td class="n" data-v="22">22</td></tr><tr><td>26</td><td>SUMBER KALIMANTAN ABADI</td><td>003516</td><td>12-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>12-11-2026</td><td class="n" data-v="28">28</td><td class="n" data-v="28">28</td></tr><tr><td>27</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003519</td><td>12-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>18-11-2026</td><td class="n" data-v="28">28</td><td class="n" data-v="22">22</td></tr><tr><td>28</td><td>BERAU COAL</td><td>003520</td><td>13-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>13-11-2026</td><td class="n" data-v="27">27</td><td class="n" data-v="27">27</td></tr><tr><td>29</td><td>ATLAS AGUNG ABADI</td><td>003521</td><td>13-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>13-11-2026</td><td class="n" data-v="27">27</td><td class="n" data-v="27">27</td></tr><tr><td>30</td><td>BERAU COAL</td><td>003527</td><td>14-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>14-11-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="26">26</td></tr><tr><td>31</td><td>BERAU COAL</td><td>003528</td><td>14-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>14-11-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="26">26</td></tr><tr><td>32</td><td>ATLAS AGUNG ABADI</td><td>003529</td><td>14-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>14-11-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="26">26</td></tr><tr><td>33</td><td>KALIMANTAN ALUMINIUM INDUSTRY</td><td>003532</td><td>14-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Aluminium</td><td>03-12-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="7">7</td></tr><tr class="neg"><td>34</td><td>KALIMANTAN ALUMINIUM INDUSTRY</td><td>003533</td><td>14-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Aluminium</td><td>11-12-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="-1">-1<span class="flag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>TPE belum tiba</span></td></tr><tr class="neg"><td>35</td><td>KALIMANTAN ALUMINIUM INDUSTRY</td><td>003534</td><td>14-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Aluminium</td><td>11-12-2026</td><td class="n" data-v="26">26</td><td class="n" data-v="-1">-1<span class="flag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>TPE belum tiba</span></td></tr><tr><td>36</td><td>ROYAL PHINISI JULIAN</td><td>003544</td><td>16-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>17-11-2026</td><td class="n" data-v="24">24</td><td class="n" data-v="23">23</td></tr><tr><td>37</td><td>ATLAS AGUNG ABADI</td><td>003550</td><td>18-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>18-11-2026</td><td class="n" data-v="22">22</td><td class="n" data-v="22">22</td></tr><tr><td>38</td><td>INTRACAWOOD MANUFACTURING</td><td>003551</td><td>18-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>25-11-2026</td><td class="n" data-v="22">22</td><td class="n" data-v="15">15</td></tr><tr><td>39</td><td>BERAU COAL</td><td>003565</td><td>19-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>19-11-2026</td><td class="n" data-v="21">21</td><td class="n" data-v="21">21</td></tr><tr><td>40</td><td>ATLAS AGUNG ABADI</td><td>003568</td><td>20-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>20-11-2026</td><td class="n" data-v="20">20</td><td class="n" data-v="20">20</td></tr><tr><td>41</td><td>BERAU COAL</td><td>003581</td><td>20-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>20-11-2026</td><td class="n" data-v="20">20</td><td class="n" data-v="20">20</td></tr><tr><td>42</td><td>ATLAS AGUNG ABADI</td><td>003582</td><td>21-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>21-11-2026</td><td class="n" data-v="19">19</td><td class="n" data-v="19">19</td></tr><tr><td>43</td><td>ATLAS AGUNG ABADI</td><td>003583</td><td>21-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>21-11-2026</td><td class="n" data-v="19">19</td><td class="n" data-v="19">19</td></tr><tr><td>44</td><td>BERAU COAL</td><td>003595</td><td>22-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>22-11-2026</td><td class="n" data-v="18">18</td><td class="n" data-v="18">18</td></tr><tr><td>45</td><td>BERAU COAL</td><td>003600</td><td>23-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>23-11-2026</td><td class="n" data-v="17">17</td><td class="n" data-v="17">17</td></tr><tr><td>46</td><td>TIGA LANGKAH VISI NUSANTARA</td><td>003616</td><td>24-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>01-12-2026</td><td class="n" data-v="16">16</td><td class="n" data-v="9">9</td></tr><tr><td>47</td><td>BERAU COAL</td><td>003626</td><td>25-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>25-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="15">15</td></tr><tr><td>48</td><td>BERAU COAL</td><td>003627</td><td>25-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>25-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="15">15</td></tr><tr><td>49</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003629</td><td>25-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>02-12-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="8">8</td></tr><tr><td>50</td><td>IDEC ABADI WOOD INDUSTRIES</td><td>003630</td><td>25-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>02-12-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="8">8</td></tr><tr><td>51</td><td>SUMBER KALIMANTAN ABADI</td><td>003631</td><td>25-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>28-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="12">12</td></tr><tr><td>52</td><td>SUMBER KALIMANTAN ABADI</td><td>003632</td><td>25-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>28-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="12">12</td></tr><tr><td>53</td><td>SUMBER KALIMANTAN ABADI</td><td>003633</td><td>25-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>28-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="12">12</td></tr><tr><td>54</td><td>ROYAL PHINISI JULIAN</td><td>003635</td><td>25-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>26-11-2026</td><td class="n" data-v="15">15</td><td class="n" data-v="14">14</td></tr><tr><td>55</td><td>BONANZA PRATAMA ABADI</td><td>003637</td><td>26-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>02-12-2026</td><td class="n" data-v="14">14</td><td class="n" data-v="8">8</td></tr><tr><td>56</td><td>INTRACAWOOD MANUFACTURING</td><td>003638</td><td>26-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Kayu &amp; olahan kayu</td><td>03-12-2026</td><td class="n" data-v="14">14</td><td class="n" data-v="7">7</td></tr><tr><td>57</td><td>ATLAS AGUNG ABADI</td><td>003639</td><td>26-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>26-11-2026</td><td class="n" data-v="14">14</td><td class="n" data-v="14">14</td></tr><tr><td>58</td><td>MUSTIKA MINANUSA AURORA</td><td>003644</td><td>26-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Olahan perikanan</td><td>02-12-2026</td><td class="n" data-v="14">14</td><td class="n" data-v="8">8</td></tr><tr><td>59</td><td>MUSTIKA MINANUSA AURORA</td><td>003645</td><td>26-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>02-12-2026</td><td class="n" data-v="14">14</td><td class="n" data-v="8">8</td></tr><tr><td>60</td><td>ATLAS AGUNG ABADI</td><td>003648</td><td>27-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>27-11-2026</td><td class="n" data-v="13">13</td><td class="n" data-v="13">13</td></tr><tr><td>61</td><td>BERAU COAL</td><td>003653</td><td>27-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>28-11-2026</td><td class="n" data-v="13">13</td><td class="n" data-v="12">12</td></tr><tr><td>62</td><td>BERAU COAL</td><td>003654</td><td>27-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>28-11-2026</td><td class="n" data-v="13">13</td><td class="n" data-v="12">12</td></tr><tr><td>63</td><td>BERAU COAL</td><td>003663</td><td>29-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>29-11-2026</td><td class="n" data-v="11">11</td><td class="n" data-v="11">11</td></tr><tr><td>64</td><td>ROYAL PHINISI JULIAN</td><td>003664</td><td>30-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>65</td><td>ATLAS AGUNG ABADI</td><td>003665</td><td>30-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>66</td><td>ATLAS AGUNG ABADI</td><td>003666</td><td>30-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>67</td><td>CAKRA GUNA CIPTA</td><td>003667</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>04-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="6">6</td></tr><tr><td>68</td><td>CAKRA GUNA CIPTA</td><td>003668</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>04-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="6">6</td></tr><tr><td>69</td><td>CAKRA GUNA CIPTA</td><td>003669</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>04-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="6">6</td></tr><tr><td>70</td><td>CAKRA GUNA CIPTA</td><td>003670</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>04-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="6">6</td></tr><tr><td>71</td><td>KOLANG CITRAABADI</td><td>003671</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>07-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="3">3</td></tr><tr><td>72</td><td>CAKRA GUNA CIPTA</td><td>003672</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>04-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="6">6</td></tr><tr><td>73</td><td>RUMBIA JAYA KALTARA</td><td>003673</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>74</td><td>KOLANG CITRAABADI</td><td>003674</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>07-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="3">3</td></tr><tr><td>75</td><td>BORNEO SEAFOOD KALTARA</td><td>003675</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>76</td><td>BERAU COAL</td><td>003676</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr><td>77</td><td>ROYAL PHINISI JULIAN</td><td>003677</td><td>30-11-2026</td><td>KPU BEA DAN CUKAI TIPE C SOEKARNO-HATTA</td><td>Hasil perikanan</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr class="neg"><td>78</td><td>CAKRA GUNA CIPTA</td><td>003678</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>14-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="-4">-4<span class="flag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>TPE belum tiba</span></td></tr><tr><td>79</td><td>BERAU COAL</td><td>003679</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>30-11-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="10">10</td></tr><tr class="neg"><td>80</td><td>CAKRA GUNA CIPTA</td><td>003680</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Hasil tembakau</td><td>14-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="-4">-4<span class="flag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>TPE belum tiba</span></td></tr><tr><td>81</td><td>MUSTIKA MINANUSA AURORA</td><td>003681</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>82</td><td>MUSTIKA MINANUSA AURORA</td><td>003682</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>83</td><td>MUSTIKA MINANUSA AURORA</td><td>003683</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>84</td><td>MUSTIKA MINANUSA AURORA</td><td>003684</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>85</td><td>MUSTIKA MINANUSA AURORA</td><td>003685</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>86</td><td>MUSTIKA MINANUSA AURORA</td><td>003686</td><td>30-11-2026</td><td>KPPBC TMP TANJUNG PERAK</td><td>Hasil perikanan</td><td>06-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="4">4</td></tr><tr><td>87</td><td>ARTHA TUNGGAL MANDIRI</td><td>003687</td><td>30-11-2026</td><td>KPPBC TMP B TARAKAN</td><td>Batu bara</td><td>01-12-2026</td><td class="n" data-v="10">10</td><td class="n" data-v="9">9</td></tr></tbody></table></div>
+      <p class="empty" id="e11" hidden>Tidak ada dokumen yang cocok. Ubah kata kunci atau pilih Semua kantor dan Semua komoditas.</p>
+      <p class="scroll-hint">Geser tabel ke samping; klik judul kolom Umur atau Selisih untuk mengurutkan.</p>
+      <p class="cap" id="cap11">Tabel 11: Daftar dokumen BC 3.0 periode November 2026 yang belum terbit BC 1.1</p>
+      <p class="note">Catatan: 86 dokumen pada Tabel 11 berstatus Proses Gate In TPS dan 1 dokumen berstatus Selesai Proses (nopen 003616). Umur dokumen dihitung dari tanggal pendaftaran BC 3.0 s.d. 10 Desember 2026; selisih dihitung dari tanggal perkiraan ekspor s.d. 10 Desember 2026. Selisih bernilai negatif (4 dokumen: nopen 003533, 003534, 003678, 003680) berarti TPE jatuh setelah 10 Desember 2026, sehingga ketiadaan BC 1.1 pada dokumen tersebut belum dapat dinilai sebagai keterlambatan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ANALISIS -->
+<section class="sec" id="analisis" aria-labelledby="h-analisis">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-analisis">Analisis</h2></div>
+    <p class="insight">Masih banyaknya dokumen BC 3.0 yang berstatus Proses Gate In TPS (69,48%) dan dokumen yang belum memiliki nomor Outward Manifest atau BC 1.1 (28,25%) di bawah pengawasan KPPBC TMP B Tarakan mengindikasikan potensi ketidaksesuaian prosedur secara administratif.</p>
+    <p>Analisis atas kedua permasalahan tersebut sebagai berikut:</p>
+    <div class="acc-controls">
+      <button class="btn" id="openAll" type="button">Buka semua</button>
+      <button class="btn" id="closeAll" type="button">Tutup semua</button>
+    </div>
+    <article class="acc" id="c1">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="c1-b" id="c1-h">
+        <span class="no">C.1</span>
+        <span><span class="tt">Permasalahan dokumen BC 3.0 dengan status Proses Gate In TPS</span>
+          <span class="badges"><span class="badge">214 dokumen</span><span class="badge">69,48%</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="c1-b" role="region" aria-labelledby="c1-h" hidden>
+        <p>Di wilayah pengawasan KPPBC TMP B Tarakan, hanya sedikit pelabuhan umum yang diregistrasi sebagai Kawasan Pabean. Karena itu pemuatan barang ekspor banyak dilakukan di luar Kawasan Pabean, melalui permohonan pemuatan barang ekspor di luar Kawasan Pabean atau, untuk barang curah, melalui Form 3D di CEISA 4.0. Pola ini terlihat pada data November: 42 dari 214 dokumen Proses Gate In TPS memuat isian Form 3D, dan seluruhnya berkantor ekspor di KPPBC TMP B Tarakan. Masalah muncul pada perekaman waktu Gate In TPS dokumen BC 3.0 tersebut di CEISA 4.0.</p>
+        <p>Pasal 20 PMK Nomor 155 Tahun 2022 menyebutkan bahwa pengawasan pemuatan barang ekspor di tempat lain di luar Kawasan Pabean dilakukan secara selektif berdasarkan manajemen risiko, dan pejabat yang mengawasi pemuatan membuat laporan pengawasan pemuatan. Ketentuan tersebut tidak mengatur perekaman waktu Gate In TPS apabila, berdasarkan manajemen risiko, pemuatan di luar Kawasan Pabean tidak diawasi.</p>
+        <p>Yang menjadi perhatian utama adalah dokumen PEB BC 3.0 yang telah dilakukan pemuatan di dalam Kawasan Pabean (Pelabuhan Malundung), namun masih berstatus Gate In TPS. Perlu diteliti lebih lanjut dokumen mana saja yang dilakukan pemuatan di Kawasan Pabean dan yang dilakukan di luar Kawasan Pabean.</p>
+        <p>Angka November menunjukkan bahwa status ini tidak selalu menghalangi proses lanjutan. Dari 214 dokumen Proses Gate In TPS, 128 dokumen (59,81%) tetap memperoleh nomor BC 1.1 secara sistem (Oktober: 136 dari 212 dokumen, 64,15%). Namun, 27 dokumen sudah 30 hari atau lebih berada pada status tersebut, dan hanya 21 dokumen (6,82%) yang mencapai Selesai Proses, seluruhnya di KPPBC TMP B Tarakan. Dokumen di KPU Bea dan Cukai Tipe C Soekarno-Hatta (60 dokumen) dan KPPBC TMP Tanjung Perak (47 dokumen) tidak ada yang mencapai Selesai Proses, sehingga kendala perekaman ini tidak terbatas pada pemuatan curah di Tarakan.</p>
+        <p>Berdasarkan pemetaan masalah tersebut, seperti hasil monitoring periode sebelumnya, langkah yang dapat diupayakan adalah sebagai berikut:</p>
+        <p>Perlu dilakukan penegasan kembali terkait perekaman waktu Gate In TPS pada CEISA 4.0 mengenai:</p>
+        <ol>
+          <li>Wajib atau tidaknya perekaman tersebut, mengingat sebagian besar dokumen yang masih berstatus Proses Gate In TPS tetap dapat memperoleh nomor BC 1.1 secara sistem (128 dari 214 dokumen);</li>
+          <li>Petugas Bea dan Cukai yang ditunjuk merekam waktu Gate In TPS untuk BC 3.0 yang pemuatannya di luar Kawasan Pabean tidak diawasi. Ketiadaan petugas yang ditunjuk sebagai Gater di KPPBC TMP B Tarakan kemungkinan menjadi kendala;</li>
+          <li>Dokumen yang menjadi dasar perekaman waktu Gate In TPS, karena barang ekspor yang dimuat di luar Kawasan Pabean tanpa pengawasan tidak masuk secara fisik ke TPS. Dokumen dasar tersebut dapat berupa Laporan Realisasi Selesai Muat dari eksportir (biasanya dengan Mate's Receipt atau Statement of Fact) atau dokumen sejenis; dan</li>
+          <li>Teliti lebih lanjut atas dokumen PEB BC 3.0 yang dilakukan pemuatan di Kawasan Pabean namun masih berstatus Gate In TPS.</li>
+        </ol>
+        <p>KPPBC TMP B Tarakan dapat melakukan studi banding ke Kantor Pabean lain dengan wilayah pengawasan serupa atau berkonsultasi langsung dengan Kantor Pusat DJBC.</p>
+      </div>
+    </article>
+
+    <article class="acc" id="c2">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="c2-b" id="c2-h">
+        <span class="no">C.2</span>
+        <span><span class="tt">Permasalahan dokumen BC 3.0 yang belum muncul nomor BC 1.1nya</span>
+          <span class="badges"><span class="badge">87 dokumen</span><span class="badge">28,25%</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="c2-b" role="region" aria-labelledby="c2-h" hidden>
+        <p>Penyampaian Outward Manifest (BC 1.1) merupakan kewajiban pengangkut (agen pelayaran), bukan eksportir. Sesuai PMK Nomor 158/PMK.04/2017 jo. PMK Nomor 97/PMK.04/2020, pemberitahuan Outward Manifest wajib diserahkan paling lambat sebelum sarana pengangkut berangkat.</p>
+        <p>Dari 87 dokumen yang belum muncul nomor BC 1.1, 86 dokumen masih berstatus Proses Gate In TPS dan menjadi prioritas tindak lanjut, sedangkan 1 dokumen berstatus Selesai Proses.</p>
+        <p>Menurut Kantor Pabean Ekspor, dokumen tanpa BC 1.1 antara lain:</p>
+        <ul>
+          <li>KPPBC TMP B Tarakan (37 dari 170 dokumen, 21,8%);</li>
+          <li>KPPBC TMP Tanjung Perak (30 dari 62, 48,4%); dan</li>
+          <li>KPU Bea dan Cukai Tipe C Soekarno-Hatta (20 dari 75, 26,7%).</li>
+        </ul>
+        <p>Seluruh dokumen KPPBC TMP Juanda sudah memiliki BC 1.1. Secara nilai, 87 dokumen tersebut setara Rp4.658,5 miliar (55,0% dari total nilai ekspor November), terutama karena tiga dokumen aluminium yang dibahas di bawah.</p>
+        <p>Tiga nopen dokumen aluminium tersebut di atas adalah milik KALIMANTAN ALUMINIUM INDUSTRY, antara lain:</p>
+        <ul>
+          <li>003532;</li>
+          <li>003533; dan</li>
+          <li>003534.</li>
+        </ul>
+        <p>Dokumen tersebut terdaftar pada 14 November 2026 dengan pembeli TRAFIGURA ASIA TRADING PTE LTD dan sarana pengangkut MV. APPALOOSA, bernilai USD 102,40 juta (setara Rp1.857,0 miliar, 21,9% dari total nilai ekspor November). Ketiganya belum memiliki nomor BC 1.1, berstatus Proses Gate In TPS.</p>
+        <p>Tanggal perkiraan ekspor ketiganya jatuh pada bulan Desember:</p>
+        <ul>
+          <li>nopen 003532 = TPE 3 Desember 2026 (19 hari setelah pendaftaran);</li>
+          <li>nopen 003533 = TPE 11 Desember 2026 (27 hari setelah pendaftaran); dan</li>
+          <li>nopen 003534 = TPE 11 Desember 2026 (27 hari setelah pendaftaran).</li>
+        </ul>
+        <p>Melihat Selisih TPE terhadap 10 Desember 2026 berturut-turut adalah:</p>
+        <ul>
+          <li>nopen 003532 (7 hari);</li>
+          <li>nopen 003533 (-1 hari); dan</li>
+          <li>nopen 003534 (-1 hari);</li>
+        </ul>
+        <p>Nilai negatif berarti TPE jatuh setelah 10 Desember 2026. Ketiadaan BC 1.1 pada dokumen dengan TPE yang belum tiba tidak dapat langsung dinilai sebagai keterlambatan pengangkut. Berdasarkan data tersebut di atas, kemungkinan besar BC 1.1 belum terbit dikarenakan kegiatan ekspor memang belum direalisasikan (bisa dikarenakan belum selesai dimuat ke atas sarana pengangkut atau sarana pengangkut belum berangkat menuju Luar Daerah Pabean).</p>
+        <p>Namun, TPE yang berselang 19 s.d. 27 hari dari tanggal pendaftaran tidak sejalan dengan Pasal 2 ayat (6) PMK Nomor 155/PMK.04/2022 yang membatasi penyampaian pemberitahuan pabean ekspor paling cepat 7 hari sebelum TPE, kecuali TPE sudah dibetulkan setelah pendaftaran. Karena TPE-nya bulan Desember, realisasi ekspor nilai ini juga belum tentu terjadi pada November.</p>
+        <p>Perlu dikonfirmasi kepada KALIMANTAN ALUMINIUM INDUSTRY dan agen pengangkut mengenai jadwal keberangkatan MV. APPALOOSA, status pemuatan, dan kemungkinan pembetulan TPE.</p>
+        <p>Dokumen BC 3.0 yang tidak terekonsiliasi dengan BC 1.1 dapat dianggap belum terbukti keluar dari Daerah Pabean, atau ekspornya dianggap belum terealisasi. Konsekuensi yang dapat timbul antara lain:</p>
+        <ul>
+          <li>Apabila perusahaan diaudit oleh DJBC, kondisi ini dapat menjadi temuan dan berujung pada sanksi administrasi. Dokumen BC 3.0 tanpa BC 1.1 yang valid dapat dinilai sebagai ekspor yang belum terealisasi.</li>
+          <li>Bagi Perusahaan Kawasan Berikat, dokumen BC 3.0 yang tidak terekonsiliasi dengan BC 1.1 dapat mengindikasikan penyalahgunaan fasilitas pabean. Karena itu perlu konfirmasi kepada eksportir dan agen pengangkut yang ditunjuk untuk memastikan BC 1.1 sudah diterbitkan dan elemen datanya sudah benar.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="acc" id="c3">
+      <h3><button class="acc-btn" aria-expanded="false" aria-controls="c3-b" id="c3-h">
+        <span class="no">C.3</span>
+        <span><span class="tt">Ketepatan waktu penerbitan BC 1.1 atas dokumen BC 3.0</span>
+          <span class="badges"><span class="badge">PMK Nomor 155/PMK.04/2022</span><span class="badge">PMK Nomor 158/PMK.04/2017</span></span></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button></h3>
+      <div class="acc-body" id="c3-b" role="region" aria-labelledby="c3-h" hidden>
+        <p>Pemberitahuan Pabean Ekspor disampaikan paling cepat 7 hari sebelum tanggal perkiraan ekspor (Pasal 2 ayat (6) PMK Nomor 155/PMK.04/2022), sedangkan pengangkut wajib menyerahkan Outward Manifest (BC 1.1) paling lambat sebelum keberangkatan sarana pengangkut (Pasal 14 ayat (2) PMK Nomor 158/PMK.04/2017).</p>
+        <p>Kedua ketentuan tersebut tidak menetapkan batas waktu penerbitan BC 1.1 yang dihitung dari tanggal perkiraan ekspor (TPE). Namun, apabila barang tidak terangkut seluruhnya, eksportir dapat membetulkan nama sarana pengangkut, nomor voyage/flight, atau TPE paling lama 3 hari sejak tanggal keberangkatan sarana pengangkut semula atau TPE semula (Pasal 25 ayat (4) huruf c PMK Nomor 155/PMK.04/2022).</p>
+        <p>Apabila sarana pengangkut batal berangkat dan BC 1.1 belum terbit, eksportir wajib melaporkan pembatalan PEB paling lama 3 hari kerja sejak TPE (Pasal 27 ayat (3) huruf b PMK Nomor 155/PMK.04/2022). Karena itu, selisih tanggal BC 1.1 dengan TPE menunjukkan seberapa jauh rencana keberangkatan pada BC 3.0 sesuai dengan realisasinya.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- KESIMPULAN -->
+<section class="recs" id="kesimpulan" aria-labelledby="h-kes">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="h-kes">Kesimpulan</h2><p>Berdasarkan analisis pada butir C, terdapat dua permasalahan dalam realisasi kegiatan ekspor di bawah pengawasan KPPBC TMP B Tarakan yang perlu menjadi perhatian, yaitu:</p></div>
+    <div class="rec-grid">
+      <article class="rec" id="kes1">
+        <div class="no">1</div>
+        <h3>Dokumen BC 3.0 yang statusnya masih dalam Proses Gate In TPS (214 dokumen atau 69,48%), terutama untuk BC 3.0 yang pemuatannya dilakukan di Kawasan Pabean; dan</h3>
+        <div class="tags"><a class="tag" href="#c1" data-open="c1">Lihat analisis C.1</a></div>
+      </article>
+      <article class="rec" id="kes2">
+        <div class="no">2</div>
+        <h3>Dokumen BC 3.0 yang nomor BC 1.1nya masih belum muncul pada header BC 3.0nya (87 dokumen atau 28,25%).</h3>
+        <div class="tags"><a class="tag" href="#c2" data-open="c2">Lihat analisis C.2</a></div>
+      </article>
+    </div>
+    <p class="rec-lead">Usulan yang dapat dipertimbangkan adalah sebagai berikut:</p>
+    <div class="rec-grid">
+      <article class="rec" id="us1">
+        <div class="no">1</div>
+        <h3>Penegasan kembali terkait perekaman waktu Gate In TPS di CEISA 4.0 (butir C.1) untuk dokumen BC 3.0 yang dilakukan pemuatan di luar Kawasan Pabean serta teliti dokumen BC 3.0 yang dilakukan pemuatan di Kawasan Pabean namun belum dilakukan perekaman Gate In TPS di CEISA 4.0; dan</h3>
+        <div class="tags"><a class="tag" href="#c1" data-open="c1">Lihat analisis C.1</a></div>
+      </article>
+      <article class="rec" id="us2">
+        <div class="no">2</div>
+        <h3>Konfirmasi kepada eksportir dan agen pengangkut yang ditunjuknya atas 87 dokumen BC 3.0 yang belum muncul nomor BC 1.1, dimulai dari 41 dokumen berumur 20 hari atau lebih dan BERAU COAL (19 dokumen), ATLAS AGUNG ABADI (16 dokumen), serta MUSTIKA MINANUSA AURORA (10 dokumen), untuk memastikan apakah barang sudah diberangkatkan, TPE perlu dibetulkan, atau PEB perlu dilaporkan pembatalannya;</h3>
+        <div class="tags"><a class="tag" href="#c2" data-open="c2">Lihat analisis C.2</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logos"><img src="../assets/logo-kemenkeu.png" alt="Logo Kementerian Keuangan"><img src="../assets/logo-bea-cukai.png" alt="Logo Bea Cukai"></div>
+      <p><b>Ditandatangani secara elektronik — Rizky Fajar Adi Putra</b></p>
+      <p>Laporan Monitoring Realisasi Kegiatan Ekspor pada KPPBC TMP B Tarakan, Periode November Tahun 2026.</p>
+      <p>Sumber data: CEISA 4.0. Data diunduh pada tanggal 10 Desember 2026.</p>
+      <p class="pages"><a href="index.html">Laporan Analisis</a><a href="../">Semua laporan</a></p>
+    </div>
+    <a class="totop" href="#top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Kembali ke atas</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" onerror="window.__chartFail=true"></script>
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function num(s){if(s==null||s==='-')return NaN;var m=String(s).match(/[\d.]+(?:,\d+)?/);if(!m)return NaN;return parseFloat(m[0].replace(/\./g,'').replace(',','.'))}
+
+/* ---------- TABEL (dibaca dari HTML) ---------- */
+function readTable(id){
+  var t=document.querySelector('#'+id+' table');
+  return {head:$$('thead th',t).map(function(h){return h.textContent.trim()}),
+    rows:$$('tbody tr',t).map(function(tr){return $$('td',tr).map(function(d){return d.textContent.trim()})})};
+}
+
+/* ---------- DAFTAR DENGAN FILTER DAN URUTAN ---------- */
+function register(c){
+  var host=document.getElementById(c.id),tbody=$('tbody',host),trs=$$('tr',tbody),orig=trs.slice();
+  var st=document.getElementById(c.status),emp=document.getElementById(c.empty);
+  var q=c.search?$(c.search):null,state={col:-1,dir:1};
+  var fl=(c.filters||[]).map(function(f){
+    var s=$(f.sel),vals=[];
+    trs.forEach(function(tr){var v=tr.children[f.col].textContent.trim();if(vals.indexOf(v)<0)vals.push(v)});
+    vals.sort(function(a,b){return a.localeCompare(b,'id')});
+    vals.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;s.appendChild(o)});
+    s.addEventListener('change',apply);
+    return {el:s,col:f.col};
+  });
+  function apply(){
+    var term=q?q.value.trim().toLowerCase():'',shown=0;
+    trs.forEach(function(tr){
+      var ok=true;
+      if(term){ok=c.searchCols.map(function(i){return tr.children[i].textContent}).join(' ').toLowerCase().indexOf(term)>=0}
+      fl.forEach(function(f){if(ok&&f.el.value&&tr.children[f.col].textContent.trim()!==f.el.value)ok=false});
+      tr.hidden=!ok;if(ok)shown++;
+    });
+    st.textContent='Menampilkan '+shown+' dari '+trs.length+' dokumen';
+    emp.hidden=shown>0;
+  }
+  if(q)q.addEventListener('input',apply);
+  function setSort(){$$('th[data-col]',host).forEach(function(h){h.setAttribute('aria-sort',(+h.dataset.col===state.col)?(state.dir===1?'ascending':'descending'):'none')})}
+  $$('th[data-col] .sort-btn',host).forEach(function(b){
+    var col=+b.parentNode.dataset.col;
+    b.addEventListener('click',function(){
+      if(state.col===col)state.dir*=-1;else{state.col=col;state.dir=1}
+      setSort();
+      var sorted=orig.slice().sort(function(a,b2){return (parseInt(a.children[col].dataset.v,10)-parseInt(b2.children[col].dataset.v,10))*state.dir});
+      sorted.forEach(function(tr){tbody.appendChild(tr)});trs=sorted;b.focus();
+    });
+  });
+  var rb=c.reset?$(c.reset):null;
+  if(rb)rb.addEventListener('click',function(){
+    if(q)q.value='';fl.forEach(function(f){f.el.value=''});
+    state={col:-1,dir:1};setSort();orig.forEach(function(tr){tbody.appendChild(tr)});trs=orig.slice();apply();
+  });
+  apply();
+}
+register({id:'t7',status:'c7',empty:'e7',filters:[{sel:'#f7',col:1}]});
+register({id:'t11',status:'c11',empty:'e11',search:'#q11',searchCols:[1,2],filters:[{sel:'#fk11',col:4},{sel:'#fm11',col:5}],reset:'#r11'});
+
+/* ---------- TOGGLES ---------- */
+$$('[data-toggle]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.getAttribute('aria-controls'));
+    var open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open));
+    t.hidden=open;
+    b.querySelector('span').textContent=open?b.dataset.show:b.dataset.hide;
+  });
+});
+
+/* ---------- ACCORDION ---------- */
+function setAcc(art,open){
+  var b=$('.acc-btn',art),body=document.getElementById(b.getAttribute('aria-controls'));
+  b.setAttribute('aria-expanded',String(open));body.hidden=!open;
+}
+$$('.acc-btn').forEach(function(b){b.addEventListener('click',function(){setAcc(b.closest('.acc'),b.getAttribute('aria-expanded')!=='true')})});
+$('#openAll').addEventListener('click',function(){$$('.acc').forEach(function(a){setAcc(a,true)})});
+$('#closeAll').addEventListener('click',function(){$$('.acc').forEach(function(a){setAcc(a,false)})});
+$$('[data-open]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var art=document.getElementById(a.dataset.open);if(art)setAcc(art,true);
+  });
+});
+function openFromHash(){
+  var h=location.hash.slice(1);if(!h)return;
+  var el=document.getElementById(h);if(el&&el.classList.contains('acc'))setAcc(el,true);
+}
+window.addEventListener('hashchange',openFromHash);
+
+/* ---------- NAV ---------- */
+var mb=$('#menuBtn'),mp=$('#menuPanel');
+mb.addEventListener('click',function(){var o=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',String(!o));mp.hidden=o});
+$$('a',mp).forEach(function(a){a.addEventListener('click',function(){mb.setAttribute('aria-expanded','false');mp.hidden=true})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mp.hidden){mb.setAttribute('aria-expanded','false');mp.hidden=true;mb.focus()}});
+var links=$$('nav.jump a');
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){a.removeAttribute('aria-current');if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','true')});
+      }
+    });
+  },{rootMargin:'-35% 0px -60% 0px'});
+  ['realisasi','status','gatein','bc11','analisis','kesimpulan'].forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});
+}
+
+/* ---------- CHARTS ---------- */
+var chartInits={},charts={};
+function ensureChart(id){
+  if(charts[id]){charts[id].resize();return}
+  if(chartInits[id]&&typeof Chart!=='undefined'){try{charts[id]=chartInits[id]()}catch(e){console.error(e)}}
+}
+var chartOK=(typeof Chart!=='undefined');
+function failCharts(){
+  $$('[data-chartwrap]').forEach(function(w){w.classList.add('no-chart')});
+}
+if(!chartOK){failCharts()}
+else{
+  var FONT='"Plus Jakarta Sans", system-ui, sans-serif';
+  var INK='#0B1F3A',MUTED='#475569',GRID='#E2E8F0';
+  var NARROW=window.innerWidth<640;
+  function wrap(s,n){var w=s.split(' '),lines=[],cur='';w.forEach(function(x){if((cur+' '+x).trim().length>n&&cur){lines.push(cur);cur=x}else cur=(cur+' '+x).trim()});if(cur)lines.push(cur);return lines}
+  function setH(id,rows,per,extra){var b=document.getElementById('box-'+id);if(b)b.style.height=(rows*per+extra)+'px'}
+  var fmt=function(v){return Number(v).toLocaleString('id-ID')};
+  Chart.defaults.font.family=FONT;Chart.defaults.font.size=12;Chart.defaults.color=MUTED;
+  Chart.defaults.animation=window.matchMedia('(prefers-reduced-motion: reduce)').matches?false:{duration:600,easing:'easeOutQuart'};
+
+  var valueLabels={id:'valueLabels',afterDatasetsDraw:function(chart,args,opt){
+    if(!opt||!opt.texts)return;var ctx=chart.ctx,xs=chart.scales.x;
+    ctx.save();ctx.font='700 11px '+FONT;ctx.fillStyle=INK;ctx.textBaseline='middle';
+    chart.data.datasets.forEach(function(ds,d){
+      var meta=chart.getDatasetMeta(d);if(meta.hidden)return;
+      meta.data.forEach(function(bar,i){var t=opt.texts[d]&&opt.texts[d][i];if(t==null)return;var x=isFinite(bar.x)?bar.x:xs.left;ctx.fillText(t,Math.max(x,xs.left)+6,bar.y)});
+    });
+    ctx.restore();
+  }};
+  var baseOpt=function(){return{indexAxis:'y',responsive:true,maintainAspectRatio:false,layout:{padding:{right:NARROW?48:64}},
+    plugins:{legend:{display:false},tooltip:{backgroundColor:INK,titleFont:{family:FONT,weight:'700'},bodyFont:{family:FONT},padding:10,cornerRadius:6}},
+    scales:{x:{grid:{color:GRID},border:{display:false},ticks:{maxRotation:0,callback:function(v){return fmt(v)}}},y:{grid:{display:false},border:{display:false},ticks:{color:INK,font:{weight:'600',size:NARROW?11:12}}}}}};
+  function legendOn(o){o.plugins.legend={display:true,position:'bottom',labels:{boxWidth:12,boxHeight:12,usePointStyle:false,color:MUTED}}}
+
+  // c2: sudah dan belum BC 1.1 per Kantor Pabean Ekspor
+  setH('c2',4,56,100);
+  chartInits.c2=function(){
+    var T=readTable('t2');
+    var o=baseOpt();o.layout.padding.right=8;legendOn(o);
+    o.scales.x.stacked=true;o.scales.y.stacked=true;o.scales.x.title={display:true,text:'Jumlah dokumen BC 3.0',color:MUTED};
+    o.plugins.tooltip.callbacks={label:function(c){return c.dataset.label+': '+c.parsed.x+' dokumen'}};
+    return new Chart(document.querySelector('[data-chart=c2]'),{type:'bar',data:{labels:T.rows.map(function(r){return wrap(r[0],NARROW?14:34)}),datasets:[
+      {label:T.head[2],data:T.rows.map(function(r){return num(r[2])}),backgroundColor:'#2D5C8F',borderRadius:0},
+      {label:T.head[3],data:T.rows.map(function(r){return num(r[3])}),backgroundColor:'#E0A800',borderColor:'#7A5B00',borderWidth:1,borderRadius:0}]},options:o});
+  };
+  // c3: persentase per status, November dan Oktober
+  setH('c3',4,74,100);
+  chartInits.c3=function(){
+    var T=readTable('t3');
+    var o=baseOpt();legendOn(o);o.scales.x.title={display:true,text:'Persentase dokumen BC 3.0',color:MUTED};
+    o.scales.x.ticks.callback=function(v){return v+'%'};
+    o.plugins.valueLabels={texts:[T.rows.map(function(r){return r[2]}),T.rows.map(function(r){return r[4]})]};
+    o.plugins.tooltip.callbacks={label:function(c){return c.dataset.label+': '+fmt(c.parsed.x)+'%'}};
+    return new Chart(document.querySelector('[data-chart=c3]'),{type:'bar',plugins:[valueLabels],data:{labels:T.rows.map(function(r){return wrap(r[0],NARROW?14:34)}),datasets:[
+      {label:T.head[2],data:T.rows.map(function(r){return num(r[2])}),backgroundColor:'#0B1F3A',borderRadius:3,barThickness:NARROW?16:20},
+      {label:T.head[4],data:T.rows.map(function(r){return num(r[4])}),backgroundColor:'#94A3B8',borderRadius:3,barThickness:NARROW?16:20}]},options:o});
+  };
+  // c4: status per Kantor Pabean Ekspor (Gambar 1)
+  setH('c4',4,56,100);
+  chartInits.c4=function(){
+    var T=readTable('t4'),cols=['#E0A800','#2D5C8F','#94A3B8','#CBD5E1'];
+    var o=baseOpt();o.layout.padding.right=8;legendOn(o);
+    o.scales.x.stacked=true;o.scales.y.stacked=true;o.scales.x.title={display:true,text:'Jumlah dokumen BC 3.0',color:MUTED};
+    o.plugins.tooltip.callbacks={label:function(c){return c.dataset.label+': '+c.parsed.x+' dokumen'}};
+    return new Chart(document.querySelector('[data-chart=c4]'),{type:'bar',data:{labels:T.rows.map(function(r){return wrap(r[0],NARROW?14:34)}),datasets:[1,2,3,4].map(function(i){return{label:T.head[i],data:T.rows.map(function(r){return num(r[i])}),backgroundColor:cols[i-1],borderColor:i===1?'#7A5B00':undefined,borderWidth:i===1?1:0,borderRadius:0}})},options:o});
+  };
+  // c9: persentase belum terbit BC 1.1 per periode
+  setH('c9',3,54,70);
+  chartInits.c9=function(){
+    var T=readTable('t9'),row=T.rows.filter(function(r){return r[0].indexOf('Persentase')===0})[0];
+    var o=baseOpt();o.scales.x.title={display:true,text:row[0],color:MUTED};
+    o.scales.x.ticks.callback=function(v){return v+'%'};
+    o.plugins.valueLabels={texts:[[row[1],row[2],row[3]]]};
+    o.plugins.tooltip.callbacks={label:function(c){return row[c.dataIndex+1]}};
+    return new Chart(document.querySelector('[data-chart=c9]'),{type:'bar',plugins:[valueLabels],data:{labels:[T.head[1],T.head[2],T.head[3]],datasets:[{data:[num(row[1]),num(row[2]),num(row[3])],backgroundColor:['#94A3B8','#2D5C8F','#E0A800'],borderColor:['transparent','transparent','#7A5B00'],borderWidth:1,borderRadius:3,barThickness:26}]},options:o});
+  };
+  // c10: belum BC 1.1 per perusahaan
+  setH('c10',18,30,60);
+  chartInits.c10=function(){
+    var T=readTable('t10');
+    var o=baseOpt();o.scales.x.title={display:true,text:T.head[2],color:MUTED};
+    o.plugins.valueLabels={texts:[T.rows.map(function(r){return r[2]})]};
+    o.plugins.tooltip.callbacks={title:function(c){return T.rows[c[0].dataIndex][1]},label:function(c){var r=T.rows[c.dataIndex];return [T.head[2]+': '+r[2],T.head[3]+': '+r[3],T.head[4]+': '+r[4]]}};
+    return new Chart(document.querySelector('[data-chart=c10]'),{type:'bar',plugins:[valueLabels],data:{labels:T.rows.map(function(r){return wrap(r[1],NARROW?18:34)}),datasets:[{data:T.rows.map(function(r){return num(r[2])}),backgroundColor:T.rows.map(function(r,i){return i<3?'#E0A800':'#163A63'}),borderColor:T.rows.map(function(r,i){return i<3?'#7A5B00':'transparent'}),borderWidth:1,borderRadius:3,barThickness:18}]},options:o});
+  };
+}
+
+/* visible charts on load (after fonts) */
+function initVisible(){
+  if(!chartOK)return;
+  $$('canvas[data-chart]').forEach(function(c){if(c.offsetParent!==null)ensureChart(c.dataset.chart)});
+}
+var fontsDone=false;function go(){if(fontsDone)return;fontsDone=true;initVisible();openFromHash()}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);setTimeout(go,1800)}else go();
+
+/* print: build all charts */
+window.addEventListener('beforeprint',function(){
+  if(!chartOK)return;
+  $$('canvas[data-chart]').forEach(function(c){ensureChart(c.dataset.chart)});
+});
+})();
+
+</script>
+</body>
+</html>
